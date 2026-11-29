@@ -1,0 +1,74 @@
+{
+  "idea": {
+    "title": "Exam week group chat roles",
+    "angle": "share-exam-week",
+    "format": "share",
+    "summary": "Five exam-week friend types, opened on a 3:12 AM 'syllabus kitna bacha hai' text, ending on the viewer who is watching this instead of studying.",
+    "hookOptions": [
+      "3:12 AM: 'syllabus kitna bacha hai?'",
+      "If your friend says 'didn't study' before every exam",
+      "Exam tomorrow. Group chat is chaos.",
+      "The topper said 'I studied nothing'",
+      "Nobody to panic with at 3 AM?"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "pov",
+      "text": "3:12 AM. Group chat: 'syllabus kitna bacha hai?'",
+      "say": "Every exam week has the same five people."
+    },
+    {
+      "type": "cards",
+      "title": "types of friends in exam week",
+      "items": [
+        {
+          "title": "the 'didn't study' topper",
+          "line": "Says zero chapters done. Scores 96. Looks so innocent.",
+          "on": "topper"
+        },
+        {
+          "title": "the 3 AM panic caller",
+          "line": "Rings at 3 AM to ask if photosynthesis is on the paper.",
+          "on": "panic"
+        },
+        {
+          "title": "the notes provider",
+          "line": "Colour-coded PDF at 11 PM, with 'don't share' written on it.",
+          "on": "notes"
+        },
+        {
+          "title": "the 'bas 5 min' scroller",
+          "line": "Opened the book. Now eleven reels deep, calling it a break.",
+          "on": "scroller"
+        },
+        {
+          "title": "you, watching this",
+          "line": "Supposed to revise. Sent this to the group instead.",
+          "on": "you"
+        }
+      ],
+      "cta": "send this to your study group",
+      "say": "The topper who studied nothing, the panic caller, the notes friend, the scroller, and you."
+    },
+    {
+      "type": "end",
+      "tagline": "Panic with someone awake too",
+      "ask": "Which one are you in exam week?",
+      "say": "Panic with a stranger on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Which one is your study group? Tag the topper who 'studied nothing'. Need a five-minute break from the panic? Talk to a real person on randomtalker.com. Free to start.",
+    "hashtags": [
+      "#randomtalker",
+      "#examweek",
+      "#studentlife",
+      "#studygroup",
+      "#boards",
+      "#finals"
+    ],
+    "youtubeTitle": "5 types of friends in exam week #shorts",
+    "xText": "Exam week has five types of friends. Which one are you? randomtalker.com"
+  }
+}

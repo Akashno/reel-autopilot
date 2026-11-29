@@ -577,5 +577,15 @@
     "scenes": "hook>photo>bigword>prop>count>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-11-29-2200",
+    "title": "Exam week group chat roles",
+    "angle": "share-exam-week",
+    "summary": "Five exam-week friend types, opened on a 3:12 AM 'syllabus kitna bacha hai' text, ending on the viewer who is watching this instead of studying.",
+    "hook": "POV: 3:12 AM. Group chat: 'syllabus kitna bacha hai?'",
+    "scenes": "pov>cards>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
