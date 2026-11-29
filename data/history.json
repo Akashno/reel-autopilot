@@ -567,5 +567,15 @@
     "scenes": "bigword>cards>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-11-29-1300",
+    "title": "Two teenagers, one year",
+    "angle": "history-of-stranger-chat",
+    "summary": "Chatroulette was launched in Moscow in November 2009 by 17-year-old Andrey Ternovskiy, months after 18-year-old Leif K-Brooks launched Omegle; two teens started the random-stranger-chat era.",
+    "hook": "A 17-year-old built Chatroulette",
+    "scenes": "hook>photo>bigword>prop>count>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
