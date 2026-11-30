@@ -597,5 +597,15 @@
     "scenes": "hook>photo>count>photo>bigword>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-11-30-2200",
+    "title": "Friends at 2 AM, by reply",
+    "angle": "share-2am-friends",
+    "summary": "Five friend types by how they answer a 2 AM text, ending on the always-awake one to tag; opens on a who-do-you-text question, unlike earlier share reels.",
+    "hook": "2 AM. Who do you text first?",
+    "scenes": "question>cards>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
