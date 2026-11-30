@@ -587,5 +587,15 @@
     "scenes": "pov>cards>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-11-30-1300",
+    "title": "Quarantine means forty",
+    "angle": "english-word-stories",
+    "summary": "Quarantine comes from Venetian 'quaranta giorni', forty days; Ragusa began with thirty in 1377 and Venice used forty. Ends on asking a stranger where their favourite word comes from.",
+    "hook": "Quarantine is a number. Forty days.",
+    "scenes": "hook>photo>count>photo>bigword>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
