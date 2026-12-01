@@ -607,5 +607,17 @@
     "scenes": "question>cards>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-01-1900",
+    "title": "Uno in his head",
+    "angle": "thread-ludo-trash-talk",
+    "summary": "A cocky stranger is one card from winning at UNO but forgets to say it; the last message is the comeback that wins.",
+    "hook": "he forgot to say uno",
+    "scenes": "thread>games>end",
+    "names": [
+      "Cocky Walrus"
+    ],
+    "status": "rendered"
   }
 ]
