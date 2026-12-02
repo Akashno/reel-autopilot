@@ -619,5 +619,17 @@
       "Cocky Walrus"
     ],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-02-1300",
+    "title": "Stuck between six and seven",
+    "angle": "mini-drama",
+    "summary": "Fiction: a man stuck in a lift calls a random stranger, who thinks he's joking, then stays on until the doors open.",
+    "hook": "Stuck in a lift. Called a stranger.",
+    "scenes": "hook>prop>people>chat>call>bigword>end",
+    "names": [
+      "Jumpy Samosa"
+    ],
+    "status": "rendered"
   }
 ]
