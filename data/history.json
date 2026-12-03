@@ -631,5 +631,17 @@
       "Jumpy Samosa"
     ],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-03-1900",
+    "title": "Grumpy until 11:58",
+    "angle": "thread-wholesome-turn",
+    "summary": "A one-word grumpy stranger turns out to be spending his birthday alone; the chat ends on the first happy birthday he got all day.",
+    "hook": "he was rude until 11:58 PM",
+    "scenes": "thread>end",
+    "names": [
+      "Frosty Brick"
+    ],
+    "status": "rendered"
   }
 ]
