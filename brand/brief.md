@@ -19,6 +19,10 @@ True facts you may use:
 
 Never claim or imply: video calls, dating or hookups, user numbers or statistics, awards, guarantees, that it's "safe" in absolute terms, that calls are recorded or not recorded, anything about AI, prices, features not listed above, or that it's affiliated with Omegle. Don't mention competitors by name except Omegle as nostalgia (it shut down in 2023).
 
+# Tagline
+
+The brand tagline is **"Someone's always out there."** (exactly this wording, with the full stop). It carries the feeling of the brand: you're never really alone, there's always a real person on the other end. Use it as the end-card tagline whenever it fits the story, and as a sign-off line on posts. Don't reword it, and don't stack it with another slogan in the same frame. The website headline stays "Talk to anyone, anywhere, instantly."; the tagline does not replace it.
+
 # Voice and tone
 
 Warm, playful, relatable, a bit cheeky; like a friend telling you about an app they like. Gen Z / young millennial audience (18-28), many in India, many learning English. Simple words, short sentences. Never salesy, never cringe, no hard-sell. Humour beats hype. No emojis in on-screen text.
