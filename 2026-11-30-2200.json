@@ -1,0 +1,76 @@
+{
+  "idea": {
+    "title": "Friends at 2 AM, by reply",
+    "angle": "share-2am-friends",
+    "format": "share",
+    "summary": "Five friend types by how they answer a 2 AM text, ending on the always-awake one to tag; opens on a who-do-you-text question, unlike earlier share reels.",
+    "hookOptions": [
+      "2 AM. Who do you text first?",
+      "Awake at 2 AM. Who replies?",
+      "Your friend replied in 4 seconds. At 2 AM.",
+      "Nobody replies to me at 2 AM",
+      "Which friend is always awake?"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "question",
+      "question": "2 AM. Who do you text first?",
+      "a": "The one who replies",
+      "b": "The one who's asleep",
+      "say": "Be honest. You already know who."
+    },
+    {
+      "type": "cards",
+      "title": "your friends at 2 AM, as types",
+      "items": [
+        {
+          "title": "replies in four seconds",
+          "line": "'why are you awake' says the person who is also awake",
+          "on": "Instant"
+        },
+        {
+          "title": "asleep till 7 AM",
+          "line": "'omg just saw this, are you ok??' Yes. Six hours ago.",
+          "on": "7 AM"
+        },
+        {
+          "title": "voice note novelist",
+          "line": "4:12 long. Starts with 'okay so basically'.",
+          "on": "novelist"
+        },
+        {
+          "title": "the 'hmm' one",
+          "line": "You send a paragraph. They send hmm. Still love them.",
+          "on": "hmm"
+        },
+        {
+          "title": "the one always awake",
+          "line": "Typing before you finish your message. Tag them.",
+          "on": "awake"
+        }
+      ],
+      "cta": "tag the one from card 5",
+      "say": "Instant reply, seen at 7 AM, the voice note novelist, the hmm one, and whoever's always awake."
+    },
+    {
+      "type": "end",
+      "tagline": "Nobody awake? Someone is.",
+      "ask": "Which card is your friend? 1 to 5",
+      "say": "Still nobody? Find someone on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Five friends, one 2 AM text. Which card is your friend? Send this to the one who's always awake. If nobody replies, someone new will pick up on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#2am",
+      "#friends",
+      "#relatable",
+      "#latenight",
+      "#groupchat"
+    ],
+    "youtubeTitle": "Your friends at 2 AM, as types #shorts",
+    "xText": "Your friends at 2 AM: the instant replier, the 7 AM 'omg sorry', the voice note novelist. Tag the one always awake. randomtalker.com"
+  }
+}

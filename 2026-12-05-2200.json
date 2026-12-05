@@ -1,0 +1,77 @@
+{
+  "idea": {
+    "title": "Words you only read",
+    "angle": "share-english-learner",
+    "format": "share",
+    "summary": "Four English words many learners only ever read, then say wrong once: Wednesday, choir, colonel, February; made to send to the friend who does it.",
+    "hookOptions": [
+      "Read 1,000 times. Said wrong once.",
+      "Wednesday has how many syllables?",
+      "You read it for years. Never said it.",
+      "Which English word got you?",
+      "Colonel does not sound like colonel"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Read 1,000 times.",
+        "Said wrong once."
+      ],
+      "highlight": "Said wrong once.",
+      "say": "Which English word did you only ever read?"
+    },
+    {
+      "type": "cards",
+      "title": "english words you read, never said",
+      "items": [
+        {
+          "title": "The Wed-nes-day one",
+          "line": "You read Wed-nes-day. People say 'Wenz-day'. Nobody warned you.",
+          "avatar": "PriyaMumbai",
+          "on": "Wednesday"
+        },
+        {
+          "title": "The choir one",
+          "line": "You read 'choy-er'. It's 'kwire'.",
+          "avatar": "KenjiJP",
+          "on": "choir"
+        },
+        {
+          "title": "The colonel one",
+          "line": "Looks like 'colon-el'. Sounds like 'kernel'.",
+          "avatar": "SofiaMX",
+          "on": "colonel"
+        },
+        {
+          "title": "The february one",
+          "line": "You say every letter. Natives say 'Feb-yoo-ary'.",
+          "avatar": "LeoRio",
+          "on": "february"
+        }
+      ],
+      "cta": "send to your 'kernel' friend",
+      "say": "Wednesday, choir, colonel, february. All read for years, all said wrong once."
+    },
+    {
+      "type": "end",
+      "tagline": "Say it out loud. Nobody laughs.",
+      "ask": "Which word did you say wrong for years?",
+      "say": "Say them to a stranger on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Knowing a word and saying it are two different skills. Send this to the friend who still says Wednesday in three parts. Which word did you say wrong for years? Practise out loud with real people on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#learnenglish",
+      "#englishpractice",
+      "#esl",
+      "#speakenglish",
+      "#relatable"
+    ],
+    "youtubeTitle": "Read it 1,000 times. Said it wrong once. #shorts",
+    "xText": "The English word you only ever read, never said out loud. Send this to your friend. randomtalker.com"
+  }
+}

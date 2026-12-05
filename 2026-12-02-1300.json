@@ -1,0 +1,111 @@
+{
+  "idea": {
+    "title": "Stuck between six and seven",
+    "angle": "mini-drama",
+    "format": "story",
+    "summary": "Fiction: a man stuck in a lift calls a random stranger, who thinks he's joking, then stays on until the doors open.",
+    "hookOptions": [
+      "Stuck in a lift. Called a stranger.",
+      "He got stuck in a lift at 11 PM",
+      "Between floors six and seven",
+      "The lift stopped. He called someone random."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Stuck in a lift.",
+        "Called a stranger."
+      ],
+      "highlight": "a stranger",
+      "say": "He got stuck in a lift and called a stranger."
+    },
+    {
+      "type": "prop",
+      "prop": "lift",
+      "move": "shake",
+      "on": "stopped",
+      "text": "Between floors",
+      "textOn": "floors",
+      "say": "It stopped between floors at eleven at night, with one bar of signal."
+    },
+    {
+      "type": "people",
+      "people": [
+        {
+          "avatar": "LeoRio",
+          "label": "Lift guy",
+          "on": "he"
+        },
+        {
+          "avatar": "PriyaMumbai",
+          "label": "Jumpy Samosa",
+          "on": "she"
+        }
+      ],
+      "say": "So he called a random stranger, and she thought he was joking."
+    },
+    {
+      "type": "chat",
+      "avatar": "PriyaMumbai",
+      "name": "Jumpy Samosa",
+      "messages": [
+        {
+          "from": "them",
+          "text": "ok which floor then"
+        },
+        {
+          "from": "me",
+          "text": "between six and seven"
+        },
+        {
+          "from": "them",
+          "text": "that's not a floor"
+        },
+        {
+          "from": "me",
+          "text": "that's my whole problem"
+        }
+      ],
+      "say": "She wanted proof, so he held the phone to the buttons."
+    },
+    {
+      "type": "call",
+      "avatar": "PriyaMumbai",
+      "name": "Jumpy Samosa",
+      "label": "11:04 PM",
+      "say": "She stayed on for forty minutes, rating his lift music."
+    },
+    {
+      "type": "bigword",
+      "word": "Out!",
+      "sub": "The doors opened. She cheered first.",
+      "say": "When the doors finally opened, she cheered louder than the guard."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone will pick up.",
+      "ask": "Who would you call first?",
+      "say": "Find yours on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "A made-up story about a lift, a stranger and forty minutes of company. Who would you call first if you were stuck? Try a call on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#talktostrangers",
+      "#ministory",
+      "#voicechat",
+      "#storytime"
+    ],
+    "youtubeTitle": "He got stuck in a lift and called a stranger #shorts",
+    "xText": "He got stuck in a lift and called a stranger. A tiny made-up story. randomtalker.com"
+  },
+  "props": [
+    {
+      "name": "lift",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"365\" rx=\"140\" ry=\"16\" fill=\"#000\" opacity=\".15\"/><rect x=\"80\" y=\"40\" width=\"240\" height=\"320\" rx=\"10\" fill=\"#5b6577\"/><rect x=\"100\" y=\"60\" width=\"200\" height=\"290\" fill=\"#aab4c4\"/><rect x=\"100\" y=\"60\" width=\"98\" height=\"290\" fill=\"#c9d1dd\"/><rect x=\"202\" y=\"60\" width=\"98\" height=\"290\" fill=\"#98a3b5\"/><rect x=\"196\" y=\"60\" width=\"8\" height=\"290\" fill=\"#5b6577\"/><rect x=\"130\" y=\"90\" width=\"30\" height=\"200\" fill=\"#fff\" opacity=\".35\"/><rect x=\"150\" y=\"12\" width=\"100\" height=\"30\" rx=\"6\" fill=\"#2b2f3a\"/><polygon points=\"200,18 210,34 190,34\" fill=\"#ffc83d\"/><rect x=\"325\" y=\"150\" width=\"50\" height=\"90\" rx=\"10\" fill=\"#2b2f3a\"/><circle cx=\"350\" cy=\"175\" r=\"10\" fill=\"#ffc83d\"/><circle cx=\"350\" cy=\"210\" r=\"10\" fill=\"#e5e9f0\"/></svg>"
+    }
+  ]
+}

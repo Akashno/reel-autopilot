@@ -1,0 +1,111 @@
+{
+  "idea": {
+    "title": "Quarantine means forty",
+    "angle": "english-word-stories",
+    "format": "story",
+    "summary": "Quarantine comes from Venetian 'quaranta giorni', forty days; Ragusa began with thirty in 1377 and Venice used forty. Ends on asking a stranger where their favourite word comes from.",
+    "hookOptions": [
+      "Quarantine means forty days",
+      "You say a number every time you say quarantine",
+      "Confession: I never knew quarantine was a number",
+      "Ships waited forty days before landing"
+    ],
+    "sources": [
+      "Wikipedia: Quarantine: the word comes from Italian quaranta giorni, 'forty days', the Venetian period ships were isolated during the Black Death.",
+      "Wikipedia: Quarantine: Ragusa (Dubrovnik) in 1377 introduced a thirty-day isolation period (trentino), later extended to forty days (quarantino).",
+      "Online Etymology Dictionary: quarantine, from Italian quaranta giorni, 'forty days'."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Quarantine",
+        "is a number.",
+        "Forty days."
+      ],
+      "highlight": "Forty days",
+      "say": "Quarantine is secretly a number: forty."
+    },
+    {
+      "type": "photo",
+      "query": "Dubrovnik Lazareti old quarantine hospital",
+      "caption": "Ragusa, 1377",
+      "move": "in",
+      "on": "Ragusa",
+      "say": "In 1377, the port of Ragusa made ships wait before anyone could land."
+    },
+    {
+      "type": "count",
+      "items": [
+        {
+          "value": "30",
+          "label": "days at Ragusa",
+          "on": "thirty"
+        },
+        {
+          "value": "40",
+          "label": "days later, Venice",
+          "on": "forty"
+        }
+      ],
+      "say": "First it was thirty days, then Venice stretched it to forty."
+    },
+    {
+      "type": "photo",
+      "query": "Lazzaretto Vecchio Venice",
+      "caption": "Venice's plague island",
+      "move": "left",
+      "on": "quaranta",
+      "say": "Venetians said quaranta giorni, and English borrowed it as quarantine."
+    },
+    {
+      "type": "bigword",
+      "word": "Quaranta",
+      "sub": "Italian for forty",
+      "say": "So you've been saying forty in Italian all along."
+    },
+    {
+      "type": "end",
+      "tagline": "Every word has a past.",
+      "ask": "Which word should I look up next?",
+      "say": "Ask a stranger's favourite word on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Quarantine is just 'forty' in old Venetian. Which everyday English word do you want the story of next? Ask a stranger their favourite word at randomtalker.com\n\nPhotos via Wikimedia Commons: LBM1948, CC BY-SA 4.0; Abxbay, CC BY-SA 4.0",
+    "hashtags": [
+      "#randomtalker",
+      "#learnenglish",
+      "#english",
+      "#etymology",
+      "#wordorigins"
+    ],
+    "youtubeTitle": "Quarantine is secretly a number #shorts",
+    "xText": "Quarantine comes from 'quaranta giorni': forty days. Ask a stranger their favourite word: randomtalker.com"
+  },
+  "photos": [
+    {
+      "query": "Dubrovnik Lazareti old quarantine hospital",
+      "title": "File:Dubrovnik, lazareto 2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Dubrovnik%2C_lazareto_2.jpg/1280px-Dubrovnik%2C_lazareto_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Dubrovnik,_lazareto_2.jpg",
+      "width": 1280,
+      "height": 826,
+      "licence": "CC BY-SA 4.0",
+      "artist": "LBM1948",
+      "description": "A section of the old \"Lazareti\" (quarantine hospital). Dubrovnik, Dubrovnik-Neretva, Dalmatia, Croatia"
+    },
+    {
+      "query": "Lazzaretto Vecchio Venice",
+      "title": "File:P1030629 Lazzaretto Vecchio (Venice) 02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/P1030629_Lazzaretto_Vecchio_%28Venice%29_02.jpg/1280px-P1030629_Lazzaretto_Vecchio_%28Venice%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:P1030629_Lazzaretto_Vecchio_(Venice)_02.jpg",
+      "width": 1280,
+      "height": 811,
+      "licence": "CC BY-SA 4.0",
+      "artist": "Abxbay",
+      "description": "Lazzaretto Vecchio (Venice)"
+    }
+  ]
+}

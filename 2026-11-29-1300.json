@@ -1,0 +1,105 @@
+{
+  "idea": {
+    "title": "Two teenagers, one year",
+    "angle": "history-of-stranger-chat",
+    "format": "story",
+    "summary": "Chatroulette was launched in Moscow in November 2009 by 17-year-old Andrey Ternovskiy, months after 18-year-old Leif K-Brooks launched Omegle; two teens started the random-stranger-chat era.",
+    "hookOptions": [
+      "A 17-year-old built Chatroulette",
+      "Chatroulette was made by a teenager",
+      "Omegle and Chatroulette: two teens, one year",
+      "The first stranger site you used had a teen founder",
+      "A teenager in Moscow paired the world up"
+    ],
+    "sources": [
+      "Wikipedia: Chatroulette: created by Andrey Ternovskiy, a 17-year-old Russian student from Moscow, launched November 2009.",
+      "Wikipedia: Omegle: founded by Leif K-Brooks, aged 18, launched March 25, 2009; shut down November 2023."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "A 17-year-old",
+        "built Chatroulette"
+      ],
+      "highlight": "17-year-old",
+      "say": "A 17-year-old in Moscow built Chatroulette, and strangers poured in."
+    },
+    {
+      "type": "photo",
+      "query": "Moscow city skyline",
+      "caption": "Moscow, November 2009",
+      "on": "Moscow",
+      "say": "His name is Andrey Ternovskiy, and he launched it from Moscow in November 2009."
+    },
+    {
+      "type": "bigword",
+      "word": "2009",
+      "sub": "Omegle had launched in March",
+      "say": "Earlier that same year, an eighteen-year-old named Leif K-Brooks had launched Omegle."
+    },
+    {
+      "type": "prop",
+      "prop": "webcam",
+      "move": "pop",
+      "on": "stranger",
+      "text": "RANDOM STRANGER",
+      "textOn": "stranger",
+      "say": "Both did one simple thing: pair you with a random stranger."
+    },
+    {
+      "type": "count",
+      "items": [
+        {
+          "value": "17",
+          "label": "Andrey, Chatroulette",
+          "on": "seventeen"
+        },
+        {
+          "value": "18",
+          "label": "Leif, Omegle",
+          "on": "eighteen"
+        }
+      ],
+      "say": "Seventeen and eighteen. Two teenagers started the random stranger era."
+    },
+    {
+      "type": "end",
+      "tagline": "Strangers, now by voice",
+      "ask": "First stranger site you used?",
+      "say": "Try it by voice on randomtalker.com."
+    }
+  ],
+  "props": [
+    {
+      "name": "webcam",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"350\" rx=\"110\" ry=\"18\" fill=\"#000\" opacity=\".15\"/><rect x=\"150\" y=\"290\" width=\"100\" height=\"50\" rx=\"10\" fill=\"#3a3f4b\"/><rect x=\"180\" y=\"240\" width=\"40\" height=\"60\" fill=\"#4a5060\"/><circle cx=\"200\" cy=\"170\" r=\"100\" fill=\"#2f3440\"/><circle cx=\"200\" cy=\"170\" r=\"80\" fill=\"#5b6275\"/><circle cx=\"200\" cy=\"170\" r=\"55\" fill=\"#1b1f2a\"/><circle cx=\"200\" cy=\"170\" r=\"30\" fill=\"#3f7fd9\"/><circle cx=\"188\" cy=\"158\" r=\"10\" fill=\"#9cc4f5\"/><circle cx=\"270\" cy=\"100\" r=\"8\" fill=\"#4ade80\"/><path d=\"M130 120 A90 90 0 0 1 170 90\" stroke=\"#8a92a8\" stroke-width=\"8\" fill=\"none\"/></svg>"
+    }
+  ],
+  "post": {
+    "caption": "Two teenagers, one year. In 2009 a 17-year-old in Moscow launched Chatroulette, months after an 18-year-old launched Omegle. Random stranger chat started small.\n\nWhat was the first stranger site you ever used?\n\nTry the voice version at randomtalker.com\n\nPhotos via Wikimedia Commons: Mia Primavera (CC0)",
+    "hashtags": [
+      "#randomtalker",
+      "#chatroulette",
+      "#omegle",
+      "#internethistory",
+      "#talktostrangers"
+    ],
+    "youtubeTitle": "A 17-year-old built Chatroulette #shorts",
+    "xText": "A 17-year-old in Moscow launched Chatroulette in 2009. Same year as Omegle. Try the voice version: randomtalker.com"
+  },
+  "photos": [
+    {
+      "query": "Moscow city skyline",
+      "title": "File:Moscow Skyline.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Moscow_Skyline.jpg/1280px-Moscow_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Moscow_Skyline.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC0",
+      "artist": "Mia Primavera",
+      "description": "Integration of urban landscape architecture and modern architecture based on the architecture of the city of Moscow"
+    }
+  ]
+}
