@@ -655,5 +655,15 @@
       "Sticky Lantern"
     ],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-05-2200",
+    "title": "Words you only read",
+    "angle": "share-english-learner",
+    "summary": "Four English words many learners only ever read, then say wrong once: Wednesday, choir, colonel, February; made to send to the friend who does it.",
+    "hook": "Read 1,000 times. Said wrong once.",
+    "scenes": "hook>cards>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
