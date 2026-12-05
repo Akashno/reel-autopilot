@@ -643,5 +643,17 @@
       "Frosty Brick"
     ],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-05-1900",
+    "title": "Calculator flip",
+    "angle": "thread-bot-or-human",
+    "summary": "A stranger tests whether I'm a bot with maths and a rain riddle, then I test him back and he reaches for a calculator.",
+    "hook": "he was sure i was a bot",
+    "scenes": "thread>features>end",
+    "names": [
+      "Sticky Lantern"
+    ],
+    "status": "rendered"
   }
 ]

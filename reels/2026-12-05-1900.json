@@ -1,0 +1,98 @@
+{
+  "idea": {
+    "title": "Calculator flip",
+    "angle": "thread-bot-or-human",
+    "format": "thread",
+    "summary": "A stranger tests whether I'm a bot with maths and a rain riddle, then I test him back and he reaches for a calculator.",
+    "hookOptions": [
+      "he was sure i was a bot",
+      "he made me prove i'm human",
+      "say rain without saying rain or you're a bot",
+      "he asked me to do maths to prove it"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "he was sure i was a bot",
+      "highlight": "a bot",
+      "avatar": "AmaraLDN",
+      "name": "Sticky Lantern",
+      "say": "He was sure I was a bot.",
+      "messages": [
+        {
+          "from": "them",
+          "text": "be honest. are you a bot"
+        },
+        {
+          "from": "me",
+          "text": "no? i'm a person"
+        },
+        {
+          "from": "them",
+          "text": "that's what a bot says. what's 17 x 23"
+        },
+        {
+          "from": "me",
+          "text": "391. also my chai is going cold because of you"
+        },
+        {
+          "from": "them",
+          "text": "too fast. bots are fast"
+        },
+        {
+          "from": "me",
+          "text": "ok so i should be slower? um. 391. maybe"
+        },
+        {
+          "from": "them",
+          "text": "describe the smell of rain without saying rain",
+          "beat": true
+        },
+        {
+          "from": "me",
+          "text": "like the ground just woke up and is angry"
+        },
+        {
+          "from": "them",
+          "text": "ok that's human. no bot invents angry ground"
+        },
+        {
+          "from": "me",
+          "text": "my turn. what's 12 x 14"
+        },
+        {
+          "from": "them",
+          "text": "hold on, getting my calculator"
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "headline": "Real people on the line",
+      "items": [
+        "humans-only",
+        "voice"
+      ],
+      "say": "Real people only. Calculators optional."
+    },
+    {
+      "type": "end",
+      "tagline": "Real people. Cold chai included.",
+      "ask": "How would you prove you're human?",
+      "say": "Find yours on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "He tested me with maths, then with rain. Then I tested him back.\n\nHow would you prove you're human? Tell me below.\n\nTalk to a real person on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#talktostrangers",
+      "#humansonly",
+      "#chatwithstrangers",
+      "#funnychat"
+    ],
+    "youtubeTitle": "He was sure I was a bot #shorts",
+    "xText": "He made me do maths to prove I'm human. Then he needed a calculator. randomtalker.com"
+  }
+}
