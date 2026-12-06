@@ -29,7 +29,8 @@ export function threadTimes(messages: Msg[]) {
     at.push(t)
   })
   const last = messages.at(-1)?.text.length ?? 0
-  return { at, end: t + clamp(1 + last * 0.06, 1.8, 3.6) }
+  // Long enough to read the twist, short enough that the finished chat doesn't sit still.
+  return { at, end: t + clamp(0.9 + last * 0.04, 1.5, 2.4) }
 }
 
 function Sfx({ at, src, volume }: { at: number, src: string, volume: number }) {
@@ -123,7 +124,11 @@ export function Cards({ s }: { s: Of<'cards'> }) {
   const t = useT()
   const { secs } = useScene()
   const base = cardTimes(s.items)
-  const at = s.items.map((it, i) => useWordAt(it.on, base.at[i]))
+  // Follow the voice, but never faster than one card per cardSecs: when the voice names every
+  // card in its first sentence they'd all land at once and the last one would sit still for seconds.
+  const said = s.items.map((it, i) => useWordAt(it.on, base.at[i]))
+  const at: number[] = []
+  said.forEach((w, i) => at.push(i ? Math.max(w, at[i - 1] + cardSecs(s.items[i - 1])) : w))
   const ctaAt = Math.min(Math.max(base.cta, at[at.length - 1] + 1.6), secs - CTA_SECS + 0.4)
   const n = s.items.length
   const current = at.reduce((c, a, i) => (t >= a ? i : c), 0)
