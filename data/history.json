@@ -665,5 +665,15 @@
     "scenes": "hook>cards>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-06-1300",
+    "title": "The operator who stayed up",
+    "angle": "true-stranger-stories",
+    "summary": "Carpathia's radio operator Harold Cottam nearly went to bed on 14 April 1912, kept listening, and heard the Titanic's call; 705 survivors were picked up.",
+    "hook": "He almost went to bed. 705 lived.",
+    "scenes": "hook>photo>bigword>photo>count>end",
+    "names": [],
+    "status": "rendered"
   }
 ]

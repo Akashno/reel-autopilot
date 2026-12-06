@@ -1,0 +1,105 @@
+{
+  "idea": {
+    "title": "The operator who stayed up",
+    "angle": "true-stranger-stories",
+    "format": "story",
+    "summary": "Carpathia's radio operator Harold Cottam nearly went to bed on 14 April 1912, kept listening, and heard the Titanic's call; 705 survivors were picked up.",
+    "hookOptions": [
+      "He almost went to bed. 705 lived.",
+      "One man stayed up. 705 people lived.",
+      "A radio operator nearly went to bed",
+      "He was about to sleep. Then Titanic called.",
+      "The stranger who kept listening"
+    ],
+    "sources": [
+      "Wikipedia: RMS Carpathia: Harold Cottam was the ship's wireless operator; Carpathia received the Titanic distress call on 14-15 April 1912, Captain Arthur Rostron turned the ship around, and Carpathia rescued 705 survivors.",
+      "Wikipedia: Harold Cottam: he was about to go to bed when he heard the Titanic's distress message, having stayed up to listen a little longer."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "He almost",
+        "went to bed.",
+        "705 lived."
+      ],
+      "highlight": "705 lived.",
+      "say": "A radio operator nearly went to bed, and 705 people lived because he didn't."
+    },
+    {
+      "type": "photo",
+      "query": "RMS Carpathia ship",
+      "caption": "Carpathia, April 1912",
+      "say": "In April 1912, the ship Carpathia had one radio operator, Harold Cottam.",
+      "on": "Carpathia"
+    },
+    {
+      "type": "bigword",
+      "word": "Headset",
+      "sub": "on, a few minutes longer",
+      "say": "He was about to go to bed, but he kept his headset on a little longer."
+    },
+    {
+      "type": "photo",
+      "query": "RMS Titanic departing Southampton 1912",
+      "caption": "The Titanic, 1912",
+      "say": "Then he heard the Titanic calling for help, and Captain Rostron turned the ship around.",
+      "on": "Titanic"
+    },
+    {
+      "type": "count",
+      "items": [
+        {
+          "value": "705",
+          "label": "people pulled aboard",
+          "on": "705"
+        }
+      ],
+      "say": "Carpathia pulled 705 people from the lifeboats, because one stranger listened longer."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone is listening.",
+      "ask": "Who stayed up for you once?",
+      "say": "Find yours on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "He was about to go to bed. He kept his headset on a few minutes longer, and heard the Titanic call for help. Carpathia picked up 705 people.\n\nWho stayed up for you once? Tell us below.\n\nSomeone out there is listening: randomtalker.com\n\nPhotos via Wikimedia Commons: Unknown author (Public domain); Francis Godolphin Osbourne Stuart (Public domain)",
+    "hashtags": [
+      "#randomtalker",
+      "#truestory",
+      "#titanic",
+      "#history",
+      "#strangers",
+      "#talktosomeone"
+    ],
+    "youtubeTitle": "He almost went to bed. 705 lived. #shorts",
+    "xText": "A radio operator nearly went to bed. He kept listening, and 705 people lived. randomtalker.com"
+  },
+  "photos": [
+    {
+      "query": "RMS Carpathia ship",
+      "title": "File:RMS Carpathia.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/RMS_Carpathia.jpg/1280px-RMS_Carpathia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:RMS_Carpathia.jpg",
+      "width": 1280,
+      "height": 698,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "Photo of RMS Carpathia"
+    },
+    {
+      "query": "RMS Titanic departing Southampton 1912",
+      "title": "File:RMS Titanic 3.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/RMS_Titanic_3.jpg/1280px-RMS_Titanic_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg",
+      "width": 1280,
+      "height": 941,
+      "licence": "Public domain",
+      "artist": "Francis Godolphin Osbourne Stuart",
+      "description": "RMS Titanic departing Southampton on April 10, 1912."
+    }
+  ]
+}
