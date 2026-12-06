@@ -1,0 +1,22 @@
+{
+  "instagram": {
+    "id": "6b1565f11c202fc1dc8fe5b2",
+    "dueAt": "2026-12-06T16:30:00.000Z",
+    "status": "scheduled"
+  },
+  "youtube": {
+    "id": "6b1565f1b4760ec00e83971c",
+    "dueAt": "2026-12-06T16:30:00.000Z",
+    "status": "scheduled"
+  },
+  "facebook": {
+    "id": "6b1565f21c202fc1dc8fe61e",
+    "dueAt": "2026-12-06T16:30:00.000Z",
+    "status": "scheduled"
+  },
+  "twitter": {
+    "id": "6b1565f21835e1e9e9541fb5",
+    "dueAt": "2026-12-06T16:30:00.000Z",
+    "status": "scheduled"
+  }
+}
