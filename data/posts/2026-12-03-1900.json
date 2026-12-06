@@ -3,5 +3,20 @@
     "id": "6b111d1af2ff418fa8bfb4ca",
     "dueAt": "2026-12-03T13:30:00.000Z",
     "status": "scheduled"
+  },
+  "instagram": {
+    "id": "6b153c97917a597febb10fc1",
+    "dueAt": "2026-12-07T04:30:00.000Z",
+    "status": "scheduled"
+  },
+  "facebook": {
+    "id": "6b153c988f3fff7d72e2cbdd",
+    "dueAt": "2026-12-07T04:30:00.000Z",
+    "status": "scheduled"
+  },
+  "youtube": {
+    "id": "6b153caf917a597febb1192a",
+    "dueAt": "2026-12-07T04:30:00.000Z",
+    "status": "scheduled"
   }
 }
