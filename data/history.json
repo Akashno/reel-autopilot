@@ -687,5 +687,15 @@
       "Salty Falcon"
     ],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-06-2200",
+    "title": "Sounds behind the caller",
+    "angle": "share-caller-types",
+    "summary": "Caller types told by the sound behind them (one sec, pressure cooker, windy walker, mummy, your own fan), opened on a POV with a question before the end.",
+    "hook": "POV: A stranger says 'one sec' and you hear a pressure cooker",
+    "scenes": "pov>cards>question>end",
+    "names": [],
+    "status": "rendered"
   }
 ]

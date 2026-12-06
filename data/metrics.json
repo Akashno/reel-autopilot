@@ -754,18 +754,18 @@
     }
   },
   "2026-11-24-2200": {
-    "fetchedAt": "2026-12-02T05:52:45.362Z",
-    "final": false,
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
+    "final": true,
     "stats": {
       "instagram": {
-        "reactions": 2,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 1.82,
-        "views": 171,
+        "engagementRate": 0.91,
+        "views": 172,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 10.44,
-        "averageTimeWatched": 4.44,
+        "totalTimeWatched": 10.52,
+        "averageTimeWatched": 4.41,
         "reach": 110
       },
       "facebook": {
@@ -780,19 +780,19 @@
     }
   },
   "2026-11-25-1900": {
-    "fetchedAt": "2026-12-02T05:52:45.362Z",
-    "final": false,
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
+    "final": true,
     "stats": {
       "instagram": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 2.99,
-        "views": 112,
+        "engagementRate": 2.94,
+        "views": 114,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 9.28,
-        "averageTimeWatched": 6.05,
-        "reach": 67
+        "totalTimeWatched": 9.39,
+        "averageTimeWatched": 5.93,
+        "reach": 68
       },
       "facebook": {
         "reactions": 0,
@@ -806,19 +806,19 @@
     }
   },
   "2026-11-26-1300": {
-    "fetchedAt": "2026-12-02T05:52:45.362Z",
-    "final": false,
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
+    "final": true,
     "stats": {
       "instagram": {
         "reactions": 3,
         "comments": 0,
-        "engagementRate": 3.01,
-        "views": 205,
+        "engagementRate": 2.96,
+        "views": 208,
         "shares": 0,
         "saves": 1,
-        "totalTimeWatched": 23.23,
-        "averageTimeWatched": 8.5,
-        "reach": 133
+        "totalTimeWatched": 23.34,
+        "averageTimeWatched": 8.34,
+        "reach": 135
       },
       "facebook": {
         "reactions": 0,
@@ -832,19 +832,19 @@
     }
   },
   "2026-11-27-1300": {
-    "fetchedAt": "2026-12-02T05:52:45.362Z",
-    "final": false,
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
+    "final": true,
     "stats": {
       "instagram": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 0,
-        "engagementRate": 0,
-        "views": 115,
+        "engagementRate": 2.22,
+        "views": 120,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 4.43,
-        "averageTimeWatched": 3.5,
-        "reach": 42
+        "totalTimeWatched": 4.63,
+        "averageTimeWatched": 3.43,
+        "reach": 45
       },
       "facebook": {
         "reactions": 14,
@@ -858,19 +858,19 @@
     }
   },
   "2026-11-27-1900": {
-    "fetchedAt": "2026-12-02T05:52:45.362Z",
-    "final": false,
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
+    "final": true,
     "stats": {
       "instagram": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 1.8,
-        "views": 280,
+        "engagementRate": 1.79,
+        "views": 283,
         "shares": 0,
         "saves": 1,
-        "totalTimeWatched": 32.81,
-        "averageTimeWatched": 9.89,
-        "reach": 167
+        "totalTimeWatched": 32.96,
+        "averageTimeWatched": 9.79,
+        "reach": 168
       },
       "facebook": {
         "reactions": 0,
@@ -884,19 +884,19 @@
     }
   },
   "2026-11-28-1300": {
-    "fetchedAt": "2026-12-02T05:52:45.362Z",
-    "final": false,
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
+    "final": true,
     "stats": {
       "instagram": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 1.78,
-        "views": 380,
+        "engagementRate": 1.77,
+        "views": 382,
         "shares": 2,
         "saves": 1,
-        "totalTimeWatched": 33.55,
-        "averageTimeWatched": 6.31,
-        "reach": 281
+        "totalTimeWatched": 33.61,
+        "averageTimeWatched": 6.26,
+        "reach": 283
       },
       "facebook": {
         "reactions": 0,
@@ -910,71 +910,71 @@
     }
   },
   "2026-11-28-2200": {
-    "fetchedAt": "2026-12-02T05:52:45.362Z",
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
     "final": false,
     "stats": {
       "instagram": {
         "reactions": 5,
         "comments": 0,
-        "engagementRate": 4.1,
-        "views": 185,
+        "engagementRate": 4.07,
+        "views": 187,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 9.85,
+        "totalTimeWatched": 10.02,
         "averageTimeWatched": 3.81,
-        "reach": 122
+        "reach": 123
       },
       "facebook": {
         "reactions": 1,
         "comments": 0,
         "engagementRate": 0.48,
-        "impressions": 207,
-        "reach": 197,
+        "impressions": 209,
+        "reach": 199,
         "shares": 0,
         "clicks": 0
       }
     }
   },
   "2026-11-29-1300": {
-    "fetchedAt": "2026-12-02T05:52:45.362Z",
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
     "final": false,
     "stats": {
       "instagram": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 59,
+        "views": 63,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 2.84,
-        "averageTimeWatched": 3.63,
-        "reach": 23
+        "totalTimeWatched": 2.92,
+        "averageTimeWatched": 3.37,
+        "reach": 25
       },
       "facebook": {
         "reactions": 11,
         "comments": 0,
         "engagementRate": 0.27,
-        "impressions": 5633,
-        "reach": 4985,
+        "impressions": 5637,
+        "reach": 4993,
         "shares": 0,
         "clicks": 4
       }
     }
   },
   "2026-11-29-2200": {
-    "fetchedAt": "2026-12-02T05:52:45.362Z",
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
     "final": false,
     "stats": {
       "instagram": {
         "reactions": 2,
         "comments": 0,
-        "engagementRate": 7.69,
-        "views": 166,
+        "engagementRate": 7.63,
+        "views": 169,
         "shares": 8,
         "saves": 0,
-        "totalTimeWatched": 10.84,
-        "averageTimeWatched": 4.37,
-        "reach": 130
+        "totalTimeWatched": 10.97,
+        "averageTimeWatched": 4.27,
+        "reach": 131
       },
       "facebook": {
         "reactions": 1,
@@ -988,72 +988,113 @@
     }
   },
   "2026-11-30-1300": {
-    "fetchedAt": "2026-12-02T05:52:45.362Z",
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
     "final": false,
     "stats": {
       "instagram": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 0.95,
-        "views": 143,
+        "engagementRate": 0.91,
+        "views": 152,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 10.87,
-        "averageTimeWatched": 5.34,
-        "reach": 105
+        "totalTimeWatched": 11.29,
+        "averageTimeWatched": 5.17,
+        "reach": 110
       },
       "facebook": {
         "reactions": 1,
         "comments": 0,
         "engagementRate": 0.39,
-        "impressions": 255,
-        "reach": 220,
+        "impressions": 256,
+        "reach": 221,
         "shares": 0,
         "clicks": 0
       }
     }
   },
   "2026-11-30-2200": {
-    "fetchedAt": "2026-12-02T05:52:45.362Z",
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
     "final": false,
     "stats": {
       "instagram": {
-        "reactions": 1,
+        "reactions": 2,
         "comments": 0,
-        "engagementRate": 0.81,
-        "views": 160,
+        "engagementRate": 1.54,
+        "views": 174,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 13.1,
-        "averageTimeWatched": 5.91,
-        "reach": 123
+        "totalTimeWatched": 13.55,
+        "averageTimeWatched": 5.61,
+        "reach": 130
       },
       "facebook": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 205,
-        "reach": 199,
+        "impressions": 207,
+        "reach": 201,
         "shares": 0,
         "clicks": 0
       }
     }
   },
   "2026-12-01-1900": {
-    "fetchedAt": "2026-12-02T05:52:45.362Z",
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
     "final": false,
     "stats": {
       "instagram": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 0.76,
+        "views": 164,
+        "shares": 0,
+        "saves": 0,
+        "totalTimeWatched": 15.99,
+        "averageTimeWatched": 6.53,
+        "reach": 132
+      },
+      "facebook": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 134,
+        "impressions": 274,
+        "reach": 261,
+        "shares": 0,
+        "clicks": 0
+      }
+    }
+  },
+  "2026-12-02-1300": {
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
+    "final": false,
+    "stats": {
+      "instagram": {
+        "reactions": 5,
+        "comments": 0,
+        "engagementRate": 3.4,
+        "views": 211,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 14.16,
-        "averageTimeWatched": 7.08,
-        "reach": 119
+        "totalTimeWatched": 23.65,
+        "averageTimeWatched": 8.6,
+        "reach": 147
       },
+      "facebook": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 265,
+        "reach": 252,
+        "shares": 0,
+        "clicks": 0
+      }
+    }
+  },
+  "2026-12-03-1900": {
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
+    "final": false,
+    "stats": {
       "facebook": {
         "reactions": 0,
         "comments": 0,
@@ -1062,6 +1103,54 @@
         "reach": 0,
         "shares": 0,
         "clicks": 0
+      },
+      "youtube": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    }
+  },
+  "2026-12-05-1900": {
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
+    "final": false,
+    "stats": {
+      "facebook": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      },
+      "youtube": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
+      }
+    }
+  },
+  "2026-12-05-2200": {
+    "fetchedAt": "2026-12-06T13:37:20.379Z",
+    "final": false,
+    "stats": {
+      "facebook": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      },
+      "youtube": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
       }
     }
   }
