@@ -675,5 +675,17 @@
     "scenes": "hook>photo>bigword>photo>count>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-06-1900",
+    "title": "Pineapple prosecutor",
+    "angle": "thread-hot-take",
+    "summary": "A stranger rages against pineapple pizza for the whole chat, then admits he is eating it right now, with honey.",
+    "hook": "he hated pineapple pizza. loudly.",
+    "scenes": "thread>question>end",
+    "names": [
+      "Salty Falcon"
+    ],
+    "status": "rendered"
   }
 ]
