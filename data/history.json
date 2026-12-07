@@ -697,5 +697,15 @@
     "scenes": "pov>cards>question>end",
     "names": [],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-07-1300",
+    "title": "The liking gap, replayed",
+    "angle": "stranger-science",
+    "summary": "Boothby, Cooney, Sandstrom and Clark 2018: after a chat, people liked their partner more than they guessed they were liked back, and it lasted in dorm students. Opens on replaying a chat all night.",
+    "hook": "You replayed that chat all night",
+    "scenes": "hook>prop>people>bigword>count>end",
+    "names": [],
+    "status": "rendered"
   }
 ]

@@ -1,0 +1,97 @@
+{
+  "idea": {
+    "title": "The liking gap, replayed",
+    "angle": "stranger-science",
+    "format": "story",
+    "summary": "Boothby, Cooney, Sandstrom and Clark 2018: after a chat, people liked their partner more than they guessed they were liked back, and it lasted in dorm students. Opens on replaying a chat all night.",
+    "hookOptions": [
+      "You replayed that chat all night",
+      "They liked you more than you think",
+      "Why you replay every conversation",
+      "Your awkward chat went better than it felt",
+      "Strangers like you more than you guess"
+    ],
+    "sources": [
+      "Boothby, Cooney, Sandstrom & Clark (2018), 'The Liking Gap in Conversations', Psychological Science: after short conversations between strangers, people underestimated how much their partners liked them.",
+      "Same paper: the liking gap also showed up among first-year students living in university dorms, and lasted for months."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "You replayed",
+        "that chat",
+        "all night"
+      ],
+      "highlight": "all night",
+      "say": "You replay one awkward chat all night, sure they hated you."
+    },
+    {
+      "type": "prop",
+      "prop": "thought-bubble",
+      "move": "float",
+      "on": "strangers",
+      "text": "DO THEY LIKE ME?",
+      "textOn": "chat",
+      "say": "Researchers in 2018 paired up strangers for a short chat."
+    },
+    {
+      "type": "people",
+      "people": [
+        {
+          "label": "You",
+          "avatar": "MayaDelhi",
+          "on": "each"
+        },
+        {
+          "label": "Stranger",
+          "avatar": "KenjiJP",
+          "on": "partner"
+        }
+      ],
+      "say": "Afterwards, each person guessed how much their partner liked them."
+    },
+    {
+      "type": "bigword",
+      "word": "Liked more",
+      "sub": "than they guessed",
+      "say": "They guessed low. Their partners liked them more than that."
+    },
+    {
+      "type": "count",
+      "items": [
+        {
+          "value": "Months",
+          "label": "in dorm students",
+          "on": "months"
+        }
+      ],
+      "say": "And in dorm students, the gap lasted for months."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "What did you cringe about after a chat?",
+      "say": "Test it on randomtalker.com."
+    }
+  ],
+  "props": [
+    {
+      "name": "thought-bubble",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"360\" rx=\"110\" ry=\"14\" fill=\"#000\" opacity=\".15\"/><circle cx=\"110\" cy=\"300\" r=\"16\" fill=\"#cfd8ff\"/><circle cx=\"145\" cy=\"325\" r=\"10\" fill=\"#cfd8ff\"/><ellipse cx=\"205\" cy=\"170\" rx=\"160\" ry=\"115\" fill=\"#8da2ff\"/><ellipse cx=\"185\" cy=\"150\" rx=\"140\" ry=\"95\" fill=\"#ffffff\"/><circle cx=\"125\" cy=\"160\" r=\"20\" fill=\"#5b6fd6\"/><circle cx=\"190\" cy=\"160\" r=\"20\" fill=\"#5b6fd6\"/><circle cx=\"255\" cy=\"160\" r=\"20\" fill=\"#5b6fd6\"/><ellipse cx=\"120\" cy=\"105\" rx=\"50\" ry=\"18\" fill=\"#eef1ff\"/></svg>"
+    }
+  ],
+  "post": {
+    "caption": "Researchers call it the liking gap: after a chat, people liked their partner more than they guessed they were liked back. So that chat you replayed all night probably went better than you think. What did you cringe about after a chat? Try a call on randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#psychology",
+      "#strangers",
+      "#socialanxiety",
+      "#talktostrangers"
+    ],
+    "youtubeTitle": "You replayed that chat all night. They liked you #shorts",
+    "xText": "That chat you replayed all night? Research says they liked you more than you think. randomtalker.com"
+  }
+}
