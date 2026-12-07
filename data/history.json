@@ -707,5 +707,17 @@
     "scenes": "hook>prop>people>bigword>count>end",
     "names": [],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-07-1900",
+    "title": "The uneven cake",
+    "angle": "thread-overshare",
+    "summary": "One polite 'how's your night' and a stranger hiding in the bathroom confesses to eating his aunt's whole birthday cake, one 'evening out' slice at a time, then asks for advice on a call.",
+    "hook": "i asked how his night was going",
+    "scenes": "thread>call>end",
+    "names": [
+      "Guilty Muffin"
+    ],
+    "status": "rendered"
   }
 ]
