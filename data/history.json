@@ -719,5 +719,15 @@
       "Guilty Muffin"
     ],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-07-2200",
+    "title": "Mummy's call openers decoded",
+    "angle": "share-desi-phone",
+    "summary": "Five things an Indian mum says to open a call, decoded by what she really means, ending on the sweet 'bas yaad aayi'; new vs earlier desi-phone card reels that listed callers.",
+    "hook": "Mummy calls: 'Ek chhota sa kaam tha.'",
+    "scenes": "hook>cards>question>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
