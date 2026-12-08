@@ -729,5 +729,15 @@
     "scenes": "hook>cards>question>end",
     "names": [],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-08-1300",
+    "title": "The chat room in the coup",
+    "angle": "history-of-stranger-chat",
+    "summary": "IRC, a chat system made in Finland in 1988, was used to report on the 1991 Soviet coup attempt during a media blackout; new vs earlier history reels on Bell, Chatroulette and Omegle.",
+    "hook": "A chat room reported a coup",
+    "scenes": "hook>photo>count>bigword>photo>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
