@@ -739,5 +739,17 @@
     "scenes": "hook>photo>count>bigword>photo>end",
     "names": [],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-08-1900",
+    "title": "Kal means both",
+    "angle": "thread-lost-in-translation",
+    "summary": "A learner and a Hindi speaker argue over 'kal', which means both yesterday and tomorrow, and the last message uses kal again so the confusion never ends.",
+    "hook": "i asked how her exam went. it hadn't happened",
+    "scenes": "thread>appclip>end",
+    "names": [
+      "Kind Mango"
+    ],
+    "status": "rendered"
   }
 ]
