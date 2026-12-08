@@ -738,6 +738,6 @@
     "hook": "A chat room reported a coup",
     "scenes": "hook>photo>count>bigword>photo>end",
     "names": [],
-    "status": "rendered"
+    "status": "posted"
   }
 ]
