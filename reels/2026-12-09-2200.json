@@ -1,0 +1,74 @@
+{
+  "idea": {
+    "title": "Seen at 4:02",
+    "angle": "share-texting-habits",
+    "format": "share",
+    "summary": "Five texting habits seen from the receiving end, opened on 'Seen.' with no reply, ending on the viewer with 47 unread; fresh vs the 14-messages-then-nvm reel.",
+    "hookOptions": [
+      "Seen. 4:02 PM. Still no reply.",
+      "Your friend types for 9 minutes, sends ok",
+      "Replies to your paragraph with haha",
+      "We should meet. Never picks a day."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "bigword",
+      "word": "Seen.",
+      "sub": "4:02 PM. It's Thursday now.",
+      "say": "Seen at four. It's Thursday now."
+    },
+    {
+      "type": "cards",
+      "title": "texters who test your patience",
+      "items": [
+        {
+          "title": "The typing... ghost",
+          "line": "Types for 9 minutes. Sends: 'ok'.",
+          "on": "Typing"
+        },
+        {
+          "title": "Voice note novelist",
+          "line": "Four minutes long. Starts with 'so basically'.",
+          "on": "voice"
+        },
+        {
+          "title": "The 'we should meet' one",
+          "line": "Says it every month. Never picks a day.",
+          "on": "meet"
+        },
+        {
+          "title": "The haha replier",
+          "line": "You send a paragraph. You get 'haha'.",
+          "on": "haha"
+        },
+        {
+          "title": "You, watching this",
+          "line": "47 unread. Replying to none of them.",
+          "on": "unread"
+        }
+      ],
+      "cta": "send this to your #2",
+      "say": "Typing for nine minutes, a voice note, we should meet, haha, and you, with forty-seven unread."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Which card is your friend?",
+      "say": "Or just talk live. randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Five texting habits, and one of them is you. Send this to the friend who does #2 and see if they reply by Thursday. Which card is your friend? Or skip the waiting and talk to someone live on randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#texting",
+      "#friends",
+      "#relatable",
+      "#groupchat",
+      "#talktostrangers"
+    ],
+    "youtubeTitle": "Seen at 4:02 PM. Still no reply. #shorts",
+    "xText": "Five texting habits that drive people mad. Which one are you? randomtalker.com"
+  }
+}
