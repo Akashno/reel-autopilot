@@ -773,5 +773,17 @@
       "Mellow Pancake"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-10-1900",
+    "title": "Practising on me",
+    "angle": "thread-interview-practice",
+    "summary": "A learner gets a tough mock interview from a stranger, and the twist is the interviewer has his own real interview at 9 AM and was practising on him.",
+    "hook": "my interviewer had an interview at 9",
+    "scenes": "thread>count>end",
+    "names": [
+      "Brisk Noodle"
+    ],
+    "status": "rendered"
   }
 ]
