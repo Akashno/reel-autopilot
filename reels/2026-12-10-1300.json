@@ -1,0 +1,92 @@
+{
+  "idea": {
+    "title": "Goodbye was a prayer",
+    "angle": "english-word-stories",
+    "format": "story",
+    "summary": "Goodbye is a squashed 'God be with ye', with 'good' swapped in by copying good day and good night; closes on a stranger's bye as a tiny blessing.",
+    "hookOptions": [
+      "You say a prayer every day",
+      "Goodbye used to be a whole prayer",
+      "Goodbye has God hiding inside it",
+      "The word you end every call with is a blessing",
+      "Goodbye is three words squashed together"
+    ],
+    "sources": [
+      "Etymonline 'goodbye': contraction of 'God be with ye' (late 14c.), 'good' substituted by analogy with good day, good night, 1570s.",
+      "Wikipedia 'Goodbye': contraction of the phrase 'God be with you'."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "You say a prayer",
+        "every day"
+      ],
+      "highlight": "a prayer",
+      "say": "You say a prayer every day. You just call it goodbye."
+    },
+    {
+      "type": "prop",
+      "prop": "halobubble",
+      "move": "pop",
+      "on": "God",
+      "text": "GOD BE WITH YE",
+      "textOn": "1300s",
+      "say": "It began as God be with ye, which people said in the late 1300s."
+    },
+    {
+      "type": "count",
+      "items": [
+        {
+          "value": "day",
+          "label": "good day",
+          "on": "day"
+        },
+        {
+          "value": "night",
+          "label": "good night",
+          "on": "night"
+        }
+      ],
+      "say": "By the 1570s, God became good, like good day and good night."
+    },
+    {
+      "type": "bigword",
+      "word": "Bye",
+      "sub": "God be with you",
+      "say": "So every bye quietly means: God be with you."
+    },
+    {
+      "type": "match",
+      "avatar": "LeoRio",
+      "name": "Mellow Pancake",
+      "say": "Even a stranger's bye on a call is a tiny blessing."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "What's the last goodbye you said today?",
+      "say": "Say your next goodbye on randomtalker.com."
+    }
+  ],
+  "props": [
+    {
+      "name": "halobubble",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"350\" rx=\"110\" ry=\"14\" fill=\"#000\" opacity=\".15\"/><path d=\"M70 140 Q70 80 130 80 H270 Q330 80 330 140 V220 Q330 280 270 280 H190 L120 335 L135 280 H130 Q70 280 70 220 Z\" fill=\"#4f7cff\"/><path d=\"M85 140 Q85 95 130 95 H220 Q150 110 120 170 Q100 210 100 260 Q85 245 85 220 Z\" fill=\"#8fb0ff\"/><path d=\"M270 280 H190 L120 335 L135 280 H300 Q330 260 330 220 Q315 275 270 280 Z\" fill=\"#2f55c9\"/><ellipse cx=\"200\" cy=\"58\" rx=\"70\" ry=\"18\" fill=\"none\" stroke=\"#ffcc33\" stroke-width=\"14\"/><circle cx=\"150\" cy=\"180\" r=\"14\" fill=\"#fff\"/><circle cx=\"200\" cy=\"180\" r=\"14\" fill=\"#fff\"/><circle cx=\"250\" cy=\"180\" r=\"14\" fill=\"#fff\"/></svg>"
+    }
+  ],
+  "post": {
+    "caption": "Goodbye is 'God be with ye' squashed into one word. Every bye is a tiny blessing.\n\nWhat's the last goodbye you said today?\n\nSomeone's always out there. Try it on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#english",
+      "#learnenglish",
+      "#etymology",
+      "#wordorigins",
+      "#englishwords"
+    ],
+    "youtubeTitle": "You say a prayer every day #shorts",
+    "xText": "Goodbye is 'God be with ye' squashed into one word. Say your next one on randomtalker.com"
+  }
+}

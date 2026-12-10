@@ -761,5 +761,17 @@
     "scenes": "bigword>cards>end",
     "names": [],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-10-1300",
+    "title": "Goodbye was a prayer",
+    "angle": "english-word-stories",
+    "summary": "Goodbye is a squashed 'God be with ye', with 'good' swapped in by copying good day and good night; closes on a stranger's bye as a tiny blessing.",
+    "hook": "You say a prayer every day",
+    "scenes": "hook>prop>count>bigword>match>end",
+    "names": [
+      "Mellow Pancake"
+    ],
+    "status": "rendered"
   }
 ]
