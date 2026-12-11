@@ -1,0 +1,103 @@
+{
+  "idea": {
+    "title": "The whispering hour",
+    "angle": "mini-drama",
+    "format": "story",
+    "summary": "Fiction: a stranger whispers on a call because her little sister fell asleep on her lap, and the other caller whispers back for an hour; a gentle, sleepy twist unlike the lift and cat dramas.",
+    "hookOptions": [
+      "A stranger whispered for an hour",
+      "She whispered. So did I.",
+      "Why is she whispering?",
+      "The quietest call ever",
+      "Two strangers, one whisper"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "A stranger",
+        "whispered",
+        "for an hour"
+      ],
+      "highlight": "for an hour",
+      "say": "A stranger whispered to him for an hour, and he whispered right back."
+    },
+    {
+      "type": "chat",
+      "avatar": "AmaraLDN",
+      "name": "Calm Pretzel",
+      "messages": [
+        {
+          "from": "them",
+          "text": "sorry, i have to whisper"
+        },
+        {
+          "from": "me",
+          "text": "ok. why am i whispering too"
+        },
+        {
+          "from": "them",
+          "text": "no idea. keep going"
+        }
+      ],
+      "say": "He picked up, and she was already whispering, so he did too."
+    },
+    {
+      "type": "prop",
+      "prop": "sleeping-sister",
+      "move": "float",
+      "on": "asleep",
+      "text": "SHHH",
+      "textOn": "asleep",
+      "say": "Her little sister had fallen asleep on her lap, and she didn't dare move."
+    },
+    {
+      "type": "count",
+      "items": [
+        {
+          "value": "1 hour",
+          "label": "of whispering",
+          "on": "hour"
+        },
+        {
+          "value": "0",
+          "label": "words above a whisper",
+          "on": "nothing"
+        }
+      ],
+      "say": "So he whispered back for an hour, about toast, rain and nothing."
+    },
+    {
+      "type": "call",
+      "avatar": "AmaraLDN",
+      "name": "Calm Pretzel",
+      "label": "Still whispering",
+      "say": "Then the little sister woke up, and whispered hello too."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Who would you whisper with?",
+      "say": "Find yours on randomtalker.com."
+    }
+  ],
+  "props": [
+    {
+      "name": "sleeping-sister",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"340\" rx=\"150\" ry=\"22\" fill=\"#000\" opacity=\".15\"/><rect x=\"50\" y=\"230\" width=\"300\" height=\"100\" rx=\"45\" fill=\"#e8744f\"/><rect x=\"60\" y=\"236\" width=\"130\" height=\"30\" rx=\"15\" fill=\"#f29a78\"/><circle cx=\"130\" cy=\"200\" r=\"70\" fill=\"#f2c29b\"/><path d=\"M65 190 Q70 120 135 125 Q200 130 195 195 Q150 150 65 190Z\" fill=\"#3b2a22\"/><circle cx=\"105\" cy=\"135\" r=\"14\" fill=\"#3b2a22\"/><circle cx=\"150\" cy=\"135\" r=\"14\" fill=\"#3b2a22\"/><path d=\"M100 205 Q112 215 124 205\" stroke=\"#3b2a22\" stroke-width=\"5\" fill=\"none\"/><path d=\"M142 205 Q154 215 166 205\" stroke=\"#3b2a22\" stroke-width=\"5\" fill=\"none\"/><ellipse cx=\"92\" cy=\"228\" rx=\"12\" ry=\"8\" fill=\"#ec9a8c\" opacity=\".7\"/><ellipse cx=\"168\" cy=\"228\" rx=\"12\" ry=\"8\" fill=\"#ec9a8c\" opacity=\".7\"/><rect x=\"150\" y=\"260\" width=\"200\" height=\"70\" rx=\"30\" fill=\"#5b8fd6\"/><rect x=\"160\" y=\"266\" width=\"110\" height=\"18\" rx=\"9\" fill=\"#86b0ec\"/><circle cx=\"310\" cy=\"250\" r=\"28\" fill=\"#f2c29b\"/></svg>"
+    }
+  ],
+  "post": {
+    "caption": "A made-up story about two strangers and one very quiet hour. Who would you whisper with at 1 AM? Someone's always out there. Try it on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#strangers",
+      "#minidrama",
+      "#voicechat",
+      "#storytime"
+    ],
+    "youtubeTitle": "A stranger whispered for an hour #shorts",
+    "xText": "A short story about two strangers who whispered for an hour. randomtalker.com"
+  }
+}

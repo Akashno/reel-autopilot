@@ -785,5 +785,17 @@
       "Brisk Noodle"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-11-1300",
+    "title": "The whispering hour",
+    "angle": "mini-drama",
+    "summary": "Fiction: a stranger whispers on a call because her little sister fell asleep on her lap, and the other caller whispers back for an hour; a gentle, sleepy twist unlike the lift and cat dramas.",
+    "hook": "A stranger whispered for an hour",
+    "scenes": "hook>chat>prop>count>call>end",
+    "names": [
+      "Calm Pretzel"
+    ],
+    "status": "rendered"
   }
 ]
