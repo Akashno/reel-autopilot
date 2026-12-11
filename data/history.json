@@ -797,5 +797,17 @@
       "Calm Pretzel"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-11-1900",
+    "title": "Goodnight to the street",
+    "angle": "thread-2am-dare",
+    "summary": "Two sleepless strangers dare each other to whisper goodnight out of the window, and a neighbour answers; the dare is aimed at the street, not at mum.",
+    "hook": "she dared me to say goodnight to the street",
+    "scenes": "thread>end",
+    "names": [
+      "Lanky Teapot"
+    ],
+    "status": "rendered"
   }
 ]
