@@ -809,5 +809,17 @@
       "Lanky Teapot"
     ],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-12-1300",
+    "title": "The wrong number plate",
+    "angle": "true-stranger-stories",
+    "summary": "In 2016 grandmother Wanda Dench texted the wrong number; the teenager who got it, Jamal Hinton, asked for a plate, and they have shared Thanksgiving ever since.",
+    "hook": "A wrong text got him a plate",
+    "scenes": "hook>prop>chat>people>bigword>end",
+    "names": [
+      "Cozy Pumpkin"
+    ],
+    "status": "rendered"
   }
 ]
