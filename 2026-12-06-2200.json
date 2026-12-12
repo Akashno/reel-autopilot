@@ -1,0 +1,81 @@
+{
+  "idea": {
+    "title": "Sounds behind the caller",
+    "angle": "share-caller-types",
+    "format": "share",
+    "summary": "Caller types told by the sound behind them (one sec, pressure cooker, windy walker, mummy, your own fan), opened on a POV with a question before the end.",
+    "hookOptions": [
+      "POV: a stranger says 'one sec', then a pressure cooker",
+      "Every caller has a sound behind them",
+      "Third whistle. Still on the call.",
+      "Who is that shouting in the background?",
+      "You hear their mum before you hear them"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "pov",
+      "text": "A stranger says 'one sec' and you hear a pressure cooker",
+      "say": "He said one sec. Then the cooker whistled. Third time."
+    },
+    {
+      "type": "cards",
+      "title": "the sounds behind every caller",
+      "items": [
+        {
+          "title": "the 'one sec' one",
+          "line": "One sec turns into four minutes of silence",
+          "on": "one sec"
+        },
+        {
+          "title": "the pressure cooker one",
+          "line": "Third whistle. Now they're gone for ten minutes.",
+          "on": "cooker"
+        },
+        {
+          "title": "the windy walker",
+          "line": "Wind is the main speaker. You catch every fourth word",
+          "on": "walks"
+        },
+        {
+          "title": "mummy in the background",
+          "line": "'Beta, who is that?' 'Nobody, mummy.'",
+          "on": "mummy"
+        },
+        {
+          "title": "you, with the fan on",
+          "line": "Everyone hears it but you. Sorry, one sec.",
+          "on": "fan"
+        }
+      ],
+      "cta": "send this to your #2",
+      "say": "One sec, the cooker, windy walks, mummy, your fan. Which one are you?"
+    },
+    {
+      "type": "question",
+      "question": "Which sound is behind you right now?",
+      "a": "Cooker",
+      "b": "Mummy",
+      "say": "Be honest. We can hear it."
+    },
+    {
+      "type": "end",
+      "tagline": "Next caller might be the cooker.",
+      "ask": "What did mummy shout in the background?",
+      "say": "Your next stranger is probably cooking. randomtalker.com"
+    }
+  ],
+  "post": {
+    "caption": "Every caller has a sound behind them. Send this to the friend who says 'one sec' and disappears. What did mummy shout in the background? Your next stranger is probably cooking. Try a call on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#voicechat",
+      "#talktostrangers",
+      "#relatable",
+      "#desi",
+      "#sendthis"
+    ],
+    "youtubeTitle": "He said one sec. Then the pressure cooker went off #shorts",
+    "xText": "Every caller has a sound behind them. Which one are you? randomtalker.com"
+  }
+}

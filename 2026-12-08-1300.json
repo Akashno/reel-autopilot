@@ -1,0 +1,108 @@
+{
+  "idea": {
+    "title": "The chat room in the coup",
+    "angle": "history-of-stranger-chat",
+    "format": "story",
+    "hookOptions": [
+      "A chat room reported a coup",
+      "Strangers typed the news when TV went quiet",
+      "IRC was used during a media blackout",
+      "A Finnish chat tool covered a coup",
+      "Nobody trusted the news. They went to chat."
+    ],
+    "summary": "IRC, a chat system made in Finland in 1988, was used to report on the 1991 Soviet coup attempt during a media blackout; new vs earlier history reels on Bell, Chatroulette and Omegle.",
+    "sources": [
+      "Wikipedia: Internet Relay Chat: created in 1988 by Jarkko Oikarinen at the University of Oulu, Finland",
+      "Wikipedia: Internet Relay Chat: IRC was used to report on the 1991 Soviet coup d'etat attempt throughout a media blackout"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "A chat room",
+        "reported a coup"
+      ],
+      "highlight": "reported a coup",
+      "say": "A chat room reported a coup when the news went quiet."
+    },
+    {
+      "type": "photo",
+      "query": "University of Oulu campus Finland",
+      "caption": "Oulu, Finland",
+      "on": "1988",
+      "say": "It was built in 1988 at a Finnish university, and it was called IRC."
+    },
+    {
+      "type": "count",
+      "items": [
+        {
+          "value": "1988",
+          "label": "IRC is built",
+          "on": "1988"
+        },
+        {
+          "value": "1991",
+          "label": "Coup attempt",
+          "on": "1991"
+        }
+      ],
+      "say": "That was 1988. Then in 1991, a coup attempt began in the Soviet Union."
+    },
+    {
+      "type": "bigword",
+      "word": "Blackout",
+      "sub": "News was restricted",
+      "say": "With a media blackout, people used IRC to report what was happening."
+    },
+    {
+      "type": "photo",
+      "query": "August 1991 Soviet coup attempt tanks Moscow",
+      "caption": "Moscow, August 1991",
+      "on": "typed",
+      "say": "Updates went out to the world, one typed line at a time."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "What would you type first?",
+      "say": "Find someone on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "IRC, a chat system built in Finland in 1988, was used to report on the 1991 Soviet coup attempt while the media was under a blackout. Strangers typing to strangers. What would you type first? Talk to someone new on randomtalker.com. Someone's always out there.\n\nPhotos via Wikimedia Commons: Mikko J. Putkonen (Methem), CC BY 4.0; Almog (Public domain)",
+    "hashtags": [
+      "#randomtalker",
+      "#history",
+      "#internet",
+      "#didyouknow",
+      "#strangers"
+    ],
+    "youtubeTitle": "A chat room reported a coup #shorts",
+    "xText": "In 1991, a chat system called IRC was used to report a coup during a media blackout. Talk to a stranger: randomtalker.com"
+  },
+  "photos": [
+    {
+      "query": "University of Oulu campus Finland",
+      "title": "File:University of Oulu, Linnanmaa campus 20250524 017.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/University_of_Oulu%2C_Linnanmaa_campus_20250524_017.jpg/1280px-University_of_Oulu%2C_Linnanmaa_campus_20250524_017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:University_of_Oulu,_Linnanmaa_campus_20250524_017.jpg",
+      "width": 1280,
+      "height": 960,
+      "licence": "CC BY 4.0",
+      "artist": "Mikko J. Putkonen (Methem)",
+      "description": "A view from the Linnanmaa campus of the University of Oulu in Finland. On the right is the main entrance of the university, door 2T."
+    },
+    {
+      "query": "August 1991 Soviet coup attempt tanks Moscow",
+      "title": "File:1991 coup attempt1.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/1991_coup_attempt1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:1991_coup_attempt1.jpg",
+      "width": 1280,
+      "height": 847,
+      "licence": "Public domain",
+      "artist": "Almog",
+      "description": "T-80 UD tanks in the Red square during the 1991 Soviet coup d'etat attempt . Location: Northern ramp of Bolshoy Moskvoretsky Bridge (not exactly Red Square, some 200 meters south from its formal south"
+    }
+  ]
+}

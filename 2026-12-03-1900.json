@@ -1,0 +1,94 @@
+{
+  "idea": {
+    "title": "Grumpy until 11:58",
+    "angle": "thread-wholesome-turn",
+    "format": "thread",
+    "summary": "A one-word grumpy stranger turns out to be spending his birthday alone; the chat ends on the first happy birthday he got all day.",
+    "hookOptions": [
+      "he said 'what' to everything until 11:58",
+      "my stranger was rude, then said it was his birthday",
+      "nobody called him all day. then me.",
+      "he hated talking, but not at midnight"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "he was rude until 11:58 PM",
+      "highlight": "11:58 PM",
+      "avatar": "KenjiJP",
+      "name": "Frosty Brick",
+      "say": "He was rude to me until eleven fifty-eight.",
+      "messages": [
+        {
+          "from": "them",
+          "text": "what"
+        },
+        {
+          "from": "me",
+          "text": "hi. how's your night going?"
+        },
+        {
+          "from": "them",
+          "text": "it's a night"
+        },
+        {
+          "from": "me",
+          "text": "rough day?"
+        },
+        {
+          "from": "them",
+          "text": "i said it's fine"
+        },
+        {
+          "from": "me",
+          "text": "ok. then i'll tell you about my burnt sandwich"
+        },
+        {
+          "from": "them",
+          "text": "...burnt how"
+        },
+        {
+          "from": "me",
+          "text": "black edges. i ate it anyway. it's 11:58 btw"
+        },
+        {
+          "from": "them",
+          "text": "why do you care what time it is",
+          "beat": true
+        },
+        {
+          "from": "me",
+          "text": "you still have two minutes of birthday left"
+        },
+        {
+          "from": "me",
+          "text": "happy birthday, frosty brick"
+        },
+        {
+          "from": "them",
+          "text": "first one i got all day. keep talking about the sandwich",
+          "beat": true
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's awake to say it.",
+      "ask": "Who needs a message tonight?",
+      "say": "Say hi tonight on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Some people are rude because they're tired of waiting for someone to ask. Who would you check on tonight?\n\nSay hi to someone new on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#strangers",
+      "#wholesome",
+      "#latenight",
+      "#talktostrangers"
+    ],
+    "youtubeTitle": "he was rude until 11:58 PM #shorts",
+    "xText": "He answered 'what' to everything. Then it was 11:58 and his birthday. randomtalker.com"
+  }
+}

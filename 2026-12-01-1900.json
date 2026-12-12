@@ -1,0 +1,84 @@
+{
+  "idea": {
+    "title": "Uno in his head",
+    "angle": "thread-ludo-trash-talk",
+    "format": "thread",
+    "summary": "A cocky stranger is one card from winning at UNO but forgets to say it; the last message is the comeback that wins.",
+    "hookOptions": [
+      "he forgot to say uno",
+      "he said uno in his head",
+      "one card left and so much confidence",
+      "he trash talked me in UNO",
+      "my UNO opponent had a plan"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "he forgot to say uno",
+      "highlight": "forgot",
+      "avatar": "LeoRio",
+      "name": "Cocky Walrus",
+      "say": "He forgot to say uno.",
+      "messages": [
+        {
+          "from": "them",
+          "text": "one card left. start practising your loser face"
+        },
+        {
+          "from": "me",
+          "text": "bold. you haven't said uno"
+        },
+        {
+          "from": "them",
+          "text": "i said it in my head"
+        },
+        {
+          "from": "me",
+          "text": "cute. draw two",
+          "beat": true
+        },
+        {
+          "from": "them",
+          "text": "fine. i still have three cards and a plan"
+        },
+        {
+          "from": "me",
+          "text": "does the plan include a skip"
+        },
+        {
+          "from": "them",
+          "text": "...no"
+        },
+        {
+          "from": "me",
+          "text": "skip, reverse, wild, done. say bye in your head"
+        }
+      ]
+    },
+    {
+      "type": "games",
+      "pick": "uno",
+      "headline": "UNO, inside the call",
+      "say": "UNO is right there in the call, trash talk included."
+    },
+    {
+      "type": "end",
+      "tagline": "Say uno out loud",
+      "ask": "Best comeback you've ever used?",
+      "say": "Challenge a stranger on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "He was one card from winning. He said uno in his head.\n\nWhat's the best comeback you've ever used? Play UNO, Ludo and more with a stranger inside the call on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#uno",
+      "#trashtalk",
+      "#strangers",
+      "#funny"
+    ],
+    "youtubeTitle": "he forgot to say uno #shorts",
+    "xText": "He said uno in his head. The game did not hear it. randomtalker.com"
+  }
+}
