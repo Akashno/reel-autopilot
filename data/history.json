@@ -821,5 +821,15 @@
       "Cozy Pumpkin"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-12-2200",
+    "title": "First words, five callers",
+    "angle": "share-first-call",
+    "summary": "Five callers sorted by what they do in the first seconds after pickup (mic check, breather, instant storyteller, over-greeter, you), opened on a breathing POV; new vs the earlier hiiii opener reel.",
+    "hook": "POV: a stranger picks up and just breathes for five seconds",
+    "scenes": "pov>cards>end",
+    "names": [],
+    "status": "rendered"
   }
 ]

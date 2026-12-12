@@ -1,0 +1,73 @@
+{
+  "idea": {
+    "title": "First words, five callers",
+    "angle": "share-first-call",
+    "format": "share",
+    "summary": "Five callers sorted by what they do in the first seconds after pickup (mic check, breather, instant storyteller, over-greeter, you), opened on a breathing POV; new vs the earlier hiiii opener reel.",
+    "hookOptions": [
+      "A stranger picks up and only breathes",
+      "Which stranger are you in 10 seconds?",
+      "He said 'can you hear me' six times",
+      "Her first words: 'ok so my cousin's wedding'",
+      "Nobody talks for the first five seconds"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "pov",
+      "text": "a stranger picks up and just breathes for five seconds",
+      "say": "Nobody talks. You can hear a fan."
+    },
+    {
+      "type": "cards",
+      "title": "first 10 seconds of a call, by type",
+      "items": [
+        {
+          "title": "The mic check",
+          "line": "'Can you hear me? Now? Hello? Can you hear me now?'",
+          "on": "Mic"
+        },
+        {
+          "title": "The breather",
+          "line": "Says nothing. You hear a fan. You both wait.",
+          "on": "breather"
+        },
+        {
+          "title": "The instant storyteller",
+          "line": "'ok so my cousin's wedding was absolutely wild'",
+          "on": "storyteller"
+        },
+        {
+          "title": "The over-greeter",
+          "line": "Hi, hello, hey, how are you, good, you? Hi again.",
+          "on": "over-greeter"
+        },
+        {
+          "title": "You, after they say hi",
+          "line": "Forget every question you rehearsed. Say 'so...'",
+          "on": "you"
+        }
+      ],
+      "cta": "send this to your #3",
+      "say": "Mic check, breather, storyteller, over-greeter, and then you."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Which one are you on a first call?",
+      "say": "Find yours on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "The first ten seconds of a call decide everything, and nobody knows what to say. Which one are you? Send this to the friend who is #3. Try a call on randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#talktostrangers",
+      "#firstcall",
+      "#relatable",
+      "#friends"
+    ],
+    "youtubeTitle": "A stranger picks up and just breathes #shorts",
+    "xText": "Mic check, breather, storyteller, over-greeter. Which one are you on a first call? randomtalker.com"
+  }
+}
