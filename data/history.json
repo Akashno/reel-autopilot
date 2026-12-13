@@ -831,5 +831,17 @@
     "scenes": "pov>cards>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-13-1300",
+    "title": "The silent commute test",
+    "angle": "stranger-science",
+    "summary": "Epley and Schroeder 2014: commuters near Chicago expected silence to be better, but those asked to talk to a stranger enjoyed the ride most; new vs liking gap and deep-talk reels.",
+    "hook": "Silent commutes lose to strangers",
+    "scenes": "hook>photo>people>bigword>match>end",
+    "names": [
+      "Sleepy Kettle"
+    ],
+    "status": "rendered"
   }
 ]

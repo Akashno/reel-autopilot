@@ -1,0 +1,102 @@
+{
+  "idea": {
+    "title": "The silent commute test",
+    "angle": "stranger-science",
+    "format": "story",
+    "summary": "Epley and Schroeder 2014: commuters near Chicago expected silence to be better, but those asked to talk to a stranger enjoyed the ride most; new vs liking gap and deep-talk reels.",
+    "hookOptions": [
+      "Silent commutes lose to strangers",
+      "Nobody wanted to talk on the train",
+      "Your quiet commute is not as nice as you think",
+      "Train riders were wrong about strangers",
+      "Commuters expected silence to win. It lost."
+    ],
+    "sources": [
+      "Epley & Schroeder (2014), 'Mistakenly seeking solitude', Journal of Experimental Psychology: General: commuters on Chicago-area trains and buses were assigned to connect with a stranger, keep to themselves, or commute as usual.",
+      "Finding: commuters expected solitude to be more pleasant, but those in the connection condition reported the most positive commute."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Silent commutes",
+        "lose to strangers"
+      ],
+      "highlight": "lose to strangers",
+      "say": "Commuters expected silence to be better, but talking to a stranger won."
+    },
+    {
+      "type": "photo",
+      "query": "Chicago L train commuters Brown Line platform",
+      "caption": "Near Chicago",
+      "say": "Near Chicago, researchers asked train and bus riders to try one of three things.",
+      "on": "three"
+    },
+    {
+      "type": "people",
+      "people": [
+        {
+          "label": "Talk",
+          "avatar": "MayaDelhi",
+          "on": "Talk"
+        },
+        {
+          "label": "Stay quiet",
+          "avatar": "KenjiJP",
+          "on": "quiet"
+        },
+        {
+          "label": "As usual",
+          "avatar": "AmaraLDN",
+          "on": "usual"
+        }
+      ],
+      "say": "Talk to someone, stay quiet, or just commute as usual."
+    },
+    {
+      "type": "bigword",
+      "word": "Talkers",
+      "sub": "Epley and Schroeder, 2014",
+      "say": "The talkers enjoyed it most, even though everyone predicted the opposite."
+    },
+    {
+      "type": "match",
+      "avatar": "LeoRio",
+      "name": "Sleepy Kettle",
+      "say": "You don't need a train. A stranger is one tap away."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Would you talk on the train?",
+      "say": "Try it tonight on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Researchers asked commuters near Chicago to talk to a stranger, stay quiet, or ride as usual. Everyone expected quiet to win. The talkers enjoyed the ride most (Epley and Schroeder, 2014).\n\nWould you talk on the train? Tell us below.\n\nSomeone's always out there. Try it on randomtalker.com\n\nPhotos via Wikimedia Commons: National Transportation Safety Board (NTSB) (Public domain)",
+    "hashtags": [
+      "#randomtalker",
+      "#psychology",
+      "#strangers",
+      "#commute",
+      "#talktostrangers",
+      "#didyouknow"
+    ],
+    "youtubeTitle": "Silent commutes lose to strangers #shorts",
+    "xText": "Commuters expected silence to win. Talking to a stranger did. Someone's always out there. randomtalker.com"
+  },
+  "photos": [
+    {
+      "query": "Chicago L train commuters Brown Line platform",
+      "title": "File:Railroad Accident Report Illinois Central Gulf commuter train collision - EXCERPT FROM ICG CHICAGO DIVISION, ELECTRIC TRAIN TIME TABLE N0. 5.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Railroad_Accident_Report_Illinois_Central_Gulf_commuter_train_collision_-_EXCERPT_FROM_ICG_CHICAGO_DIVISION%2C_ELECTRIC_TRAIN_TIME_TABLE_N0._5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Railroad_Accident_Report_Illinois_Central_Gulf_commuter_train_collision_-_EXCERPT_FROM_ICG_CHICAGO_DIVISION,_ELECTRIC_TRAIN_TIME_TABLE_N0._5.jpg",
+      "width": 1280,
+      "height": 1435,
+      "licence": "Public domain",
+      "artist": "National Transportation Safety Board (NTSB)",
+      "description": "EXCERPT FROM ICG CHICAGO DIVISION, ELECTRIC TRAIN TIME TABLE N0. 5"
+    }
+  ]
+}
