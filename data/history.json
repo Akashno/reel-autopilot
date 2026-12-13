@@ -843,5 +843,17 @@
       "Sleepy Kettle"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-13-1900",
+    "title": "Welcome back to the yard",
+    "angle": "thread-ludo-trash-talk",
+    "summary": "A stranger trash talks in Ludo while his token is almost home, and the last message is the 1 that sends him back; Ludo and the yard callback, unlike the UNO reel.",
+    "hook": "he trash talked me at ludo for ten minutes",
+    "scenes": "thread>games>end",
+    "names": [
+      "Rowdy Biscuit"
+    ],
+    "status": "rendered"
   }
 ]
