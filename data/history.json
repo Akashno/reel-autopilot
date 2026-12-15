@@ -865,5 +865,17 @@
     "scenes": "hook>cards>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-15-1900",
+    "title": "The grammar police",
+    "angle": "thread-wholesome-turn",
+    "summary": "A stranger corrects every word of my English, then admits he used to check his daughter's homework every night and has no one to correct now.",
+    "hook": "he corrected every sentence i said",
+    "scenes": "thread>question>end",
+    "names": [
+      "Tidy Walrus"
+    ],
+    "status": "rendered"
   }
 ]
