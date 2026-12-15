@@ -877,5 +877,15 @@
       "Tidy Walrus"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-15-2200",
+    "title": "Last seen 2:07 AM",
+    "angle": "share-2am-friends",
+    "summary": "Five friends told by what their last seen says at 2 AM, opened on a last-seen time and ending on the one who always answers; new vs the reply-types reel.",
+    "hook": "Last seen 2:07 AM.",
+    "scenes": "hook>cards>bigword>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
