@@ -887,5 +887,17 @@
     "scenes": "hook>cards>bigword>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-16-1300",
+    "title": "Ahoy, who's there?",
+    "angle": "history-of-stranger-chat",
+    "summary": "Bell suggested 'ahoy' as the telephone greeting but Edison's 'hello' won; a fresh take on the first word said to a stranger on the phone.",
+    "hook": "Bell wanted you to say “ahoy”",
+    "scenes": "hook>photo>bigword>photo>match>end",
+    "names": [
+      "Brave Parrot"
+    ],
+    "status": "rendered"
   }
 ]
