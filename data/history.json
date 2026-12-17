@@ -899,5 +899,17 @@
       "Brave Parrot"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-17-1900",
+    "title": "Damp sock test",
+    "angle": "thread-bot-or-human",
+    "summary": "A stranger tests me with human-only questions until a damp sock convinces him, then I ask him to prove it and he admits he failed a captcha three times.",
+    "hook": "he made me prove i wasn't a bot",
+    "scenes": "thread>call>end",
+    "names": [
+      "Soggy Compass"
+    ],
+    "status": "rendered"
   }
 ]
