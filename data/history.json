@@ -911,5 +911,15 @@
       "Soggy Compass"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-17-2200",
+    "title": "You too, waiter",
+    "angle": "share-english-learner",
+    "summary": "Five kind 'said the wrong reply' moments for English learners, opened on the waiter and 'you too', ending on a say-it-wrong-fast or right-late choice.",
+    "hook": "Waiter: enjoy. You: you too.",
+    "scenes": "hook>cards>question>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
