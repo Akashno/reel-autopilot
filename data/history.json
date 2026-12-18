@@ -931,5 +931,17 @@
     "scenes": "hook>photo>bigword>photo>bigword>end",
     "names": [],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-18-1900",
+    "title": "Three second dunk",
+    "angle": "thread-hot-take",
+    "summary": "A dry-biscuit fan and a chai dunker argue over the three second rule, and the dunker admits he started counting ten messages ago and it's soup now.",
+    "hook": "he called dry biscuit people cowards",
+    "scenes": "thread>rating>end",
+    "names": [
+      "Crispy Lemur"
+    ],
+    "status": "rendered"
   }
 ]
