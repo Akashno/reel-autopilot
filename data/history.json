@@ -943,5 +943,15 @@
       "Crispy Lemur"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-18-2200",
+    "title": "Four seconds of silence",
+    "angle": "share-caller-types",
+    "summary": "Five caller types sorted by what they do in an awkward silence on a call, ending on the viewer who whispers hello; new vs earlier sound-behind, first-words and 2 AM caller reels.",
+    "hook": "4 seconds of silence. Someone has to talk.",
+    "scenes": "bigword>cards>question>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
