@@ -921,5 +921,15 @@
     "scenes": "hook>cards>question>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-18-1300",
+    "title": "Robot means forced labour",
+    "angle": "english-word-stories",
+    "summary": "Robot comes from Czech robota, forced labour, used in Karel Čapek's 1920 play R.U.R. and credited to his painter brother Josef; ends on talking to a real human.",
+    "hook": "Robot first meant forced labour",
+    "scenes": "hook>photo>bigword>photo>bigword>end",
+    "names": [],
+    "status": "rendered"
   }
 ]

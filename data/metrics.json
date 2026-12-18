@@ -1412,8 +1412,8 @@
     }
   },
   "2026-12-09-2200": {
-    "fetchedAt": "2026-12-17T14:40:13.465Z",
-    "final": false,
+    "fetchedAt": "2026-12-18T01:31:19.873Z",
+    "final": true,
     "stats": {
       "instagram": {
         "reactions": 0,
@@ -1444,7 +1444,7 @@
     }
   },
   "2026-12-10-1300": {
-    "fetchedAt": "2026-12-17T14:40:13.465Z",
+    "fetchedAt": "2026-12-18T01:31:19.873Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1476,7 +1476,7 @@
     }
   },
   "2026-12-10-1900": {
-    "fetchedAt": "2026-12-17T14:40:13.465Z",
+    "fetchedAt": "2026-12-18T01:31:19.873Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1508,7 +1508,7 @@
     }
   },
   "2026-12-11-1300": {
-    "fetchedAt": "2026-12-17T14:40:13.465Z",
+    "fetchedAt": "2026-12-18T01:31:19.873Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1526,36 +1526,36 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 202,
-        "reach": 188,
+        "impressions": 203,
+        "reach": 189,
         "shares": 0,
         "clicks": 0
       },
       "youtube": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 14.29,
-        "views": 7
+        "engagementRate": 11.11,
+        "views": 9
       }
     }
   },
   "2026-12-11-1900": {
-    "fetchedAt": "2026-12-17T14:40:13.465Z",
+    "fetchedAt": "2026-12-18T01:31:19.873Z",
     "final": false,
     "stats": {
       "facebook": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 213,
-        "reach": 197,
+        "impressions": 214,
+        "reach": 198,
         "shares": 0,
         "clicks": 0
       }
     }
   },
   "2026-12-12-1300": {
-    "fetchedAt": "2026-12-17T14:40:13.465Z",
+    "fetchedAt": "2026-12-18T01:31:19.873Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1581,13 +1581,13 @@
       "youtube": {
         "reactions": 1,
         "comments": 0,
-        "engagementRate": 16.67,
-        "views": 6
+        "engagementRate": 14.29,
+        "views": 7
       }
     }
   },
   "2026-12-12-2200": {
-    "fetchedAt": "2026-12-17T14:40:13.465Z",
+    "fetchedAt": "2026-12-18T01:31:19.873Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1613,7 +1613,7 @@
     }
   },
   "2026-12-13-1300": {
-    "fetchedAt": "2026-12-17T14:40:13.465Z",
+    "fetchedAt": "2026-12-18T01:31:19.873Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1645,7 +1645,7 @@
     }
   },
   "2026-12-13-1900": {
-    "fetchedAt": "2026-12-17T14:40:13.465Z",
+    "fetchedAt": "2026-12-18T01:31:19.873Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1671,7 +1671,7 @@
     }
   },
   "2026-12-15-1900": {
-    "fetchedAt": "2026-12-17T14:40:13.465Z",
+    "fetchedAt": "2026-12-18T01:31:19.873Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1689,8 +1689,8 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 200,
-        "reach": 195,
+        "impressions": 201,
+        "reach": 196,
         "shares": 0,
         "clicks": 0
       },
@@ -1703,7 +1703,7 @@
     }
   },
   "2026-12-16-1300": {
-    "fetchedAt": "2026-12-17T14:40:13.465Z",
+    "fetchedAt": "2026-12-18T01:31:19.873Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1718,13 +1718,34 @@
         "reach": 28
       },
       "facebook": {
-        "reactions": 11,
+        "reactions": 12,
         "comments": 0,
         "engagementRate": 0.29,
-        "impressions": 5256,
-        "reach": 4716,
+        "impressions": 5472,
+        "reach": 4815,
         "shares": 0,
         "clicks": 4
+      },
+      "youtube": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 1
+      }
+    }
+  },
+  "2026-12-17-1900": {
+    "fetchedAt": "2026-12-18T01:31:19.873Z",
+    "final": false,
+    "stats": {
+      "facebook": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 41,
+        "reach": 16,
+        "shares": 0,
+        "clicks": 0
       },
       "youtube": {
         "reactions": 0,
