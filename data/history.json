@@ -953,5 +953,17 @@
     "scenes": "bigword>cards>question>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-19-1900",
+    "title": "Laundry since Tuesday",
+    "angle": "thread-overshare",
+    "summary": "One polite 'what are you up to' and a stranger admits his laundry has sat in the machine since Tuesday, ending on him wearing his little sister's tracksuit and it fits.",
+    "hook": "i asked what he was up to today",
+    "scenes": "thread>count>end",
+    "names": [
+      "Fuzzy Radish"
+    ],
+    "status": "rendered"
   }
 ]
