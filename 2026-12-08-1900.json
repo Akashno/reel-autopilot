@@ -1,0 +1,97 @@
+{
+  "idea": {
+    "title": "Kal means both",
+    "angle": "thread-lost-in-translation",
+    "format": "thread",
+    "hookOptions": [
+      "she said her exam was kal. i panicked",
+      "my exam is kal. yesterday or tomorrow?",
+      "one hindi word broke our whole chat",
+      "i asked how her exam went. it hadn't happened",
+      "kal means two days at once"
+    ],
+    "summary": "A learner and a Hindi speaker argue over 'kal', which means both yesterday and tomorrow, and the last message uses kal again so the confusion never ends."
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "i asked how her exam went. it hadn't happened",
+      "highlight": "hadn't happened",
+      "avatar": "PriyaMumbai",
+      "name": "Kind Mango",
+      "say": "She said her exam was kal. I panicked.",
+      "messages": [
+        {
+          "from": "them",
+          "text": "my exam is kal, so i can't talk long"
+        },
+        {
+          "from": "me",
+          "text": "oh no, how did it go??"
+        },
+        {
+          "from": "them",
+          "text": "it hasn't happened yet"
+        },
+        {
+          "from": "me",
+          "text": "but you said kal. kal is yesterday, i googled it"
+        },
+        {
+          "from": "them",
+          "text": "kal is also tomorrow"
+        },
+        {
+          "from": "me",
+          "text": "one word for both days?? how do you plan anything",
+          "beat": true
+        },
+        {
+          "from": "them",
+          "text": "you just know"
+        },
+        {
+          "from": "me",
+          "text": "that is not a system"
+        },
+        {
+          "from": "them",
+          "text": "fine. same word, both days. my exam is tomorrow"
+        },
+        {
+          "from": "me",
+          "text": "ok. good luck for yesterday"
+        },
+        {
+          "from": "them",
+          "text": "thanks. i'll tell you kal how it went"
+        }
+      ]
+    },
+    {
+      "type": "appclip",
+      "clip": "translate",
+      "headline": "Tap to translate",
+      "sub": "Hindi in, English out",
+      "say": "Hindi message you can't read? Tap it, and it translates to English."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Which word confuses you most?",
+      "say": "Find your own kal on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "One word, two days. Hindi speakers, how do you explain kal?\n\nWhich word confuses you most? Tell us below.\n\nSomeone's always out there. Try it on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#hindi",
+      "#learnenglish",
+      "#languagelearning",
+      "#desi"
+    ],
+    "youtubeTitle": "She said her exam was kal. I panicked #shorts",
+    "xText": "kal means yesterday. kal also means tomorrow. good luck. randomtalker.com"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "idea": {
+    "title": "You too, waiter",
+    "angle": "share-english-learner",
+    "format": "share",
+    "summary": "Five kind 'said the wrong reply' moments for English learners, opened on the waiter and 'you too', ending on a say-it-wrong-fast or right-late choice.",
+    "hookOptions": [
+      "Waiter said enjoy. I said you too.",
+      "I rehearse every sentence first",
+      "Nodding when you didn't get it",
+      "Happy birthday. Same to you.",
+      "Perfect reply, ten seconds late"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Waiter: enjoy.",
+        "You: you too."
+      ],
+      "highlight": "you too",
+      "say": "Waiter said enjoy your meal. You said you too."
+    },
+    {
+      "type": "cards",
+      "title": "wrong replies we still love",
+      "items": [
+        {
+          "title": "The cinema one",
+          "line": "Guy says enjoy the movie. 'You too, bro.'"
+        },
+        {
+          "title": "The 'same to you' one",
+          "line": "Gets a happy birthday wish and replies 'same to you'."
+        },
+        {
+          "title": "The yes to everything",
+          "line": "'Tea or coffee?' Says 'yes.' Gets both. Drinks both."
+        },
+        {
+          "title": "The rehearser",
+          "line": "Perfect sentence ready. Cashier already said next."
+        },
+        {
+          "title": "You, still thinking",
+          "line": "Replaying the 'you too' from two years ago. Eyes closed."
+        }
+      ],
+      "cta": "send this to your #3",
+      "say": "Five wrong replies. Number five is you, replaying it two years later."
+    },
+    {
+      "type": "question",
+      "question": "Waiter says enjoy. You...",
+      "a": "'You too', fast",
+      "b": "'Same to you', late",
+      "say": "Wrong and fast, or right and late?"
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "say": "Say 'you too' to a stranger on randomtalker.com.",
+      "ask": "Your worst 'you too' moment?"
+    }
+  ],
+  "post": {
+    "caption": "Saying 'you too' to the waiter means you spoke English in public. That's the hard part.\nWhich card is your friend? Send it to them. Your worst 'you too' moment?\nPractise out loud with real people on randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#english",
+      "#englishlearners",
+      "#esl",
+      "#speakenglish",
+      "#relatable"
+    ],
+    "youtubeTitle": "Waiter said enjoy. I said you too. #shorts",
+    "xText": "Waiter said enjoy your meal. You said you too. Send this to the friend who did. randomtalker.com"
+  }
+}

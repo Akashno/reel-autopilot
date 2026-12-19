@@ -1,0 +1,84 @@
+{
+  "idea": {
+    "title": "Mummy's call openers decoded",
+    "angle": "share-desi-phone",
+    "format": "share",
+    "summary": "Five things an Indian mum says to open a call, decoded by what she really means, ending on the sweet 'bas yaad aayi'; new vs earlier desi-phone card reels that listed callers.",
+    "hookOptions": [
+      "Mummy: 'Ek chhota sa kaam tha'",
+      "Mummy calls at 11 PM: 'sab theek?'",
+      "She asks 'khana khaya?' every call",
+      "Her first sentence tells you everything"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Mummy calls:",
+        "'Ek chhota sa",
+        "kaam tha.'"
+      ],
+      "highlight": "kaam tha",
+      "say": "Mummy says: ek chhota sa kaam tha."
+    },
+    {
+      "type": "cards",
+      "title": "Mummy's call openers, decoded",
+      "items": [
+        {
+          "title": "'Khana khaya?'",
+          "line": "She already knows. She's checking your answer.",
+          "on": "khana"
+        },
+        {
+          "title": "'Busy ho kya?'",
+          "line": "Not a question. You're about to be busy.",
+          "on": "busy"
+        },
+        {
+          "title": "'Ek chhota sa kaam'",
+          "line": "Forty minutes. Four forms. One printer.",
+          "on": "kaam"
+        },
+        {
+          "title": "'Sab theek hai na?'",
+          "line": "11 PM. She had a dream about you.",
+          "on": "theek"
+        },
+        {
+          "title": "'Kuch nahi, bas yaad aayi'",
+          "line": "No reason. You're now smiling in the hallway.",
+          "on": "yaad"
+        }
+      ],
+      "cta": "tag the friend whose mum is #5",
+      "say": "Khana, busy, chhota kaam, sab theek, and then, bas yaad aayi."
+    },
+    {
+      "type": "question",
+      "question": "Which opener scares you most?",
+      "a": "Ek kaam tha",
+      "b": "Khana khaya?",
+      "say": "Be honest."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Mummy's opener? Pick 1 to 5",
+      "say": "Call a stranger instead: randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Every Mummy call starts with a code. Which opener is yours, 1 to 5? Send this to the friend whose mum is #5. Someone's always out there. Talk to someone new on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#desifamily",
+      "#indianmummy",
+      "#relatable",
+      "#desi"
+    ],
+    "youtubeTitle": "Mummy says 'ek chhota sa kaam tha' #shorts",
+    "xText": "Mummy's call openers, decoded. Which one is yours, 1 to 5? randomtalker.com"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "idea": {
+    "title": "Robot means forced labour",
+    "angle": "english-word-stories",
+    "format": "story",
+    "summary": "Robot comes from Czech robota, forced labour, used in Karel Čapek's 1920 play R.U.R. and credited to his painter brother Josef; ends on talking to a real human.",
+    "hookOptions": [
+      "Robot first meant forced labour",
+      "You say a slave word daily",
+      "The word robot was invented for a play",
+      "A painter invented the word robot",
+      "Robot is not a machine word"
+    ],
+    "sources": [
+      "Wikipedia: Robot: the word comes from Czech robota, forced labour, and was introduced by Karel Čapek in his play R.U.R. (1920).",
+      "Wikipedia: R.U.R.: 1920 science fiction play by Karel Čapek, Rossum's Universal Robots.",
+      "Wikipedia: Karel Čapek: he credited his brother Josef, a painter, with coining the word robot."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Robot first meant",
+        "forced labour"
+      ],
+      "highlight": "forced labour",
+      "say": "Robot never meant machine. In Czech, it meant forced labour."
+    },
+    {
+      "type": "photo",
+      "query": "R.U.R. Rossum's Universal Robots play Karel Čapek",
+      "caption": "R.U.R., a 1920 play",
+      "on": "play",
+      "say": "Writer Karel Čapek used it in his 1920 play, R.U.R."
+    },
+    {
+      "type": "bigword",
+      "word": "robota",
+      "sub": "Czech for forced labour",
+      "say": "It comes from robota, the Czech word for hard, forced work."
+    },
+    {
+      "type": "photo",
+      "query": "Karel Čapek writer portrait",
+      "caption": "Karel Čapek",
+      "on": "Karel",
+      "say": "But Karel said the word wasn't his idea."
+    },
+    {
+      "type": "bigword",
+      "word": "Josef",
+      "sub": "the painter who named it",
+      "say": "He credited his painter brother Josef. Every robot owes him a name."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Which word's origin shocked you?",
+      "say": "Talk to a real human on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "You say robot all the time. It first meant forced labour, from Czech robota, in a 1920 play, and Karel Čapek credited his painter brother Josef with the word. Which word's origin shocked you? Talk to a real human on randomtalker.com. Someone's always out there.\n\nPhotos via Wikimedia Commons: Unknown author, CC BY 1.0; re-photo by David Sedlecký (Public domain)",
+    "hashtags": [
+      "#randomtalker",
+      "#english",
+      "#learnenglish",
+      "#wordorigins",
+      "#etymology"
+    ],
+    "youtubeTitle": "Robot first meant forced labour #shorts",
+    "xText": "Robot comes from Czech robota: forced labour. Talk to a real human: randomtalker.com"
+  },
+  "photos": [
+    {
+      "query": "R.U.R. Rossum's Universal Robots play Karel Čapek",
+      "title": "File:LeslieBanksRUR.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/LeslieBanksRUR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:LeslieBanksRUR.jpg",
+      "width": 1280,
+      "height": 1688,
+      "licence": "CC BY 1.0",
+      "artist": "Unknown author",
+      "description": "Helena Glory ( Frances Carson ) questions the robot Radius ( Leslie Banks ) in Act 2 of a performance of Karel Čapek ’s play Rossumovi Univerzální Roboti ( Rossum’s Universal Robots ) at St. Martin’s "
+    },
+    {
+      "query": "Karel Čapek writer portrait",
+      "title": "File:Karel Čapek 30.léta.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Karel_%C4%8Capek_30.l%C3%A9ta.jpg/1280px-Karel_%C4%8Capek_30.l%C3%A9ta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Karel_%C4%8Capek_30.l%C3%A9ta.jpg",
+      "width": 1280,
+      "height": 1630,
+      "licence": "Public domain",
+      "artist": "re-photo by David Sedlecký",
+      "description": "Karel Čapek, Czech writer (photo from the 30th years of 20th century)"
+    }
+  ]
+}

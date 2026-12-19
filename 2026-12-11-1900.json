@@ -1,0 +1,95 @@
+{
+  "idea": {
+    "title": "Goodnight to the street",
+    "angle": "thread-2am-dare",
+    "format": "thread",
+    "summary": "Two sleepless strangers dare each other to whisper goodnight out of the window, and a neighbour answers; the dare is aimed at the street, not at mum.",
+    "hookOptions": [
+      "she dared me to say goodnight to the street",
+      "2 AM dare: open your window",
+      "i said goodnight out loud at 2 AM",
+      "awake at 2am? open your window",
+      "a stranger dared me to whisper outside"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "she dared me to say goodnight to the street",
+      "highlight": "goodnight",
+      "avatar": "AmaraLDN",
+      "name": "Lanky Teapot",
+      "say": "She dared me to say goodnight to the street.",
+      "messages": [
+        {
+          "from": "them",
+          "text": "ok dare time. we both can't sleep"
+        },
+        {
+          "from": "me",
+          "text": "fine. you first"
+        },
+        {
+          "from": "them",
+          "text": "open your window and say goodnight. out loud"
+        },
+        {
+          "from": "me",
+          "text": "to who"
+        },
+        {
+          "from": "them",
+          "text": "to whoever. the street"
+        },
+        {
+          "from": "me",
+          "text": "it's 2 am i'll wake the dogs"
+        },
+        {
+          "from": "them",
+          "text": "whisper then. a dare is a dare"
+        },
+        {
+          "from": "me",
+          "text": "ok. window's open. goodnight"
+        },
+        {
+          "from": "them",
+          "text": "and?"
+        },
+        {
+          "from": "me",
+          "text": "someone whispered goodnight back",
+          "beat": true
+        },
+        {
+          "from": "them",
+          "text": "WHAT"
+        },
+        {
+          "from": "me",
+          "text": "flat opposite. an old voice said \"goodnight beta\""
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "who would you say goodnight to?",
+      "say": "Find yours on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "A tiny 2 AM dare: open the window and say goodnight to the street. Somebody might say it back.\nWho would you say goodnight to? Tell us below.\nSomeone's always out there. randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#2am",
+      "#cantsleep",
+      "#strangers",
+      "#talktostrangers",
+      "#latenight"
+    ],
+    "youtubeTitle": "She dared me to say goodnight to the street #shorts",
+    "xText": "2 AM dare: open the window, say goodnight to the street. Someone answered. randomtalker.com"
+  }
+}

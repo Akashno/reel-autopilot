@@ -1,0 +1,88 @@
+{
+  "idea": {
+    "title": "The uneven cake",
+    "angle": "thread-overshare",
+    "format": "thread",
+    "summary": "One polite 'how's your night' and a stranger hiding in the bathroom confesses to eating his aunt's whole birthday cake, one 'evening out' slice at a time, then asks for advice on a call.",
+    "hookOptions": [
+      "i asked how his night was going",
+      "he was hiding in a bathroom. i just said hi",
+      "one polite question. one whole cake",
+      "Confession: he ate his aunt's birthday cake"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "i asked how his night was going",
+      "highlight": "his night",
+      "avatar": "LeoRio",
+      "name": "Guilty Muffin",
+      "say": "I only asked how his night was going, honestly.",
+      "messages": [
+        {
+          "from": "me",
+          "text": "hey, how's your night going?"
+        },
+        {
+          "from": "them",
+          "text": "good! well. okay. i'm hiding in the bathroom"
+        },
+        {
+          "from": "me",
+          "text": "oh. why?"
+        },
+        {
+          "from": "them",
+          "text": "i ate the cake. my aunt's birthday cake"
+        },
+        {
+          "from": "them",
+          "text": "i only wanted one slice. it was uneven"
+        },
+        {
+          "from": "me",
+          "text": "so you fixed it?"
+        },
+        {
+          "from": "them",
+          "text": "i fixed it. 11 times",
+          "beat": true
+        },
+        {
+          "from": "me",
+          "text": "what's left??"
+        },
+        {
+          "from": "them",
+          "text": "one slice. it says 'day'. happy day to her i guess"
+        }
+      ]
+    },
+    {
+      "type": "call",
+      "avatar": "LeoRio",
+      "name": "Guilty Muffin",
+      "label": "Still in the bathroom",
+      "say": "He's still in the bathroom, and now he wants advice."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "What would you tell him to do?",
+      "say": "Find yours tonight on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "You ask one polite question and get a full confession. What would you tell him to do?\n\nSomeone's always out there. Talk to a stranger on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#talktostrangers",
+      "#funnychat",
+      "#birthdaycake",
+      "#voicechat"
+    ],
+    "youtubeTitle": "i asked how his night was going #shorts",
+    "xText": "One polite question. One whole birthday cake gone. Someone's always out there. randomtalker.com"
+  }
+}

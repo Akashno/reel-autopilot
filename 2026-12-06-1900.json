@@ -1,0 +1,93 @@
+{
+  "idea": {
+    "title": "Pineapple prosecutor",
+    "angle": "thread-hot-take",
+    "format": "thread",
+    "summary": "A stranger rages against pineapple pizza for the whole chat, then admits he is eating it right now, with honey.",
+    "hookOptions": [
+      "he hated pineapple pizza. loudly.",
+      "we fought about pizza for an hour",
+      "unpopular opinion: pineapple pizza is elite",
+      "the stranger who wanted me reported over pizza",
+      "pineapple pizza almost ended our call"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "he hated pineapple pizza. loudly.",
+      "highlight": "loudly",
+      "avatar": "KenjiJP",
+      "name": "Salty Falcon",
+      "say": "He hated pineapple pizza. Loudly.",
+      "messages": [
+        {
+          "from": "me",
+          "text": "unpopular opinion: pineapple on pizza is elite"
+        },
+        {
+          "from": "them",
+          "text": "block. skip. report. all three"
+        },
+        {
+          "from": "me",
+          "text": "you haven't even tried it"
+        },
+        {
+          "from": "them",
+          "text": "i don't need to try a crime to know it's a crime"
+        },
+        {
+          "from": "me",
+          "text": "sweet and salty is a whole food group"
+        },
+        {
+          "from": "them",
+          "text": "you probably put ketchup on biryani too"
+        },
+        {
+          "from": "me",
+          "text": "no. i'm not a monster"
+        },
+        {
+          "from": "them",
+          "text": "good. we agree on one thing at least"
+        },
+        {
+          "from": "me",
+          "text": "ok be honest. what's on your pizza right now"
+        },
+        {
+          "from": "them",
+          "text": "...pineapple. and honey. please don't skip me",
+          "beat": true
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "question": "Pineapple on pizza?",
+      "a": "Crime",
+      "b": "Elite",
+      "say": "Be honest. Which side are you on?"
+    },
+    {
+      "type": "end",
+      "tagline": "Everyone has a secret topping",
+      "ask": "pineapple on pizza: yes or no?",
+      "say": "Find your pizza rival on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "He wanted me reported over a pizza topping. Then the truth came out.\n\nPineapple on pizza: yes or no? Tell us below.\n\nArgue with a stranger on randomtalker.com, link in bio.",
+    "hashtags": [
+      "#randomtalker",
+      "#pineapplepizza",
+      "#hottake",
+      "#talktostrangers",
+      "#foodie"
+    ],
+    "youtubeTitle": "he hated pineapple pizza. loudly. #shorts",
+    "xText": "He wanted me reported over pineapple pizza. Then he confessed. Argue with a stranger: randomtalker.com"
+  }
+}

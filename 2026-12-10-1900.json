@@ -1,0 +1,93 @@
+{
+  "idea": {
+    "title": "Practising on me",
+    "angle": "thread-interview-practice",
+    "format": "thread",
+    "summary": "A learner gets a tough mock interview from a stranger, and the twist is the interviewer has his own real interview at 9 AM and was practising on him.",
+    "hookOptions": [
+      "my interviewer had an interview at 9",
+      "he grilled me. he was nervous too",
+      "mock interview at midnight with a stranger",
+      "tell me about yourself, said a stranger",
+      "why should we hire you, he asked"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "my interviewer had an interview at 9",
+      "highlight": "at 9",
+      "avatar": "KenjiJP",
+      "name": "Brisk Noodle",
+      "say": "My mock interviewer had his own interview at nine.",
+      "messages": [
+        {
+          "from": "them",
+          "text": "ok sit straight. tell me about yourself"
+        },
+        {
+          "from": "me",
+          "text": "hello sir. i am rohan, final year student"
+        },
+        {
+          "from": "them",
+          "text": "good. why do you want this job"
+        },
+        {
+          "from": "me",
+          "text": "because i am hardworking and i like to learn"
+        },
+        {
+          "from": "them",
+          "text": "everyone says that. give me one real reason"
+        },
+        {
+          "from": "me",
+          "text": "my sister works there. she says people are kind",
+          "beat": true
+        },
+        {
+          "from": "them",
+          "text": "that's the answer. say that tomorrow"
+        },
+        {
+          "from": "me",
+          "text": "you're so good at this. how long have you done hr?"
+        },
+        {
+          "from": "them",
+          "text": "i don't. my interview is at 9am. i was practising on you"
+        }
+      ]
+    },
+    {
+      "type": "count",
+      "items": [
+        {
+          "value": "9 AM",
+          "label": "his real interview",
+          "on": "nine"
+        }
+      ],
+      "say": "Nine o'clock came, and neither of us was alone."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "say": "Find your practice partner on randomtalker.com.",
+      "ask": "What's your worst interview question?"
+    }
+  ],
+  "post": {
+    "caption": "He asked the hard questions. He needed the practice as much as I did.\n\nWhat's the worst interview question you've ever been asked?\n\nSomeone's always out there. Try it on randomtalker.com.",
+    "hashtags": [
+      "#randomtalker",
+      "#interviewprep",
+      "#practiceenglish",
+      "#strangers",
+      "#jobinterview"
+    ],
+    "youtubeTitle": "My mock interviewer had an interview at 9 #shorts",
+    "xText": "He grilled me in a mock interview. His real one was at 9am. randomtalker.com"
+  }
+}
