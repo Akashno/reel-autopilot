@@ -965,5 +965,15 @@
       "Fuzzy Radish"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-19-2200",
+    "title": "Speaker pe daal",
+    "angle": "share-desi-phone",
+    "summary": "Five people on a family call once someone says 'speaker pe daal', ending on the viewer whose private news now has the whole house listening; new vs the mummy openers reel.",
+    "hook": "POV: Mummy says 'speaker pe daal'. You were mid-secret.",
+    "scenes": "pov>cards>bigword>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
