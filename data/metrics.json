@@ -1555,7 +1555,7 @@
     }
   },
   "2026-12-12-1300": {
-    "fetchedAt": "2026-12-19T13:37:21.522Z",
+    "fetchedAt": "2026-12-20T02:25:30.123Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1587,7 +1587,7 @@
     }
   },
   "2026-12-12-2200": {
-    "fetchedAt": "2026-12-19T13:37:21.522Z",
+    "fetchedAt": "2026-12-20T02:25:30.123Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1613,7 +1613,7 @@
     }
   },
   "2026-12-13-1300": {
-    "fetchedAt": "2026-12-19T13:37:21.522Z",
+    "fetchedAt": "2026-12-20T02:25:30.123Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1645,7 +1645,7 @@
     }
   },
   "2026-12-13-1900": {
-    "fetchedAt": "2026-12-19T13:37:21.522Z",
+    "fetchedAt": "2026-12-20T02:25:30.123Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1671,7 +1671,7 @@
     }
   },
   "2026-12-15-1900": {
-    "fetchedAt": "2026-12-19T13:37:21.522Z",
+    "fetchedAt": "2026-12-20T02:25:30.123Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1703,7 +1703,7 @@
     }
   },
   "2026-12-16-1300": {
-    "fetchedAt": "2026-12-19T13:37:21.522Z",
+    "fetchedAt": "2026-12-20T02:25:30.123Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1735,7 +1735,7 @@
     }
   },
   "2026-12-17-1900": {
-    "fetchedAt": "2026-12-19T13:37:21.522Z",
+    "fetchedAt": "2026-12-20T02:25:30.123Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1762,12 +1762,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 1
+        "views": 2
       }
     }
   },
   "2026-12-17-2200": {
-    "fetchedAt": "2026-12-19T13:37:21.522Z",
+    "fetchedAt": "2026-12-20T02:25:30.123Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1793,7 +1793,7 @@
     }
   },
   "2026-12-18-1300": {
-    "fetchedAt": "2026-12-19T13:37:21.522Z",
+    "fetchedAt": "2026-12-20T02:25:30.123Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1825,7 +1825,7 @@
     }
   },
   "2026-12-18-1900": {
-    "fetchedAt": "2026-12-19T13:37:21.522Z",
+    "fetchedAt": "2026-12-20T02:25:30.123Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1857,7 +1857,7 @@
     }
   },
   "2026-12-18-2200": {
-    "fetchedAt": "2026-12-19T13:37:21.522Z",
+    "fetchedAt": "2026-12-20T02:25:30.123Z",
     "final": false,
     "stats": {
       "instagram": {
@@ -1879,6 +1879,27 @@
         "reach": 212,
         "shares": 0,
         "clicks": 0
+      }
+    }
+  },
+  "2026-12-19-1900": {
+    "fetchedAt": "2026-12-20T02:25:30.123Z",
+    "final": false,
+    "stats": {
+      "facebook": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0,
+        "clicks": 0
+      },
+      "youtube": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0
       }
     }
   }

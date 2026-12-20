@@ -975,5 +975,17 @@
     "scenes": "pov>cards>bigword>end",
     "names": [],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-20-1300",
+    "title": "The humming stranger",
+    "angle": "mini-drama",
+    "summary": "Fiction: a stranger hums nonstop and annoys her, until she learns he is practising happy birthday because it's nearly midnight and nobody sings it to him.",
+    "hook": "He hummed for ten minutes straight.",
+    "scenes": "hook>people>chat>prop>count>call>end",
+    "names": [
+      "Spare Button"
+    ],
+    "status": "rendered"
   }
 ]
