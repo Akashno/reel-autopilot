@@ -1,0 +1,74 @@
+{
+  "idea": {
+    "title": "Haha, but not laughing",
+    "angle": "share-texting-habits",
+    "format": "share",
+    "hookOptions": [
+      "haha. said by someone not laughing",
+      "Your friend sent 'haha' with a full stop",
+      "The 'lol' that means goodbye",
+      "Nobody laughed at that text",
+      "Send this to the one who says 'I'm dead'"
+    ],
+    "summary": "Five fake-laugh texts decoded by what they really mean, opened on a flat 'haha', ending on the viewer typing haha with a straight face; new angle on laughing in texts, not reply speed."
+  },
+  "scenes": [
+    {
+      "type": "bigword",
+      "word": "haha.",
+      "sub": "Said by someone not laughing at all",
+      "say": "Haha. Said by someone not laughing at all."
+    },
+    {
+      "type": "cards",
+      "title": "what fake laughs in texts really mean",
+      "items": [
+        {
+          "title": "The flat haha",
+          "line": "Lowercase, full stop. The face is a locked door.",
+          "on": "flat"
+        },
+        {
+          "title": "The hahahahahaha",
+          "line": "Twelve ha's, zero smiles. Pure nerves.",
+          "on": "twelve"
+        },
+        {
+          "title": "The lol goodbye",
+          "line": "It means the chat is over. Do not reply.",
+          "on": "lol"
+        },
+        {
+          "title": "The 'I'm dead'",
+          "line": "Still sending texts a minute later. Alive.",
+          "on": "dead"
+        },
+        {
+          "title": "You, typing haha",
+          "line": "Straight face, dark room, 2 AM.",
+          "on": "you"
+        }
+      ],
+      "cta": "send this to your number 2",
+      "say": "A flat haha, twelve ha's, the lol goodbye, I'm dead, and you."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Which one is your friend?",
+      "say": "Laugh for real on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Everyone has a friend who types 'haha' with a straight face. Which number is yours? Send it to them.\nA real laugh is easier on a call. Try it on randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#texting",
+      "#relatable",
+      "#friends",
+      "#groupchat"
+    ],
+    "youtubeTitle": "haha. said by someone not laughing #shorts",
+    "xText": "The flat haha. The lol goodbye. Which one is your friend? randomtalker.com"
+  }
+}
