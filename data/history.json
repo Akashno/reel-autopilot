@@ -987,5 +987,17 @@
       "Spare Button"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-20-1900",
+    "title": "Everyone clapped",
+    "angle": "thread-lost-in-translation",
+    "summary": "A stranger says he 'passed out' in 2019 and the whole family clapped; I think he fainted, and the last message reveals he graduated. Fresh vs the kal reel: an English phrase with two meanings.",
+    "hook": "he passed out in 2019. everyone clapped",
+    "scenes": "thread>end",
+    "names": [
+      "Jolly Anchor"
+    ],
+    "status": "rendered"
   }
 ]
