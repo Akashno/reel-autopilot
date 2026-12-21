@@ -1,0 +1,89 @@
+{
+  "idea": {
+    "title": "Six times, no mistakes",
+    "angle": "thread-interview-practice",
+    "format": "thread",
+    "summary": "A nervous learner rehearses 'tell me about yourself' with a stranger, who notices he said 'my english is bad' six times in perfect English; the product moment is the english interest clip.",
+    "hookOptions": [
+      "i practised my interview on a stranger",
+      "he said my answer sounded like a hostage",
+      "my english is bad, i said. six times.",
+      "interview at 10 AM. practising at 1 AM.",
+      "Nervous about your interview tomorrow?"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "i practised my interview on a stranger",
+      "highlight": "interview",
+      "avatar": "KenjiJP",
+      "name": "Wobbly Tiger",
+      "say": "I practised my interview on a stranger at one AM.",
+      "messages": [
+        {
+          "from": "them",
+          "text": "ok. tell me about yourself"
+        },
+        {
+          "from": "me",
+          "text": "i am rahul. i am a final year engineering student"
+        },
+        {
+          "from": "them",
+          "text": "stop. you said that like a hostage"
+        },
+        {
+          "from": "me",
+          "text": "sorry. i memorised it from youtube"
+        },
+        {
+          "from": "them",
+          "text": "forget the script. what did you eat today"
+        },
+        {
+          "from": "me",
+          "text": "maggi. twice. i was too nervous to cook properly"
+        },
+        {
+          "from": "them",
+          "text": "that's a better answer. funny and true"
+        },
+        {
+          "from": "me",
+          "text": "but my english is not good enough for interviews",
+          "beat": true
+        },
+        {
+          "from": "them",
+          "text": "you said 'my english is bad' six times. all perfect english"
+        }
+      ]
+    },
+    {
+      "type": "appclip",
+      "clip": "english",
+      "headline": "Practise with someone real",
+      "sub": "Add #english, get matched",
+      "say": "Add the english tag, and you get matched with someone practising too."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "what would you tell your nervous self?",
+      "say": "Find yours on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Interview tomorrow? Sometimes the best practice is a stranger who tells you to drop the script.\n\nWhat would you tell your nervous self?\n\nTry a call at randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#englishpractice",
+      "#interviewtips",
+      "#speakenglish",
+      "#strangers"
+    ],
+    "youtubeTitle": "i practised my interview on a stranger #shorts",
+    "xText": "He said 'my english is bad' six times. All perfect English. randomtalker.com"
+  }
+}

@@ -1009,5 +1009,17 @@
     "scenes": "bigword>cards>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-21-1900",
+    "title": "Six times, no mistakes",
+    "angle": "thread-interview-practice",
+    "summary": "A nervous learner rehearses 'tell me about yourself' with a stranger, who notices he said 'my english is bad' six times in perfect English; the product moment is the english interest clip.",
+    "hook": "i practised my interview on a stranger",
+    "scenes": "thread>appclip>end",
+    "names": [
+      "Wobbly Tiger"
+    ],
+    "status": "rendered"
   }
 ]
