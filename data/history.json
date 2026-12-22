@@ -1041,5 +1041,17 @@
     "scenes": "hook>prop>people>bigword>count>photo>end",
     "names": [],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-22-1900",
+    "title": "The teeth water",
+    "angle": "thread-2am-dare",
+    "summary": "A stranger dares a sleepless caller to drink water with the lights off, and the handy full glass turns out to hold grandpa's teeth; a kitchen mishap, unlike the goodnight-to-the-street dare.",
+    "hook": "the dare: drink water. no lights.",
+    "scenes": "thread>question>end",
+    "names": [
+      "Nosy Penguin"
+    ],
+    "status": "rendered"
   }
 ]
