@@ -1031,5 +1031,15 @@
     "scenes": "hook>cards>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-22-1300",
+    "title": "The colonel who became Santa",
+    "angle": "true-stranger-stories",
+    "summary": "A child reached Colonel Harry Shoup's military phone by mistake in 1955 asking for Santa, and his answer became a Christmas Eve tradition; new vs the Thanksgiving wrong-text reel.",
+    "hook": "A secret military phone rang for Santa",
+    "scenes": "hook>prop>people>bigword>count>photo>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
