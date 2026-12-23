@@ -1053,5 +1053,15 @@
       "Nosy Penguin"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-23-1300",
+    "title": "The barista experiment",
+    "angle": "stranger-science",
+    "summary": "Sandstrom and Dunn's coffee shop study: people asked to chat with the barista left in a better mood than those told to be quick; new vs the commuter study.",
+    "hook": "Chatting with a barista made people happier",
+    "scenes": "hook>photo>prop>people>prop>bigword>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
