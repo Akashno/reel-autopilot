@@ -1063,5 +1063,17 @@
     "scenes": "hook>photo>prop>people>prop>bigword>end",
     "names": [],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-23-1900",
+    "title": "The UNO card shop",
+    "angle": "thread-ludo-trash-talk",
+    "summary": "A stranger mocks my 14 UNO cards and tells me to open a card shop, then becomes its first customer with four +4s; a hoarding comeback in UNO, unlike the Ludo dice reel.",
+    "hook": "he laughed at my 14 uno cards",
+    "scenes": "thread>games>end",
+    "names": [
+      "Salty Otter"
+    ],
+    "status": "rendered"
   }
 ]

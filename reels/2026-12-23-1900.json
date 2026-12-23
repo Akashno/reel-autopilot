@@ -1,0 +1,98 @@
+{
+  "idea": {
+    "title": "The UNO card shop",
+    "angle": "thread-ludo-trash-talk",
+    "format": "thread",
+    "summary": "A stranger mocks my 14 UNO cards and tells me to open a card shop, then becomes its first customer with four +4s; a hoarding comeback in UNO, unlike the Ludo dice reel.",
+    "hookOptions": [
+      "he laughed at my 14 uno cards",
+      "he said his dog plays uno better than me",
+      "he told me to open a card shop",
+      "i had 14 cards and one plan",
+      "never mock a person holding 14 cards"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "he laughed at my 14 uno cards",
+      "highlight": "14 uno cards",
+      "avatar": "LeoRio",
+      "name": "Salty Otter",
+      "say": "He laughed at my fourteen UNO cards. Big mistake.",
+      "messages": [
+        {
+          "from": "them",
+          "text": "14 cards?? are you playing or collecting"
+        },
+        {
+          "from": "me",
+          "text": "collecting"
+        },
+        {
+          "from": "them",
+          "text": "my dog plays better than this"
+        },
+        {
+          "from": "me",
+          "text": "does your dog want to join"
+        },
+        {
+          "from": "them",
+          "text": "he's busy being undefeated. like me"
+        },
+        {
+          "from": "them",
+          "text": "one card left. UNO. cry"
+        },
+        {
+          "from": "me",
+          "text": "wow. ok"
+        },
+        {
+          "from": "them",
+          "text": "go open a card shop with all those"
+        },
+        {
+          "from": "me",
+          "text": "funny you say that",
+          "beat": true
+        },
+        {
+          "from": "them",
+          "text": "why"
+        },
+        {
+          "from": "me",
+          "text": "grand opening. you get four +4s. no returns",
+          "beat": true
+        }
+      ]
+    },
+    {
+      "type": "games",
+      "pick": "uno",
+      "headline": "One card. Then 17.",
+      "say": "He went from one card to seventeen. Lovely first customer."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Your best UNO comeback?",
+      "say": "Get your rematch on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Never laugh at someone holding 14 cards.\nWhat's your best UNO comeback? Send this to the friend who talks too much at one card.\nPlay with a stranger on a voice call: randomtalker.com\nSomeone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#uno",
+      "#unocards",
+      "#trashtalk",
+      "#gamenight",
+      "#talktostrangers"
+    ],
+    "youtubeTitle": "He laughed at my 14 UNO cards. Big mistake #shorts",
+    "xText": "never tell someone with 14 UNO cards to open a card shop. they might. randomtalker.com"
+  }
+}
