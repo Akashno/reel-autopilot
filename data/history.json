@@ -1075,5 +1075,15 @@
       "Salty Otter"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-23-2200",
+    "title": "So, what did you get in Q4?",
+    "angle": "share-exam-week",
+    "summary": "Five people in the first ten minutes after the paper, ending on the happy viewer who hears about a back page; new vs the outside-the-hall reel, which was before the exam.",
+    "hook": "\"What did you get in Q4?\"",
+    "scenes": "question>cards>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
