@@ -1085,5 +1085,17 @@
     "scenes": "question>cards>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-24-1300",
+    "title": "The rude boys on the line",
+    "angle": "history-of-stranger-chat",
+    "summary": "Early telephone operators were rude teenage boys until Emma Nutt was hired in Boston in 1878; new vs the ahoy/hello reel, as it's about the voice that answered.",
+    "hook": "Phone operators used to swear at callers",
+    "scenes": "hook>photo>prop>people>prop>count>call>end",
+    "names": [
+      "Gentle Mango"
+    ],
+    "status": "rendered"
   }
 ]

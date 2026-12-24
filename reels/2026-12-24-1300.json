@@ -1,0 +1,138 @@
+{
+  "idea": {
+    "title": "The rude boys on the line",
+    "angle": "history-of-stranger-chat",
+    "format": "story",
+    "summary": "Early telephone operators were rude teenage boys until Emma Nutt was hired in Boston in 1878; new vs the ahoy/hello reel, as it's about the voice that answered.",
+    "hookOptions": [
+      "Phone operators used to swear at callers",
+      "Call in 1878 and a teen might insult you",
+      "A rude teenager once ran your phone call",
+      "One polite voice took the boys' job",
+      "The second woman operator was her sister"
+    ],
+    "sources": [
+      "Wikipedia: Emma Nutt: first female telephone operator, 1 September 1878, Boston telephone dispatch company; sister Stella started a few hours later as the second",
+      "Wikipedia: Switchboard operator: teenage boys, hired after success as telegraph messengers, were rude, pranked and cursed callers",
+      "Wikipedia: Emma Nutt: customer response to her voice was positive and the boys were soon replaced by women"
+    ]
+  },
+  "props": [
+    {
+      "name": "phone",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"360\" rx=\"120\" ry=\"18\" fill=\"#000\" opacity=\".15\"/><rect x=\"110\" y=\"60\" width=\"180\" height=\"290\" rx=\"16\" fill=\"#8a5230\"/><rect x=\"122\" y=\"72\" width=\"60\" height=\"266\" rx=\"10\" fill=\"#a5683f\"/><circle cx=\"168\" cy=\"108\" r=\"26\" fill=\"#e0b04a\"/><circle cx=\"232\" cy=\"108\" r=\"26\" fill=\"#e0b04a\"/><circle cx=\"160\" cy=\"100\" r=\"8\" fill=\"#f7dc8c\"/><circle cx=\"224\" cy=\"100\" r=\"8\" fill=\"#f7dc8c\"/><path d=\"M175 170 L225 170 L245 220 L155 220 Z\" fill=\"#2b2b33\"/><ellipse cx=\"200\" cy=\"220\" rx=\"45\" ry=\"14\" fill=\"#4a4a55\"/><ellipse cx=\"200\" cy=\"220\" rx=\"24\" ry=\"7\" fill=\"#15151a\"/><rect x=\"135\" y=\"260\" width=\"130\" height=\"65\" rx=\"8\" fill=\"#6b3d22\"/><circle cx=\"200\" cy=\"292\" r=\"8\" fill=\"#e0b04a\"/><path d=\"M110 160 C50 170 50 290 110 300\" stroke=\"#2b2b33\" stroke-width=\"8\" fill=\"none\"/><rect x=\"285\" y=\"150\" width=\"30\" height=\"90\" rx=\"14\" fill=\"#2b2b33\"/><ellipse cx=\"300\" cy=\"245\" rx=\"28\" ry=\"16\" fill=\"#4a4a55\"/></svg>"
+    },
+    {
+      "name": "emma",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"370\" rx=\"130\" ry=\"16\" fill=\"#000\" opacity=\".15\"/><path d=\"M80 370 C85 270 130 230 200 230 C270 230 315 270 320 370 Z\" fill=\"#3f5a8a\"/><path d=\"M240 245 C290 265 315 310 320 370 L260 370 Z\" fill=\"#31466d\"/><rect x=\"180\" y=\"200\" width=\"40\" height=\"45\" fill=\"#e8b48f\"/><path d=\"M165 232 L200 265 L235 232 L220 222 L180 222 Z\" fill=\"#fff4e6\"/><circle cx=\"200\" cy=\"70\" r=\"38\" fill=\"#5a3520\"/><ellipse cx=\"200\" cy=\"140\" rx=\"78\" ry=\"80\" fill=\"#5a3520\"/><ellipse cx=\"200\" cy=\"155\" rx=\"58\" ry=\"66\" fill=\"#f2c4a0\"/><path d=\"M142 145 C145 85 190 85 200 100 C215 80 260 90 258 145 C235 120 215 118 200 108 C182 122 165 125 142 145 Z\" fill=\"#6d4228\"/><circle cx=\"178\" cy=\"158\" r=\"7\" fill=\"#2b2b33\"/><circle cx=\"222\" cy=\"158\" r=\"7\" fill=\"#2b2b33\"/><path d=\"M180 188 Q200 204 220 188\" stroke=\"#a8443c\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"265\" r=\"9\" fill=\"#e0b04a\"/><circle cx=\"115\" cy=\"330\" r=\"24\" fill=\"#f2c4a0\"/><circle cx=\"285\" cy=\"330\" r=\"24\" fill=\"#e8b48f\"/></svg>"
+    },
+    {
+      "name": "switchboard",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"370\" rx=\"150\" ry=\"16\" fill=\"#000\" opacity=\".15\"/><rect x=\"65\" y=\"40\" width=\"270\" height=\"230\" rx=\"14\" fill=\"#8a5230\"/><rect x=\"82\" y=\"58\" width=\"236\" height=\"195\" rx=\"8\" fill=\"#2b2b33\"/><rect x=\"82\" y=\"58\" width=\"80\" height=\"195\" rx=\"8\" fill=\"#3b3b46\"/><g fill=\"#e0b04a\"><circle cx=\"115\" cy=\"90\" r=\"10\"/><circle cx=\"158\" cy=\"90\" r=\"10\"/><circle cx=\"201\" cy=\"90\" r=\"10\"/><circle cx=\"244\" cy=\"90\" r=\"10\"/><circle cx=\"287\" cy=\"90\" r=\"10\"/><circle cx=\"115\" cy=\"135\" r=\"10\"/><circle cx=\"158\" cy=\"135\" r=\"10\"/><circle cx=\"201\" cy=\"135\" r=\"10\"/><circle cx=\"244\" cy=\"135\" r=\"10\"/><circle cx=\"287\" cy=\"135\" r=\"10\"/></g><path d=\"M115 135 C110 240 210 240 201 290\" stroke=\"#d9534f\" stroke-width=\"8\" fill=\"none\"/><path d=\"M244 90 C300 180 240 250 270 290\" stroke=\"#4f9d69\" stroke-width=\"8\" fill=\"none\"/><path d=\"M287 135 C200 200 130 210 130 290\" stroke=\"#4a7fc1\" stroke-width=\"8\" fill=\"none\"/><rect x=\"45\" y=\"285\" width=\"310\" height=\"40\" rx=\"10\" fill=\"#a5683f\"/><rect x=\"65\" y=\"325\" width=\"270\" height=\"42\" fill=\"#6b3d22\"/><g fill=\"#f7dc8c\"><rect x=\"120\" y=\"274\" width=\"20\" height=\"24\" rx=\"5\"/><rect x=\"191\" y=\"274\" width=\"20\" height=\"24\" rx=\"5\"/><rect x=\"260\" y=\"274\" width=\"20\" height=\"24\" rx=\"5\"/></g></svg>"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Phone operators",
+        "used to swear",
+        "at callers"
+      ],
+      "highlight": "swear",
+      "say": "The first phone operators were teenage boys who swore at callers."
+    },
+    {
+      "type": "photo",
+      "query": "telegraph messenger boys Lewis Hine",
+      "caption": "Telegraph messenger boys",
+      "move": "in",
+      "on": "telegrams",
+      "say": "Boys had done well delivering telegrams, so phone companies hired them."
+    },
+    {
+      "type": "prop",
+      "prop": "phone",
+      "move": "shake",
+      "on": "cursed",
+      "text": "@#$%&!",
+      "textOn": "cursed",
+      "say": "But on calls, they played pranks and cursed at people."
+    },
+    {
+      "type": "people",
+      "people": [
+        {
+          "label": "Emma Nutt",
+          "prop": "emma",
+          "on": "Emma"
+        }
+      ],
+      "item": "phone",
+      "text": "Boston, 1878",
+      "textOn": "1878",
+      "say": "So in 1878, a Boston company hired Emma Nutt."
+    },
+    {
+      "type": "prop",
+      "prop": "switchboard",
+      "move": "slide",
+      "on": "women",
+      "say": "Callers liked her voice, and women soon replaced the boys."
+    },
+    {
+      "type": "count",
+      "items": [
+        {
+          "value": "1st",
+          "label": "Emma Nutt",
+          "on": "second"
+        },
+        {
+          "value": "2nd",
+          "label": "her sister Stella",
+          "on": "Stella"
+        }
+      ],
+      "say": "And the second woman hired? Her sister Stella, hours later."
+    },
+    {
+      "type": "call",
+      "avatar": "KenjiJP",
+      "name": "Gentle Mango",
+      "label": "Christmas Eve",
+      "say": "So tonight, be the kind voice a stranger gets."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Your opening line to a stranger?",
+      "say": "Try it tonight on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Imagine making a call and getting roasted by the operator.\nWhat's your opening line to a stranger?\nTry it on randomtalker.com. Someone's always out there.\n\nPhotos via Wikimedia Commons: Lewis Hine (Public domain)",
+    "hashtags": [
+      "#randomtalker",
+      "#history",
+      "#telephone",
+      "#funfacts",
+      "#talktostrangers"
+    ],
+    "youtubeTitle": "Early phone operators used to swear at callers #shorts",
+    "xText": "The first phone operators were teenage boys who swore at callers. Be nicer than them: randomtalker.com"
+  },
+  "photos": [
+    {
+      "query": "telegraph messenger boys Lewis Hine",
+      "title": "File:Lewis W. Hine (American - (Messenger Boy for Mackay Telegraph Company, Waco, Texas) - Google Art Project.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Lewis_W._Hine_%28American_-_%28Messenger_Boy_for_Mackay_Telegraph_Company%2C_Waco%2C_Texas%29_-_Google_Art_Project.jpg/1280px-Lewis_W._Hine_%28American_-_%28Messenger_Boy_for_Mackay_Telegraph_Company%2C_Waco%2C_Texas%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Lewis_W._Hine_(American_-_(Messenger_Boy_for_Mackay_Telegraph_Company,_Waco,_Texas)_-_Google_Art_Project.jpg",
+      "width": 1280,
+      "height": 854,
+      "licence": "Public domain",
+      "artist": "Lewis Hine",
+      "description": ""
+    }
+  ]
+}
