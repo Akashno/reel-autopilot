@@ -1,0 +1,111 @@
+{
+  "idea": {
+    "title": "Number forty-seven",
+    "angle": "thread-wholesome-turn",
+    "format": "thread",
+    "hookOptions": [
+      "i said merry christmas. he said don't",
+      "he banned me from saying merry christmas",
+      "he'd heard merry christmas 46 times",
+      "the grumpiest man on christmas eve",
+      "his cake said happy birthday rohan"
+    ],
+    "summary": "A cake delivery guy sick of hearing 'merry christmas' over closing doors finally asks a stranger for one more; new vs the grammar-checking dad, set on Christmas Eve."
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "i said merry christmas. he said don't",
+      "highlight": "he said don't",
+      "avatar": "KenjiJP",
+      "name": "Grumpy Muffin",
+      "say": "I said merry Christmas and he said don't.",
+      "messages": [
+        {
+          "from": "me",
+          "text": "hii merry christmas!!"
+        },
+        {
+          "from": "them",
+          "text": "don't."
+        },
+        {
+          "from": "me",
+          "text": "don't what"
+        },
+        {
+          "from": "them",
+          "text": "say that. i've heard it 46 times today"
+        },
+        {
+          "from": "me",
+          "text": "46?? are you santa"
+        },
+        {
+          "from": "them",
+          "text": "i deliver cakes"
+        },
+        {
+          "from": "me",
+          "text": "so people were nice to you all day. tragic"
+        },
+        {
+          "from": "them",
+          "text": "they say it while closing the door"
+        },
+        {
+          "from": "me",
+          "text": "oh.",
+          "beat": true
+        },
+        {
+          "from": "them",
+          "text": "now i'm in my room with a cake nobody collected"
+        },
+        {
+          "from": "me",
+          "text": "then cut it. i'll wait"
+        },
+        {
+          "from": "them",
+          "text": "it says happy birthday rohan"
+        },
+        {
+          "from": "me",
+          "text": "then rohan's missing out. cut it"
+        },
+        {
+          "from": "them",
+          "text": "ok it's cut. you can say number 47 now",
+          "beat": true
+        }
+      ]
+    },
+    {
+      "type": "call",
+      "avatar": "KenjiJP",
+      "name": "Grumpy Muffin",
+      "label": "Christmas Eve",
+      "say": "Number forty-seven needed someone who wasn't already closing the door."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "who hasn't heard it from you yet?",
+      "say": "Say it tonight on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "46 people said it. He was waiting for one who didn't rush off.\nWho hasn't heard it from you yet?\nMerry Christmas. Someone's always out there: randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#christmaseve",
+      "#merrychristmas",
+      "#strangers",
+      "#wholesome",
+      "#latenighttalks"
+    ],
+    "youtubeTitle": "I said merry Christmas. He said don't. #shorts",
+    "xText": "i said merry christmas. he said \"don't.\" he'd already heard it 46 times. randomtalker.com"
+  }
+}

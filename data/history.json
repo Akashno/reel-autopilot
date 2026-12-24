@@ -1097,5 +1097,17 @@
       "Gentle Mango"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-24-1900",
+    "title": "Number forty-seven",
+    "angle": "thread-wholesome-turn",
+    "summary": "A cake delivery guy sick of hearing 'merry christmas' over closing doors finally asks a stranger for one more; new vs the grammar-checking dad, set on Christmas Eve.",
+    "hook": "i said merry christmas. he said don't",
+    "scenes": "thread>call>end",
+    "names": [
+      "Grumpy Muffin"
+    ],
+    "status": "rendered"
   }
 ]
