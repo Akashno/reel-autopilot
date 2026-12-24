@@ -1109,5 +1109,15 @@
       "Grumpy Muffin"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-24-2200",
+    "title": "The 2 AM pickup",
+    "angle": "share-2am-friends",
+    "summary": "Five friends sorted by what happens when you actually call them at 2 AM, ending on the reliable one who may need a call too; new vs the last-seen reel, which never called anyone.",
+    "hook": "POV: it's 2 AM. you call your friend.",
+    "scenes": "pov>cards>end",
+    "names": [],
+    "status": "rendered"
   }
 ]

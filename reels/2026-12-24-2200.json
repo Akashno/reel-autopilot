@@ -1,0 +1,79 @@
+{
+  "idea": {
+    "title": "The 2 AM pickup",
+    "angle": "share-2am-friends",
+    "format": "share",
+    "summary": "Five friends sorted by what happens when you actually call them at 2 AM, ending on the reliable one who may need a call too; new vs the last-seen reel, which never called anyone.",
+    "hookOptions": [
+      "it's 2 AM. you call your friend.",
+      "2 AM. It's ringing. Who picks up?",
+      "\"who died??\"",
+      "Only one friend picks up at 2 AM",
+      "Who calls the friend who always picks up?"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "pov",
+      "text": "it's 2 AM. you call your friend.",
+      "say": "It's 2 AM. You call your friend. Who picks up?"
+    },
+    {
+      "type": "cards",
+      "title": "who picks up your 2 AM call",
+      "items": [
+        {
+          "title": "the \"who died??\" one",
+          "line": "already wearing one slipper, looking for the other",
+          "avatar": "PriyaMumbai",
+          "on": "died"
+        },
+        {
+          "title": "the \"no, i was awake\" liar",
+          "line": "voice coming from the bottom of a well",
+          "avatar": "KenjiJP",
+          "on": "awake"
+        },
+        {
+          "title": "the voice note novelist",
+          "line": "declines. \"can't talk rn\". sends a 7 minute voice note",
+          "avatar": "SofiaMX",
+          "on": "seven"
+        },
+        {
+          "title": "the 9 AM \"you called?\"",
+          "line": "you had a whole crisis. they had 8 lovely hours",
+          "avatar": "LeoRio",
+          "on": "nine"
+        },
+        {
+          "title": "picks up on the first ring",
+          "line": "every night. 2 AM. ...wait, are YOU okay??",
+          "avatar": "MayaDelhi",
+          "on": "always"
+        }
+      ],
+      "cta": "send this to your #5",
+      "say": "One asks who died. One swears they were awake. One declines, then talks seven minutes. One calls back at nine. One always picks up. Is anyone calling them?"
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "which number are you, 1 to 5?",
+      "say": "Nobody picking up? Try randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Every group has one who picks up on the first ring. Send this to them, and maybe ask if they're okay.\nWhich number are you, 1 to 5?\nSomeone's always out there. Talk to a stranger at randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#2amthoughts",
+      "#friendtypes",
+      "#nightowl",
+      "#tagyourfriend",
+      "#latenight"
+    ],
+    "youtubeTitle": "It's 2 AM and you call your friend. Who picks up? #shorts",
+    "xText": "Call a friend at 2 AM and you'll find out which type they are. Nobody picking up? randomtalker.com"
+  }
+}
