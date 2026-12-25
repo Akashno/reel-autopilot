@@ -1,0 +1,140 @@
+{
+  "idea": {
+    "title": "A clue was a ball of string",
+    "angle": "english-word-stories",
+    "format": "story",
+    "summary": "Clue comes from clew, a ball of thread like the one that got Theseus out of the Labyrinth; new vs robot and ahoy, as an everyday word hiding a Greek myth.",
+    "hookOptions": [
+      "A “clue” was a ball of string",
+      "You say this word. It meant yarn.",
+      "Every detective is chasing string",
+      "A monster gave us the word “clue”",
+      "Stuck in English? Blame a maze"
+    ],
+    "sources": [
+      "Merriam-Webster, 'clue' word history: variant of 'clew', a ball of thread or yarn; sense of guide out of a maze, as in the Theseus myth",
+      "Online Etymology Dictionary, 'clue' and 'clew': ball of thread; figurative 'that which points the way' from the 1620s",
+      "Encyclopaedia Britannica, 'Ariadne' and 'Theseus': Ariadne gave Theseus thread to escape the Labyrinth after killing the Minotaur",
+      "Encyclopaedia Britannica, 'Labyrinth' and 'Knossos': legend places the Minotaur's Labyrinth at Knossos, Crete"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "A “clue” was",
+        "a ball of",
+        "string"
+      ],
+      "highlight": "string",
+      "say": "The word clue used to mean a ball of string."
+    },
+    {
+      "type": "photo",
+      "query": "Palace of Knossos Crete",
+      "caption": "Knossos, Crete",
+      "move": "in",
+      "on": "Crete",
+      "say": "In Greek myth, Theseus had to enter a giant maze on Crete,"
+    },
+    {
+      "type": "people",
+      "people": [
+        {
+          "label": "Ariadne",
+          "prop": "ariadne",
+          "on": "Ariadne"
+        },
+        {
+          "label": "Theseus",
+          "prop": "theseus",
+          "on": "him"
+        }
+      ],
+      "item": "yarn",
+      "say": "so Princess Ariadne gave him a ball of thread."
+    },
+    {
+      "type": "prop",
+      "prop": "yarn",
+      "move": "slide",
+      "on": "thread",
+      "text": "the way out",
+      "textOn": "out",
+      "say": "He beat the Minotaur, then followed that thread back out."
+    },
+    {
+      "type": "bigword",
+      "word": "CLEW",
+      "sub": "an old word for a ball of thread",
+      "say": "English called a ball like that a clew."
+    },
+    {
+      "type": "count",
+      "items": [
+        {
+          "value": "1620s",
+          "label": "a clue points the way",
+          "on": "1620s"
+        }
+      ],
+      "say": "By the 1620s, a clue could be anything that points the way."
+    },
+    {
+      "type": "prop",
+      "prop": "yarn",
+      "move": "spin",
+      "night": true,
+      "on": "string",
+      "text": "your next clue",
+      "textOn": "string",
+      "say": "So every detective hunting clues is still chasing string."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Which English word gets you lost?",
+      "say": "Find your thread at randomtalker.com."
+    }
+  ],
+  "props": [
+    {
+      "name": "yarn",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"205\" cy=\"340\" rx=\"140\" ry=\"20\" fill=\"#000\" opacity=\".15\"/><circle cx=\"190\" cy=\"195\" r=\"130\" fill=\"#d9363e\"/><path d=\"M300 265 A130 130 0 0 1 100 290 C170 330 270 320 300 265Z\" fill=\"#a82431\"/><ellipse cx=\"140\" cy=\"135\" rx=\"50\" ry=\"32\" fill=\"#ee6a6f\"/><g fill=\"none\" stroke=\"#f59a9d\" stroke-width=\"9\" stroke-linecap=\"round\"><path d=\"M75 160 C150 120 250 180 305 250\"/><path d=\"M65 210 C130 170 220 240 260 310\"/><path d=\"M110 100 C190 90 280 140 318 205\"/><path d=\"M250 85 C200 150 130 240 100 285\"/><path d=\"M295 130 C260 200 200 290 165 320\"/></g><path d=\"M270 295 C320 340 370 300 345 345 C330 372 370 372 388 355\" fill=\"none\" stroke=\"#d9363e\" stroke-width=\"11\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "name": "ariadne",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"375\" rx=\"130\" ry=\"16\" fill=\"#000\" opacity=\".15\"/><path d=\"M115 160 C100 60 300 60 285 160 L300 270 L100 270Z\" fill=\"#4a2a1a\"/><path d=\"M85 375 C90 270 140 235 200 235 C260 235 310 270 315 375Z\" fill=\"#f4efe4\"/><path d=\"M250 250 C295 275 312 320 315 375 L260 375Z\" fill=\"#d9d0bd\"/><rect x=\"178\" y=\"200\" width=\"44\" height=\"50\" fill=\"#d99a6c\"/><circle cx=\"200\" cy=\"155\" r=\"70\" fill=\"#e8ac7c\"/><path d=\"M130 150 C135 70 265 70 270 150 C240 115 170 105 130 150Z\" fill=\"#4a2a1a\"/><path d=\"M135 118 C170 85 230 85 265 118\" fill=\"none\" stroke=\"#e9b93c\" stroke-width=\"11\"/><circle cx=\"175\" cy=\"160\" r=\"8\" fill=\"#2a1a12\"/><circle cx=\"225\" cy=\"160\" r=\"8\" fill=\"#2a1a12\"/><path d=\"M178 188 Q200 205 222 188\" fill=\"none\" stroke=\"#8a3b2e\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M140 260 L200 310 L260 260\" fill=\"none\" stroke=\"#e9b93c\" stroke-width=\"10\"/><circle cx=\"200\" cy=\"335\" r=\"28\" fill=\"#d9363e\"/><circle cx=\"170\" cy=\"345\" r=\"17\" fill=\"#e8ac7c\"/><circle cx=\"230\" cy=\"345\" r=\"17\" fill=\"#e8ac7c\"/></svg>"
+    },
+    {
+      "name": "theseus",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"375\" rx=\"130\" ry=\"16\" fill=\"#000\" opacity=\".15\"/><path d=\"M80 375 C85 270 140 235 200 235 C260 235 315 270 320 375Z\" fill=\"#2f6f9f\"/><path d=\"M250 250 C300 275 318 320 320 375 L265 375Z\" fill=\"#235579\"/><path d=\"M105 290 L265 240 L285 270 L120 340Z\" fill=\"#8a5a2b\"/><rect x=\"176\" y=\"200\" width=\"48\" height=\"50\" fill=\"#c9875a\"/><circle cx=\"200\" cy=\"155\" r=\"72\" fill=\"#d99a6c\"/><path d=\"M128 160 C115 60 285 60 272 160 C255 120 235 108 200 112 C165 108 145 120 128 160Z\" fill=\"#3a2418\"/><path d=\"M135 120 L265 120\" stroke=\"#e9b93c\" stroke-width=\"12\"/><circle cx=\"175\" cy=\"158\" r=\"8\" fill=\"#22140c\"/><circle cx=\"225\" cy=\"158\" r=\"8\" fill=\"#22140c\"/><path d=\"M158 138 L190 144 M242 138 L210 144\" stroke=\"#3a2418\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M180 195 Q200 205 222 192\" fill=\"none\" stroke=\"#7a3326\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"315\" y=\"150\" width=\"18\" height=\"150\" rx=\"6\" fill=\"#cfd6dc\"/><rect x=\"295\" y=\"290\" width=\"58\" height=\"16\" rx=\"6\" fill=\"#e9b93c\"/><circle cx=\"324\" cy=\"325\" r=\"22\" fill=\"#d99a6c\"/></svg>"
+    }
+  ],
+  "post": {
+    "caption": "You've said \"clue\" a hundred times. It started as a ball of thread.\nWhich English word gets you lost? Tell us, then try saying it out loud to a real person at randomtalker.com\nSomeone's always out there.\n\nPhotos via Wikimedia Commons: Jebulon (CC0)",
+    "hashtags": [
+      "#randomtalker",
+      "#learnenglish",
+      "#spokenenglish",
+      "#wordorigins",
+      "#greekmythology",
+      "#englishwords"
+    ],
+    "youtubeTitle": "A “clue” used to be a ball of string #shorts",
+    "xText": "A \"clue\" was once a ball of thread. Ask Theseus. Practise your English out loud at randomtalker.com"
+  },
+  "photos": [
+    {
+      "query": "Palace of Knossos Crete",
+      "title": "File:Throne of Minos at Knossos Palace.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Throne_of_Minos_at_Knossos_Palace.jpg/1280px-Throne_of_Minos_at_Knossos_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Throne_of_Minos_at_Knossos_Palace.jpg",
+      "width": 1280,
+      "height": 1713,
+      "licence": "CC0",
+      "artist": "Jebulon",
+      "description": "The so-called \"Throne of Minos\" in the so-called \"Throne Room\" at Knossos Palace, Crete, Greece."
+    }
+  ]
+}

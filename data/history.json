@@ -1119,5 +1119,15 @@
     "scenes": "pov>cards>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-25-1300",
+    "title": "A clue was a ball of string",
+    "angle": "english-word-stories",
+    "summary": "Clue comes from clew, a ball of thread like the one that got Theseus out of the Labyrinth; new vs robot and ahoy, as an everyday word hiding a Greek myth.",
+    "hook": "A “clue” was a ball of string",
+    "scenes": "hook>photo>people>prop>bigword>count>prop>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
