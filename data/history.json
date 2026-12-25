@@ -1129,5 +1129,17 @@
     "scenes": "hook>photo>people>prop>bigword>count>prop>end",
     "names": [],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-25-1900",
+    "title": "Customer care on a day off",
+    "angle": "thread-bot-or-human",
+    "summary": "A stranger is sure I'm a bot because I'm too polite; I'm a customer care worker who can't switch off, and he ends up asking about his parcel.",
+    "hook": "he said only a bot is this polite",
+    "scenes": "thread>rating>end",
+    "names": [
+      "Suspicious Papad"
+    ],
+    "status": "rendered"
   }
 ]

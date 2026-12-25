@@ -1,0 +1,123 @@
+{
+  "idea": {
+    "title": "Customer care on a day off",
+    "angle": "thread-bot-or-human",
+    "format": "thread",
+    "summary": "A stranger is sure I'm a bot because I'm too polite; I'm a customer care worker who can't switch off, and he ends up asking about his parcel.",
+    "hookOptions": [
+      "he said only a bot is this polite",
+      "i was too polite to be human",
+      "he asked me to insult him. i couldn't",
+      "my day off voice got me called a bot",
+      "he tested me for being too nice"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "he said only a bot is this polite",
+      "highlight": "this polite",
+      "avatar": "LeoRio",
+      "name": "Suspicious Papad",
+      "say": "He said only a bot is this polite.",
+      "messages": [
+        {
+          "from": "them",
+          "text": "ok you're a bot. nobody is this polite"
+        },
+        {
+          "from": "me",
+          "text": "i completely understand why you'd feel that way"
+        },
+        {
+          "from": "them",
+          "text": "SEE. that. that right there"
+        },
+        {
+          "from": "them",
+          "text": "quick test. call me an idiot"
+        },
+        {
+          "from": "me",
+          "text": "i'd never. but i do hear your frustration"
+        },
+        {
+          "from": "them",
+          "text": "fine. what did you eat for lunch"
+        },
+        {
+          "from": "me",
+          "text": "great question! dal chawal"
+        },
+        {
+          "from": "them",
+          "text": "say one rude thing about that dal"
+        },
+        {
+          "from": "me",
+          "text": "it could use a little salt. no offence to anyone"
+        },
+        {
+          "from": "them",
+          "text": "WHY do you talk like this"
+        },
+        {
+          "from": "me",
+          "text": "i work in customer care. day off. can't stop",
+          "beat": true
+        },
+        {
+          "from": "them",
+          "text": "oh. so you're a real person"
+        },
+        {
+          "from": "me",
+          "text": "yes sir. anything else i can help you with?"
+        },
+        {
+          "from": "them",
+          "text": "actually yes. my parcel is 6 days late",
+          "beat": true
+        }
+      ]
+    },
+    {
+      "type": "rating",
+      "title": "my day off skills",
+      "items": [
+        {
+          "label": "saying sorry",
+          "stars": 5
+        },
+        {
+          "label": "insulting a stranger",
+          "stars": 1
+        },
+        {
+          "label": "switching off work",
+          "stars": 1
+        }
+      ],
+      "say": "Please stay on the line to rate this stranger."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "what habit gives your job away?",
+      "say": "Go find your next real human on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Day off. Customer care voice still on.\nWhat habit gives your job (or your course) away?\nTalk to a real stranger at randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#customercare",
+      "#botorhuman",
+      "#relatable",
+      "#talktostrangers",
+      "#chatstory"
+    ],
+    "youtubeTitle": "He said only a bot could be this polite #shorts",
+    "xText": "Too polite to be human? No, just customer care on a day off. randomtalker.com"
+  }
+}
