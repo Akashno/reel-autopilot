@@ -1173,5 +1173,15 @@
       "Chilly Pakora"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-26-2200",
+    "title": "The goodbye that won't end",
+    "angle": "share-caller-types",
+    "summary": "Five callers sorted by how they fail to hang up, ending on the viewer who's too polite to leave; new vs the silence, first-question and 2 AM caller reels.",
+    "hook": "Bye. (47 minutes later, still on call)",
+    "scenes": "bigword>cards>end",
+    "names": [],
+    "status": "rendered"
   }
 ]

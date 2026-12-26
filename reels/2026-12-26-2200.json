@@ -1,0 +1,80 @@
+{
+  "idea": {
+    "title": "The goodbye that won't end",
+    "angle": "share-caller-types",
+    "format": "share",
+    "summary": "Five callers sorted by how they fail to hang up, ending on the viewer who's too polite to leave; new vs the silence, first-question and 2 AM caller reels.",
+    "hookOptions": [
+      "You said bye 47 minutes ago.",
+      "POV: the fifth 'ok bye' of the night",
+      "Why does one goodbye take 20 minutes?",
+      "I can't hang up. I've tried.",
+      "'Ok bye' is never the end"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "bigword",
+      "word": "Bye.",
+      "sub": "(47 minutes later, still on call)",
+      "say": "You said bye forty seven minutes ago."
+    },
+    {
+      "type": "cards",
+      "title": "types of people trying to hang up",
+      "items": [
+        {
+          "title": "the 'bye bye bye' one",
+          "line": "says bye nine times and is somehow still there",
+          "avatar": "KenjiJP",
+          "on": "bye"
+        },
+        {
+          "title": "the 'oh, one more thing' one",
+          "line": "the one thing: their cousin's entire wedding",
+          "avatar": "PriyaMumbai",
+          "on": "thing"
+        },
+        {
+          "title": "the 'mummy's calling' one",
+          "line": "mummy lives in another city. mummy did not call",
+          "avatar": "LeoRio",
+          "on": "mummy"
+        },
+        {
+          "title": "the 'acha chalo' one",
+          "line": "says it, stands up, then sits right back down",
+          "avatar": "MayaDelhi",
+          "on": "chalo"
+        },
+        {
+          "title": "you, too polite to hang up",
+          "line": "2% battery. charger in other room. 'no no, tell me more'",
+          "avatar": "SofiaMX",
+          "on": "percent"
+        }
+      ],
+      "cta": "tag your 'one more thing' friend",
+      "say": "One says bye nine times. One has one more thing. One fakes mummy. One says acha chalo and sits back down. You? Two percent, still nodding."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "what's your fake excuse to hang up?",
+      "say": "Go say hi on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Some calls don't end. Someone just remembers a wedding.\nWhat's your fake excuse to hang up? Send this to your 'one more thing' friend.\nSomeone's always out there. Talk to them on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#relatable",
+      "#phonecalls",
+      "#desihumor",
+      "#tagyourfriend",
+      "#okbye"
+    ],
+    "youtubeTitle": "You said bye 47 minutes ago. Why are you still here? #shorts",
+    "xText": "You said bye 47 minutes ago. What's your fake excuse to hang up? randomtalker.com"
+  }
+}
