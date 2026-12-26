@@ -1161,5 +1161,17 @@
     "scenes": "hook>people>prop>people>prop>bigword>count>end",
     "names": [],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-26-1900",
+    "title": "The December fan",
+    "angle": "thread-hot-take",
+    "summary": "A fight over running the fan in December ends with the critic asking to hear it, because his own broke; new vs food and game debates.",
+    "hook": "he heard my fan. it's december.",
+    "scenes": "thread>end",
+    "names": [
+      "Chilly Pakora"
+    ],
+    "status": "rendered"
   }
 ]

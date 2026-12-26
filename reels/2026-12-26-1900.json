@@ -1,0 +1,100 @@
+{
+  "idea": {
+    "title": "The December fan",
+    "angle": "thread-hot-take",
+    "format": "thread",
+    "hookOptions": [
+      "he heard my fan. it's december.",
+      "fan on in winter is a crime, he said",
+      "he said turn it off for my own good",
+      "we fought about a ceiling fan at 1am",
+      "my blanket needs an enemy"
+    ],
+    "summary": "A fight over running the fan in December ends with the critic asking to hear it, because his own broke; new vs food and game debates."
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "he heard my fan. it's december.",
+      "highlight": "it's december",
+      "avatar": "LeoRio",
+      "name": "Chilly Pakora",
+      "say": "He heard my fan running, and it's December.",
+      "messages": [
+        {
+          "from": "them",
+          "text": "wait. is that a FAN i hear"
+        },
+        {
+          "from": "me",
+          "text": "yes. speed 5"
+        },
+        {
+          "from": "them",
+          "text": "it is DECEMBER"
+        },
+        {
+          "from": "me",
+          "text": "and i'm under two blankets. perfect system"
+        },
+        {
+          "from": "them",
+          "text": "so you pay to be cold, then fight to be warm"
+        },
+        {
+          "from": "me",
+          "text": "you don't get it. the blanket needs an enemy"
+        },
+        {
+          "from": "them",
+          "text": "turn it off. for your own good"
+        },
+        {
+          "from": "me",
+          "text": "never. without it the room is too quiet"
+        },
+        {
+          "from": "me",
+          "text": "i hear the fridge. i hear my own thoughts"
+        },
+        {
+          "from": "them",
+          "text": "yeah. it's horrible",
+          "beat": true
+        },
+        {
+          "from": "me",
+          "text": "wait. how do you know"
+        },
+        {
+          "from": "them",
+          "text": "my fan broke on monday",
+          "beat": true
+        },
+        {
+          "from": "them",
+          "text": "can you hold your phone near yours. till i sleep"
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "winter nights: fan on or off?",
+      "say": "Find your own argument on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "He came to fight about the fan. He stayed for the sound of it.\nWinter nights: fan on or off? Pick a side.\nStart your own silly debate at randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#fanonindecember",
+      "#hottake",
+      "#winternights",
+      "#latenighttalks",
+      "#relatable"
+    ],
+    "youtubeTitle": "He heard my fan running in December #shorts",
+    "xText": "He called my December fan a crime. Then his real problem came out. randomtalker.com"
+  }
+}
