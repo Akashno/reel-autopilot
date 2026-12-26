@@ -1,0 +1,97 @@
+{
+  "idea": {
+    "title": "Laundry since Tuesday",
+    "angle": "thread-overshare",
+    "format": "thread",
+    "summary": "One polite 'what are you up to' and a stranger admits his laundry has sat in the machine since Tuesday, ending on him wearing his little sister's tracksuit and it fits.",
+    "hookOptions": [
+      "i asked what he was up to today",
+      "he hadn't opened his washing machine in 4 days",
+      "POV: you ask one question and get a confession",
+      "my stranger was scared of his laundry",
+      "he's wearing his sister's tracksuit"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "i asked what he was up to today",
+      "highlight": "up to today",
+      "avatar": "AmaraLDN",
+      "name": "Fuzzy Radish",
+      "say": "I asked what he was up to today.",
+      "messages": [
+        {
+          "from": "me",
+          "text": "hey, what are you up to today?"
+        },
+        {
+          "from": "them",
+          "text": "nothing much. just doing laundry"
+        },
+        {
+          "from": "me",
+          "text": "nice, very productive"
+        },
+        {
+          "from": "them",
+          "text": "it finished on tuesday"
+        },
+        {
+          "from": "me",
+          "text": "it's saturday"
+        },
+        {
+          "from": "them",
+          "text": "yeah. i think it knows i'm avoiding it",
+          "beat": true
+        },
+        {
+          "from": "me",
+          "text": "just open the machine?"
+        },
+        {
+          "from": "them",
+          "text": "i opened it. i closed it. we don't talk now"
+        },
+        {
+          "from": "them",
+          "text": "i ran out of clean clothes on thursday"
+        },
+        {
+          "from": "them",
+          "text": "im wearing my little sister's tracksuit. it fits."
+        }
+      ]
+    },
+    {
+      "type": "count",
+      "items": [
+        {
+          "value": "4 days",
+          "label": "in a closed machine",
+          "on": "days"
+        }
+      ],
+      "say": "Four days in there, and the machine is winning."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "your most avoided chore?",
+      "say": "Find yours on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "One polite question. One very honest answer.\n\nWhat's the chore you've avoided the longest? Tell us below.\n\nSomeone's always out there. Try a call on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#talktostrangers",
+      "#funnychat",
+      "#laundry",
+      "#relatable"
+    ],
+    "youtubeTitle": "i asked what he was up to today #shorts",
+    "xText": "i asked a stranger what he was up to. his laundry has been done since tuesday. randomtalker.com"
+  }
+}

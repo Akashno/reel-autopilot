@@ -1,0 +1,83 @@
+{
+  "idea": {
+    "title": "Last seen 2:07 AM",
+    "angle": "share-2am-friends",
+    "format": "share",
+    "hookOptions": [
+      "Last seen 2:07 AM.",
+      "Your friend's last seen is 2 AM",
+      "Who is online at 2 AM? You know.",
+      "The friend who is always online at 2"
+    ],
+    "summary": "Five friends told by what their last seen says at 2 AM, opened on a last-seen time and ending on the one who always answers; new vs the reply-types reel."
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Last seen",
+        "2:07 AM."
+      ],
+      "highlight": "2:07 AM.",
+      "say": "Last seen 2:07 AM. You know exactly who."
+    },
+    {
+      "type": "cards",
+      "title": "your friends, by their last seen",
+      "items": [
+        {
+          "title": "the 'one more episode'",
+          "line": "It's a nine episode season. They're on episode seven.",
+          "on": "episode"
+        },
+        {
+          "title": "the silent scroller",
+          "line": "Online all night. Never replies. Likes your post from March.",
+          "on": "scrolling"
+        },
+        {
+          "title": "voice note novelist",
+          "line": "Four minutes long. Starts with 'okay so listen'.",
+          "on": "essay"
+        },
+        {
+          "title": "the one who's out cold",
+          "line": "Phone on silent. Wakes at 11, says 'sorry yaar'.",
+          "on": "asleep"
+        },
+        {
+          "title": "the always awake one",
+          "line": "Replies in four seconds. Nobody has ever asked why.",
+          "on": "awake"
+        }
+      ],
+      "cta": "tag your #5",
+      "say": "The episode one, the scrolling one, the essay one, the asleep one, and the one always awake."
+    },
+    {
+      "type": "bigword",
+      "word": "Awake?",
+      "sub": "Someone always says yes",
+      "say": "And somehow, someone always answers."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Who's your 2 AM friend?",
+      "say": "Or find a new one on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Last seen 2:07 AM. We all know who.\nTag your #5, the one who replies in four seconds. Who's your 2 AM friend?\nNo one up? Someone's always out there. Try randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#2am",
+      "#latenight",
+      "#friends",
+      "#relatable",
+      "#insomnia"
+    ],
+    "youtubeTitle": "Last seen 2:07 AM. Which friend is this? #shorts",
+    "xText": "Last seen 2:07 AM. Tag the friend who always replies. randomtalker.com"
+  }
+}

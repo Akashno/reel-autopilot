@@ -1,0 +1,106 @@
+{
+  "idea": {
+    "title": "The teeth water",
+    "angle": "thread-2am-dare",
+    "format": "thread",
+    "summary": "A stranger dares a sleepless caller to drink water with the lights off, and the handy full glass turns out to hold grandpa's teeth; a kitchen mishap, unlike the goodnight-to-the-street dare.",
+    "hookOptions": [
+      "the dare: drink water. no lights.",
+      "a 2am water dare went so wrong",
+      "i should have turned the light on",
+      "the glass was already full. lucky me",
+      "never accept a dare from a stranger at 2am"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "the dare: drink water. no lights.",
+      "highlight": "no lights",
+      "avatar": "AmaraLDN",
+      "name": "Nosy Penguin",
+      "say": "The dare was just drinking water, with no lights.",
+      "messages": [
+        {
+          "from": "them",
+          "text": "can't sleep either? ok dare time"
+        },
+        {
+          "from": "me",
+          "text": "go on"
+        },
+        {
+          "from": "them",
+          "text": "go drink water. lights stay off"
+        },
+        {
+          "from": "me",
+          "text": "that's not a dare, that's healthcare"
+        },
+        {
+          "from": "them",
+          "text": "not in the dark it isn't"
+        },
+        {
+          "from": "me",
+          "text": "fine. if i survive, you text your mum goodnight"
+        },
+        {
+          "from": "them",
+          "text": "deal. go"
+        },
+        {
+          "from": "me",
+          "text": "ok i'm in the kitchen. my toe did not make it"
+        },
+        {
+          "from": "me",
+          "text": "but there's a glass here already full. lucky me"
+        },
+        {
+          "from": "them",
+          "text": "wait. you didn't pour it??"
+        },
+        {
+          "from": "me",
+          "text": "drank half. something bumped my lip"
+        },
+        {
+          "from": "them",
+          "text": "BUMPED??"
+        },
+        {
+          "from": "me",
+          "text": "grandpa's teeth. i drank the teeth water",
+          "beat": true
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "question": "which 2am mistake could you survive?",
+      "a": "teeth water",
+      "b": "cat food as cereal",
+      "say": "Be honest, which of these would you actually survive tonight?"
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "what dare would you give a stranger?",
+      "say": "Find your 2am person over on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Hydration is important. So is switching on the light.\nWhat dare would you give a stranger at 2am?\nCan't sleep? Talk to someone on randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#2am",
+      "#cantsleep",
+      "#dare",
+      "#latenighttalks",
+      "#funnychats"
+    ],
+    "youtubeTitle": "The dare was just water. With no lights. #shorts",
+    "xText": "2am dare: drink water with the lights off. Grandpa would like a word. randomtalker.com"
+  }
+}

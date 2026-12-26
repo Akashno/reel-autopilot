@@ -1,0 +1,92 @@
+{
+  "idea": {
+    "title": "Welcome back to the yard",
+    "angle": "thread-ludo-trash-talk",
+    "format": "thread",
+    "summary": "A stranger trash talks in Ludo while his token is almost home, and the last message is the 1 that sends him back; Ludo and the yard callback, unlike the UNO reel.",
+    "hookOptions": [
+      "he trash talked me at ludo for ten minutes",
+      "he called my ludo tokens tourists",
+      "he was almost home at ludo",
+      "ludo trash talk got personal fast",
+      "he said i'd never roll a 1"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "he trash talked me at ludo for ten minutes",
+      "highlight": "ludo",
+      "avatar": "AmaraLDN",
+      "name": "Rowdy Biscuit",
+      "say": "He trash talked me at Ludo for ten minutes.",
+      "messages": [
+        {
+          "from": "them",
+          "text": "three of your tokens are still in the yard. tourists"
+        },
+        {
+          "from": "me",
+          "text": "they like the view"
+        },
+        {
+          "from": "them",
+          "text": "mine is almost home. go cry"
+        },
+        {
+          "from": "me",
+          "text": "you need an exact 4 to get in, right?"
+        },
+        {
+          "from": "them",
+          "text": "yes and i'm rolling it. watch"
+        },
+        {
+          "from": "me",
+          "text": "ok"
+        },
+        {
+          "from": "them",
+          "text": "why did you say ok like that"
+        },
+        {
+          "from": "me",
+          "text": "my token is right behind yours"
+        },
+        {
+          "from": "them",
+          "text": "you'd need an exact 1. that's 1 in 6. relax",
+          "beat": true
+        },
+        {
+          "from": "me",
+          "text": "rolled a 1. welcome back to the yard, tourist"
+        }
+      ]
+    },
+    {
+      "type": "games",
+      "pick": "ludo",
+      "headline": "Ludo, inside the call",
+      "say": "You can play it mid-call, dice and all."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "your best Ludo trash talk line?",
+      "say": "Find your rival on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "He was almost home and told me to relax. One in six is not zero.\n\nWhat's your best Ludo trash talk line? Play a game inside a call on randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#ludo",
+      "#strangers",
+      "#gamenight",
+      "#ludoking"
+    ],
+    "youtubeTitle": "he told me to relax. i rolled a 1 #shorts",
+    "xText": "He was almost home. I rolled a 1. Ludo with strangers: randomtalker.com"
+  }
+}
