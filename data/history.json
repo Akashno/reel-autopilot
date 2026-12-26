@@ -1151,5 +1151,15 @@
     "scenes": "pov>cards>question>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-26-1300",
+    "title": "Gerald the Fifth",
+    "angle": "mini-drama",
+    "summary": "Fiction: a girl on a call helps a panicking stranger replace his mum's goldfish before six, then Mum reveals she has been replacing it for years.",
+    "hook": "Mum's fish died. She's home at 6.",
+    "scenes": "hook>people>prop>people>prop>bigword>count>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
