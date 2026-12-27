@@ -1,0 +1,111 @@
+{
+  "idea": {
+    "title": "The regifted candle",
+    "angle": "thread-overshare",
+    "format": "thread",
+    "summary": "A polite 'how was your christmas?' unravels into a candle regifted to its original giver, ending with him shopping in aunty's bathroom; new vs the laundry overshare.",
+    "hookOptions": [
+      "i only asked how his christmas went",
+      "he gave his aunt her own candle",
+      "never ask a stranger about christmas",
+      "why was he whispering on our call?",
+      "\"quiet one\" he said. it was not."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "i only asked how his christmas went",
+      "highlight": "only asked",
+      "avatar": "KenjiJP",
+      "name": "Shy Teapot",
+      "say": "I only asked how his Christmas went.",
+      "messages": [
+        {
+          "from": "me",
+          "text": "how was your christmas?"
+        },
+        {
+          "from": "them",
+          "text": "good thank you. quiet one"
+        },
+        {
+          "from": "them",
+          "text": "gave my aunty a lovely candle"
+        },
+        {
+          "from": "me",
+          "text": "aw that's sweet"
+        },
+        {
+          "from": "them",
+          "text": "she thought so too when she gave it to me last year"
+        },
+        {
+          "from": "me",
+          "text": "no. did she notice?"
+        },
+        {
+          "from": "them",
+          "text": "not until she read the tag out loud"
+        },
+        {
+          "from": "them",
+          "text": "\"to my favourite nephew, love aunty\"",
+          "beat": true
+        },
+        {
+          "from": "me",
+          "text": "what did you even say"
+        },
+        {
+          "from": "them",
+          "text": "that it's from my other aunty"
+        },
+        {
+          "from": "them",
+          "text": "i have one aunty. she knows. she's it"
+        },
+        {
+          "from": "me",
+          "text": "wait why are you whispering?"
+        },
+        {
+          "from": "them",
+          "text": "i'm in her bathroom. picking next year's present",
+          "beat": true
+        }
+      ]
+    },
+    {
+      "type": "count",
+      "items": [
+        {
+          "value": "3",
+          "label": "soaps sniffed so far",
+          "on": "three"
+        }
+      ],
+      "say": "He's sniffed three soaps and he's still in there."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "what's your worst regift?",
+      "say": "Hear one yourself on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "One polite question. That's all it took.\nWhat's the worst regift you've given or got?\nHear a stranger's Christmas story at randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#christmas",
+      "#regift",
+      "#oversharing",
+      "#talktostrangers",
+      "#funnychats"
+    ],
+    "youtubeTitle": "I only asked how his Christmas went #shorts",
+    "xText": "asked a stranger how his christmas went. he's now in his aunty's bathroom picking next year's present. randomtalker.com"
+  }
+}

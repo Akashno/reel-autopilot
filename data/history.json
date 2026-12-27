@@ -1193,5 +1193,17 @@
     "scenes": "hook>photo>prop>bigword>people>photo>end",
     "names": [],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-27-1900",
+    "title": "The regifted candle",
+    "angle": "thread-overshare",
+    "summary": "A polite 'how was your christmas?' unravels into a candle regifted to its original giver, ending with him shopping in aunty's bathroom; new vs the laundry overshare.",
+    "hook": "i only asked how his christmas went",
+    "scenes": "thread>count>end",
+    "names": [
+      "Shy Teapot"
+    ],
+    "status": "rendered"
   }
 ]
