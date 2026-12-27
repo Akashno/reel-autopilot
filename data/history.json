@@ -1183,5 +1183,15 @@
     "scenes": "bigword>cards>end",
     "names": [],
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-27-1300",
+    "title": "The village radio that heard the red tent",
+    "angle": "true-stranger-stories",
+    "summary": "Survivors of the 1928 airship Italia crash were first heard by a young amateur in a Russian village; a radio rescue, new vs the Santa phone call.",
+    "hook": "Lost on the ice. A stranger heard.",
+    "scenes": "hook>photo>prop>bigword>people>photo>end",
+    "names": [],
+    "status": "rendered"
   }
 ]

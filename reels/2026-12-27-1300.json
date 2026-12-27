@@ -1,0 +1,135 @@
+{
+  "idea": {
+    "title": "The village radio that heard the red tent",
+    "angle": "true-stranger-stories",
+    "format": "story",
+    "summary": "Survivors of the 1928 airship Italia crash were first heard by a young amateur in a Russian village; a radio rescue, new vs the Santa phone call.",
+    "hookOptions": [
+      "Lost on the ice. A stranger heard.",
+      "Their SOS was heard by a village amateur",
+      "Their own ship missed it. He didn't.",
+      "A homemade radio found men on Arctic ice",
+      "One stranger was listening to the static"
+    ],
+    "sources": [
+      "Wikipedia: Italia (airship): crashed on Arctic ice 25 May 1928 returning from the North Pole; survivors sent SOS from the ice",
+      "Wikipedia: Umberto Nobile: tent dyed red; support ship Città di Milano failed to pick up the radio calls",
+      "Wikipedia: Italia (airship): on 3 June 1928 Soviet radio amateur Nikolai Schmidt picked up the SOS in a Russian village",
+      "Wikipedia: Krasin (1917 icebreaker): rescued the last survivors on the ice on 12 July 1928"
+    ]
+  },
+  "props": [
+    {
+      "name": "tent",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"325\" rx=\"170\" ry=\"25\" fill=\"#000\" opacity=\".15\"/><path d=\"M30 320 Q100 290 200 305 Q300 285 370 320 Z\" fill=\"#e8f4fb\"/><polygon points=\"70,310 180,120 330,310\" fill=\"#d7372f\"/><polygon points=\"180,120 330,310 240,310\" fill=\"#a8251f\"/><polygon points=\"70,310 180,120 130,310\" fill=\"#ef5a48\"/><polygon points=\"145,310 185,200 225,310\" fill=\"#4a1512\"/><polygon points=\"185,200 225,310 205,305\" fill=\"#ef5a48\"/><path d=\"M180 120 L40 315 M180 120 L365 315\" stroke=\"#6b6f7a\" stroke-width=\"4\" fill=\"none\"/><rect x=\"296\" y=\"80\" width=\"8\" height=\"220\" fill=\"#6b4a2f\"/><path d=\"M300 80 L236 70\" stroke=\"#6b4a2f\" stroke-width=\"4\"/><circle cx=\"300\" cy=\"78\" r=\"9\" fill=\"#f2c14e\"/><path d=\"M320 60 Q338 78 320 98 M338 45 Q368 78 338 112\" stroke=\"#f2c14e\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "name": "radio",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"330\" rx=\"165\" ry=\"22\" fill=\"#000\" opacity=\".15\"/><rect x=\"55\" y=\"180\" width=\"290\" height=\"140\" rx=\"14\" fill=\"#9a6233\"/><rect x=\"55\" y=\"180\" width=\"290\" height=\"24\" rx=\"12\" fill=\"#c08550\"/><rect x=\"75\" y=\"218\" width=\"250\" height=\"84\" rx=\"8\" fill=\"#2f2a28\"/><circle cx=\"125\" cy=\"260\" r=\"28\" fill=\"#d9d2c4\"/><path d=\"M125 260 L140 242\" stroke=\"#2f2a28\" stroke-width=\"7\"/><circle cx=\"200\" cy=\"260\" r=\"18\" fill=\"#d9d2c4\"/><circle cx=\"272\" cy=\"260\" r=\"28\" fill=\"#d9d2c4\"/><path d=\"M272 260 L256 240\" stroke=\"#2f2a28\" stroke-width=\"7\"/><rect x=\"110\" y=\"130\" width=\"36\" height=\"52\" rx=\"18\" fill=\"#bfe3ef\"/><rect x=\"170\" y=\"130\" width=\"36\" height=\"52\" rx=\"18\" fill=\"#bfe3ef\"/><path d=\"M128 145 V175 M188 145 V175\" stroke=\"#f2a33a\" stroke-width=\"6\"/><path d=\"M245 180 C225 90 345 80 320 180\" stroke=\"#c9772f\" stroke-width=\"10\" fill=\"none\"/><path d=\"M300 100 L360 40\" stroke=\"#6b6f7a\" stroke-width=\"6\"/><circle cx=\"362\" cy=\"38\" r=\"9\" fill=\"#d7372f\"/></svg>"
+    },
+    {
+      "name": "nikolai",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"370\" rx=\"140\" ry=\"18\" fill=\"#000\" opacity=\".15\"/><path d=\"M70 370 Q75 250 200 245 Q325 250 330 370 Z\" fill=\"#5d7a63\"/><path d=\"M200 245 Q325 250 330 370 L250 370 Z\" fill=\"#47604e\"/><path d=\"M165 248 L200 290 L235 248 Z\" fill=\"#e8e2d2\"/><rect x=\"175\" y=\"205\" width=\"50\" height=\"50\" fill=\"#e5b08a\"/><circle cx=\"200\" cy=\"150\" r=\"80\" fill=\"#f0c09a\"/><path d=\"M118 145 Q110 55 200 58 Q295 55 282 145 Q260 95 200 100 Q145 95 118 145 Z\" fill=\"#6b4326\"/><path d=\"M115 150 Q120 45 200 48 Q282 45 285 150\" stroke=\"#2f2a28\" stroke-width=\"12\" fill=\"none\"/><rect x=\"100\" y=\"130\" width=\"30\" height=\"55\" rx=\"14\" fill=\"#2f2a28\"/><rect x=\"270\" y=\"130\" width=\"30\" height=\"55\" rx=\"14\" fill=\"#2f2a28\"/><circle cx=\"170\" cy=\"150\" r=\"9\" fill=\"#2f2a28\"/><circle cx=\"230\" cy=\"150\" r=\"9\" fill=\"#2f2a28\"/><ellipse cx=\"200\" cy=\"195\" rx=\"16\" ry=\"20\" fill=\"#7a2f2a\"/><circle cx=\"105\" cy=\"310\" r=\"22\" fill=\"#f0c09a\"/></svg>"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Lost on the ice.",
+        "A stranger heard."
+      ],
+      "highlight": "A stranger heard.",
+      "say": "Men stranded on Arctic ice were first heard by a stranger's homemade radio."
+    },
+    {
+      "type": "photo",
+      "query": "airship Italia 1928 Nobile",
+      "caption": "The airship Italia, 1928",
+      "move": "in",
+      "on": "Italia",
+      "say": "In 1928, the airship Italia crashed on the Arctic ice."
+    },
+    {
+      "type": "prop",
+      "prop": "tent",
+      "move": "pop",
+      "night": true,
+      "on": "tent",
+      "text": "SOS",
+      "textOn": "SOS",
+      "say": "Survivors dyed their tent red and tapped out SOS."
+    },
+    {
+      "type": "bigword",
+      "word": "SOS",
+      "sub": "day after day, unheard",
+      "say": "Their own support ship kept missing it."
+    },
+    {
+      "type": "people",
+      "people": [
+        {
+          "label": "Nikolai Schmidt",
+          "prop": "nikolai",
+          "on": "Nikolai"
+        }
+      ],
+      "item": "radio",
+      "text": "3 June 1928",
+      "textOn": "heard",
+      "say": "But in a tiny Russian village, Nikolai Schmidt heard it."
+    },
+    {
+      "type": "photo",
+      "query": "Soviet icebreaker Krasin 1928",
+      "caption": "Icebreaker Krasin",
+      "move": "right",
+      "on": "icebreaker",
+      "say": "Weeks later, an icebreaker reached the last men out there."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Your first words to a stranger?",
+      "say": "Someone may be listening. Try randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "1928: stranded on Arctic ice, tapping SOS, and the first to hear was a young radio amateur in a Russian village.\nWhat would your first words to a stranger be?\nSomeone's always out there. Say hi at randomtalker.com\n\nPhotos via Wikimedia Commons: Anniolek, CC BY 4.0; Unknown author (Public domain)",
+    "hashtags": [
+      "#randomtalker",
+      "#truestory",
+      "#history",
+      "#strangers",
+      "#arctic",
+      "#radio"
+    ],
+    "youtubeTitle": "Lost on Arctic ice, and a stranger heard them #shorts",
+    "xText": "Stranded on Arctic ice in 1928, their SOS was first caught by a village radio amateur. Someone's always out there. randomtalker.com"
+  },
+  "photos": [
+    {
+      "query": "airship Italia 1928 Nobile",
+      "title": "File:Luftskipsmasta Vadsoya 3.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Luftskipsmasta_Vadsoya_3.jpg/1280px-Luftskipsmasta_Vadsoya_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Luftskipsmasta_Vadsoya_3.jpg",
+      "width": 1280,
+      "height": 1707,
+      "licence": "CC BY 4.0",
+      "artist": "Anniolek",
+      "description": "Text on the plaque: «In memory of the mooring at Vadsø on May 5, 1928 of the airship \"Italia\" which, commanded by general Umberto Nobile, reached the North Pole on May 24, and in memory of Roald Amund"
+    },
+    {
+      "query": "Soviet icebreaker Krasin 1928",
+      "title": "File:Rudolf Samoylovich Alexandra Kollontai Paul Oras 1928.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Rudolf_Samoylovich_Alexandra_Kollontai_Paul_Oras_1928.jpg/1280px-Rudolf_Samoylovich_Alexandra_Kollontai_Paul_Oras_1928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Rudolf_Samoylovich_Alexandra_Kollontai_Paul_Oras_1928.jpg",
+      "width": 1280,
+      "height": 997,
+      "licence": "Public domain",
+      "artist": "Unknown author",
+      "description": "Prof Rudolf Samoylovich , Ambassador of USSR to Norway Alexandra Kollontai and Commissar Paul Oras on the Icebreaker Krasin"
+    }
+  ]
+}
