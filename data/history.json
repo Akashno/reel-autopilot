@@ -1205,5 +1205,15 @@
       "Shy Teapot"
     ],
     "status": "posted"
+  },
+  {
+    "date": "2026-12-27-2200",
+    "title": "Lo, baat karo",
+    "angle": "share-desi-phone",
+    "summary": "Who you get when Mummy hands you the phone without warning, ending with you doing it to a kid in 20 years; new vs speaker pe daal and mummy openers.",
+    "hook": "Mummy: \"lo, baat karo\" who is it??",
+    "scenes": "hook>cards>end",
+    "names": [],
+    "status": "rendered"
   }
 ]
