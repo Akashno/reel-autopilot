@@ -1,0 +1,87 @@
+{
+  "idea": {
+    "title": "Everyone clapped",
+    "angle": "thread-lost-in-translation",
+    "format": "thread",
+    "summary": "A stranger says he 'passed out' in 2019 and the whole family clapped; I think he fainted, and the last message reveals he graduated. Fresh vs the kal reel: an English phrase with two meanings.",
+    "hookOptions": [
+      "he passed out in 2019. everyone clapped",
+      "i asked if he was ok. he said the whole family came",
+      "he fainted in front of everyone, apparently",
+      "my stranger got a standing ovation for fainting",
+      "he said mummy cried when he passed out"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "he passed out in 2019. everyone clapped",
+      "highlight": "passed out",
+      "avatar": "KenjiJP",
+      "name": "Jolly Anchor",
+      "say": "He passed out in 2019, and everyone clapped.",
+      "messages": [
+        {
+          "from": "them",
+          "text": "i passed out in 2019"
+        },
+        {
+          "from": "me",
+          "text": "wait what. are you ok??"
+        },
+        {
+          "from": "them",
+          "text": "yes yes, whole family came to see"
+        },
+        {
+          "from": "me",
+          "text": "they watched you faint??"
+        },
+        {
+          "from": "them",
+          "text": "ya and they clapped. mummy cried also"
+        },
+        {
+          "from": "me",
+          "text": "that is so rude. who claps"
+        },
+        {
+          "from": "them",
+          "text": "my uncle gave sweets after. very nice day",
+          "beat": true
+        },
+        {
+          "from": "me",
+          "text": "did you at least hit your head or something"
+        },
+        {
+          "from": "them",
+          "text": "bro i wore a gown and got a degree"
+        },
+        {
+          "from": "them",
+          "text": "i graduated. you were worried about me since 2019"
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Which phrase confused you in English?",
+      "say": "Find yours on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Six years of worry for nothing. Congratulations to him, and sorry to his mummy's clapping.\n\nWhich English phrase has confused you the most? Tell us below.\n\nSomeone's always out there. Talk to a stranger on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#english",
+      "#learnenglish",
+      "#hinglish",
+      "#desi",
+      "#funny"
+    ],
+    "youtubeTitle": "he passed out in 2019. everyone clapped #shorts",
+    "xText": "he passed out in 2019 and everyone clapped. i have questions. randomtalker.com"
+  }
+}

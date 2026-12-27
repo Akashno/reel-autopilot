@@ -1,0 +1,99 @@
+{
+  "idea": {
+    "title": "Ahoy, who's there?",
+    "angle": "history-of-stranger-chat",
+    "format": "story",
+    "summary": "Bell suggested 'ahoy' as the telephone greeting but Edison's 'hello' won; a fresh take on the first word said to a stranger on the phone.",
+    "hookOptions": [
+      "Bell wanted you to say ahoy",
+      "The phone almost started with ahoy",
+      "Edison picked the first word you say",
+      "Ahoy nearly won"
+    ],
+    "sources": [
+      "Wikipedia: Hello: Alexander Graham Bell suggested 'Ahoy' as the telephone greeting.",
+      "Wikipedia: Hello: Thomas Edison, in an August 1877 letter to T.B.A. David of the Central District and Printing Telegraph Company, wrote that 'Hello!' could be heard 10 to 20 feet away.",
+      "Wikipedia: Hello: Edison is credited with popularising 'hello' as a telephone greeting."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Bell wanted you",
+        "to say “ahoy”"
+      ],
+      "highlight": "ahoy",
+      "say": "Alexander Graham Bell wanted everyone to answer the phone with ahoy."
+    },
+    {
+      "type": "photo",
+      "query": "Alexander Graham Bell portrait",
+      "caption": "Alexander Graham Bell",
+      "on": "ahoy",
+      "say": "He invented the telephone, so he suggested the greeting too: ahoy, like a ship."
+    },
+    {
+      "type": "bigword",
+      "word": "Hello",
+      "sub": "Edison's pick, 1877",
+      "say": "But Thomas Edison wrote to a telephone company and said hello."
+    },
+    {
+      "type": "photo",
+      "query": "Thomas Edison portrait 1870s",
+      "caption": "Thomas Edison",
+      "move": "left",
+      "on": "twenty",
+      "say": "His point was that hello could be heard from ten to twenty feet away."
+    },
+    {
+      "type": "match",
+      "avatar": "LeoRio",
+      "name": "Brave Parrot",
+      "say": "Hello won, so it's still the first word a stranger says to you."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Ahoy or hello?",
+      "say": "Try yours on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "The phone almost started with ahoy. Bell liked it, Edison wrote that hello carries 10 to 20 feet, and hello won. Which would you answer with? Try your first word on a stranger at randomtalker.com. Someone's always out there.\n\nPhotos via Wikimedia Commons: Unknown author (CC0); Louis Bachrach, Bachrach Studios , restored by Michel Vuijlsteke (Public domain)",
+    "hashtags": [
+      "#randomtalker",
+      "#history",
+      "#funfacts",
+      "#telephone",
+      "#talktostrangers"
+    ],
+    "youtubeTitle": "Bell wanted you to answer the phone with ahoy #shorts",
+    "xText": "Bell wanted phones answered with ahoy. Edison said hello. Hello won. randomtalker.com"
+  },
+  "photos": [
+    {
+      "query": "Alexander Graham Bell portrait",
+      "title": "File:Alexander Graham Bell 1895 NPG 77 363.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Alexander_Graham_Bell_1895_NPG_77_363.jpg/1280px-Alexander_Graham_Bell_1895_NPG_77_363.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell_1895_NPG_77_363.jpg",
+      "width": 1280,
+      "height": 1896,
+      "licence": "CC0",
+      "artist": "Unknown author",
+      "description": "Portrait photograph of Alexander Graham Bell (1847–1922), Scottish-born inventor and educator, best known for the invention of the telephone."
+    },
+    {
+      "query": "Thomas Edison portrait 1870s",
+      "title": "File:Thomas Edison2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Thomas_Edison2.jpg/1280px-Thomas_Edison2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg",
+      "width": 1280,
+      "height": 1638,
+      "licence": "Public domain",
+      "artist": "Louis Bachrach, Bachrach Studios , restored by Michel Vuijlsteke",
+      "description": "\"Thomas Alva Edison, three-quarter length portrait, seated, facing front\". Photographic print."
+    }
+  ]
+}

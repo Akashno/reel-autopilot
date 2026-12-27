@@ -1,0 +1,131 @@
+{
+  "idea": {
+    "title": "Gerald the Fifth",
+    "angle": "mini-drama",
+    "format": "story",
+    "summary": "Fiction: a girl on a call helps a panicking stranger replace his mum's goldfish before six, then Mum reveals she has been replacing it for years.",
+    "hookOptions": [
+      "Mum's fish died. She's home at 6.",
+      "He asked her what shade of orange Gerald was",
+      "His mum said, 'That's not Gerald'",
+      "She spent an hour helping hide a goldfish",
+      "Gerald has died before. Many times."
+    ]
+  },
+  "props": [
+    {
+      "name": "gerald",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"360\" rx=\"130\" ry=\"18\" fill=\"#000\" opacity=\".15\"/><path d=\"M110 80 Q30 160 60 260 Q90 350 200 350 Q310 350 340 260 Q370 160 290 80 Z\" fill=\"#cfeefa\"/><path d=\"M52 165 Q120 145 200 165 Q280 185 348 165 Q370 230 340 260 Q310 350 200 350 Q90 350 60 260 Q35 220 52 165 Z\" fill=\"#6cc6e8\"/><ellipse cx=\"200\" cy=\"80\" rx=\"92\" ry=\"16\" fill=\"#e8f8ff\" stroke=\"#8fcbe0\" stroke-width=\"8\"/><ellipse cx=\"190\" cy=\"180\" rx=\"70\" ry=\"38\" fill=\"#ff8a1f\"/><path d=\"M250 180 L312 142 L300 180 L312 218 Z\" fill=\"#ff6a00\"/><path d=\"M150 200 Q190 232 240 200 Q200 216 150 200 Z\" fill=\"#ffd08a\"/><path d=\"M128 164 L148 184 M148 164 L128 184\" stroke=\"#3a2414\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M180 145 Q205 115 230 148 Z\" fill=\"#ff6a00\"/><path d=\"M82 130 Q62 185 76 240\" stroke=\"#fff\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"140\" cy=\"315\" r=\"14\" fill=\"#b9a27a\"/><circle cx=\"175\" cy=\"328\" r=\"16\" fill=\"#8d7a5c\"/><circle cx=\"215\" cy=\"326\" r=\"15\" fill=\"#c9b690\"/><circle cx=\"252\" cy=\"316\" r=\"14\" fill=\"#8d7a5c\"/></svg>"
+    },
+    {
+      "name": "newfish",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"366\" rx=\"110\" ry=\"16\" fill=\"#000\" opacity=\".15\"/><path d=\"M170 90 Q70 180 80 280 Q90 355 200 355 Q310 355 320 280 Q330 180 230 90 Z\" fill=\"#d6f2fc\"/><path d=\"M92 210 Q200 190 308 210 Q322 245 320 280 Q310 355 200 355 Q90 355 80 280 Q80 245 92 210 Z\" fill=\"#7fd0ee\"/><path d=\"M170 90 L140 40 L175 55 L200 30 L225 55 L260 40 L230 90 Z\" fill=\"#bfe6f5\"/><rect x=\"160\" y=\"82\" width=\"80\" height=\"18\" rx=\"9\" fill=\"#e5484d\"/><ellipse cx=\"195\" cy=\"272\" rx=\"60\" ry=\"36\" fill=\"#ffb020\"/><path d=\"M245 272 L298 236 L286 272 L298 308 Z\" fill=\"#ff8a1f\"/><path d=\"M180 240 Q205 210 232 243 Z\" fill=\"#ff8a1f\"/><circle cx=\"162\" cy=\"262\" r=\"13\" fill=\"#fff\"/><circle cx=\"159\" cy=\"262\" r=\"7\" fill=\"#222\"/><path d=\"M140 285 Q150 294 162 287\" stroke=\"#8a4b00\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M125 160 Q95 210 100 280\" stroke=\"#fff\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" opacity=\".8\"/></svg>"
+    },
+    {
+      "name": "mum",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"372\" rx=\"140\" ry=\"16\" fill=\"#000\" opacity=\".15\"/><circle cx=\"200\" cy=\"72\" r=\"42\" fill=\"#2b1b17\"/><path d=\"M70 370 Q80 250 200 240 Q320 250 330 370 Z\" fill=\"#0f8b8d\"/><path d=\"M200 240 Q320 250 330 370 L260 370 Q270 290 200 240 Z\" fill=\"#0b6e70\"/><rect x=\"180\" y=\"210\" width=\"40\" height=\"45\" fill=\"#c68a62\"/><ellipse cx=\"200\" cy=\"158\" rx=\"76\" ry=\"82\" fill=\"#d99c72\"/><path d=\"M122 160 Q115 70 200 70 Q285 70 278 160 Q255 105 200 100 Q145 105 122 160 Z\" fill=\"#2b1b17\"/><path d=\"M148 132 L184 140 M216 130 Q236 112 256 126\" stroke=\"#2b1b17\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"162\" r=\"8\" fill=\"#222\"/><circle cx=\"232\" cy=\"158\" r=\"8\" fill=\"#222\"/><path d=\"M175 208 L228 204\" stroke=\"#8c3b3b\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"124\" cy=\"180\" r=\"9\" fill=\"#ffc83d\"/><circle cx=\"276\" cy=\"180\" r=\"9\" fill=\"#ffc83d\"/><path d=\"M100 330 Q180 290 275 325\" stroke=\"#d99c72\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Mum's fish died.",
+        "She's home at 6."
+      ],
+      "highlight": "6",
+      "say": "A stranger had until six to replace his mum's dead fish."
+    },
+    {
+      "type": "people",
+      "people": [
+        {
+          "avatar": "MayaDelhi",
+          "label": "girl (helping)",
+          "on": "girl"
+        },
+        {
+          "avatar": "LeoRio",
+          "label": "him (panicking)",
+          "on": "thinks"
+        }
+      ],
+      "text": "is Gerald family?",
+      "textOn": "Gerald",
+      "say": "The girl on his call asked, \"Is Gerald family?\" \"Mum thinks so.\""
+    },
+    {
+      "type": "prop",
+      "prop": "gerald",
+      "move": "float",
+      "on": "goldfish",
+      "text": "Gerald (the goldfish)",
+      "textOn": "goldfish",
+      "say": "Gerald was the goldfish, and he had recently stopped swimming."
+    },
+    {
+      "type": "people",
+      "people": [
+        {
+          "avatar": "LeoRio",
+          "label": "him, at pet shop",
+          "on": "described"
+        },
+        {
+          "avatar": "MayaDelhi",
+          "label": "girl, on the call",
+          "on": "yelled"
+        }
+      ],
+      "item": "newfish",
+      "text": "MORE ORANGE!",
+      "textOn": "orange",
+      "say": "So he described every pet shop fish while she yelled, \"More orange!\""
+    },
+    {
+      "type": "prop",
+      "prop": "mum",
+      "move": "slide",
+      "on": "Mum",
+      "text": "that's not Gerald",
+      "textOn": "not",
+      "say": "At six, Mum stared at the bowl: \"That's not Gerald.\""
+    },
+    {
+      "type": "bigword",
+      "word": "MUM KNEW",
+      "sub": "she's been replacing him for years",
+      "say": "He confessed. Mum sighed, \"The last one wasn't Gerald either.\""
+    },
+    {
+      "type": "count",
+      "items": [
+        {
+          "value": "#5",
+          "label": "Gerald, as of tonight",
+          "on": "five"
+        }
+      ],
+      "say": "Meet Gerald number five. Dad still has no idea."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "what would you name Gerald number six?",
+      "say": "Find your helper on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "A short fictional drama about one goldfish, one panicking son and a stranger in charge of orange.\nWhat would you name Gerald number six?\nTalk to someone new at randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#minidrama",
+      "#storytime",
+      "#goldfish",
+      "#desimom",
+      "#talktostrangers"
+    ],
+    "youtubeTitle": "Mum's fish died. She's home at 6. #shorts",
+    "xText": "Mum's fish died. She's home at 6. A stranger on a call helps, and Mum has a secret of her own. randomtalker.com"
+  }
+}

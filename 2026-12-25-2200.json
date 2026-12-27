@@ -1,0 +1,86 @@
+{
+  "idea": {
+    "title": "The word for ladle is gone",
+    "angle": "share-english-learner",
+    "format": "share",
+    "summary": "Five ways people cope when an everyday English word vanishes mid-sentence, ending on the viewer who remembers it hours later; new vs the wrong-reply reel.",
+    "hookOptions": [
+      "The word 'ladle' just left your brain",
+      "She called a ladle a soup shovel",
+      "You know the word. It's just gone.",
+      "POV: you're miming a pressure cooker",
+      "3 hours later you remember the word"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "pov",
+      "text": "the word 'ladle' just left your brain",
+      "say": "Mid-sentence, and the word ladle is just gone."
+    },
+    {
+      "type": "cards",
+      "title": "when the english word disappears",
+      "items": [
+        {
+          "title": "the full description one",
+          "line": "\"big spoon. for dal. the deep one. you know na?\"",
+          "on": "dal",
+          "avatar": "PriyaMumbai"
+        },
+        {
+          "title": "the mime artist",
+          "line": "stirs an invisible pot until somebody guesses",
+          "on": "stirring",
+          "avatar": "KenjiJP"
+        },
+        {
+          "title": "the slow hindi one",
+          "line": "says it in hindi again, slower, as if that helps",
+          "on": "Hindi",
+          "avatar": "LeoRio"
+        },
+        {
+          "title": "the confident inventor",
+          "line": "\"pass me the soup shovel.\" zero shame",
+          "on": "shovel",
+          "avatar": "SofiaMX"
+        },
+        {
+          "title": "you, three hours later",
+          "line": "yelling \"LADLE\" in the shower at absolutely nobody",
+          "on": "shower",
+          "avatar": "MayaDelhi"
+        }
+      ],
+      "cta": "send this to the soup shovel one",
+      "say": "Big spoon for dal, air stirring, slower Hindi, soup shovel, and you in the shower."
+    },
+    {
+      "type": "question",
+      "question": "the word is gone. what do you do?",
+      "a": "describe it badly",
+      "b": "say \"leave it\"",
+      "say": "Be honest, which one do you do?"
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "which english word always escapes you?",
+      "say": "Practise out loud on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "The word was right there. Then it wasn't.\nWhich English word always escapes you? Send this to your soup shovel friend.\nPractise out loud with a real person at randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#learnenglish",
+      "#spokenenglish",
+      "#englishspeaking",
+      "#relatable",
+      "#hinglish"
+    ],
+    "youtubeTitle": "When the word 'ladle' just leaves your brain #shorts",
+    "xText": "\"pass me the soup shovel.\" Which English word always escapes you? randomtalker.com"
+  }
+}

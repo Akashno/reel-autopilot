@@ -1,0 +1,119 @@
+{
+  "idea": {
+    "title": "The humming stranger",
+    "angle": "mini-drama",
+    "format": "story",
+    "summary": "Fiction: a stranger hums nonstop and annoys her, until she learns he is practising happy birthday because it's nearly midnight and nobody sings it to him.",
+    "hookOptions": [
+      "A stranger hummed at her for ten minutes straight",
+      "He hummed for ten minutes straight",
+      "Why does he keep humming?",
+      "POV: the stranger won't stop humming",
+      "It was 11:50 PM and he was humming"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "He hummed",
+        "for ten minutes",
+        "straight."
+      ],
+      "highlight": "ten minutes",
+      "say": "A stranger hummed at her for ten minutes straight."
+    },
+    {
+      "type": "people",
+      "people": [
+        {
+          "avatar": "AmaraLDN",
+          "label": "Grumpy Owl",
+          "on": "Owl"
+        },
+        {
+          "avatar": "KenjiJP",
+          "label": "Spare Button",
+          "on": "hummed"
+        }
+      ],
+      "say": "At ten to midnight, Grumpy Owl just wanted quiet, but Spare Button hummed."
+    },
+    {
+      "type": "chat",
+      "avatar": "KenjiJP",
+      "name": "Spare Button",
+      "messages": [
+        {
+          "from": "me",
+          "text": "ok but what is the tune"
+        },
+        {
+          "from": "them",
+          "text": "you'll laugh. it's happy birthday"
+        },
+        {
+          "from": "them",
+          "text": "it's my birthday in two minutes"
+        },
+        {
+          "from": "them",
+          "text": "i wanted to hear it once, even if it's me"
+        }
+      ],
+      "say": "He couldn't say it out loud, so he typed."
+    },
+    {
+      "type": "prop",
+      "prop": "candle-cake",
+      "move": "pop",
+      "on": "candle",
+      "text": "ONE OLD CANDLE",
+      "textOn": "drawer",
+      "say": "So she found one old candle in a kitchen drawer."
+    },
+    {
+      "type": "count",
+      "items": [
+        {
+          "value": "12:00",
+          "label": "off-key, very loud",
+          "on": "midnight"
+        }
+      ],
+      "say": "At midnight she sang, badly, and he laughed the whole way through."
+    },
+    {
+      "type": "call",
+      "avatar": "KenjiJP",
+      "name": "Spare Button",
+      "label": "12:04 AM",
+      "say": "They stayed on until the candle burned down."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "What song would you sing a stranger?",
+      "say": "Find yours on randomtalker.com."
+    }
+  ],
+  "props": [
+    {
+      "name": "candle-cake",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"><ellipse cx=\"200\" cy=\"340\" rx=\"140\" ry=\"20\" fill=\"#000\" opacity=\".15\"/><rect x=\"80\" y=\"220\" width=\"240\" height=\"110\" rx=\"18\" fill=\"#e8a0b8\"/><rect x=\"80\" y=\"220\" width=\"240\" height=\"35\" rx=\"18\" fill=\"#fff3e0\"/><path d=\"M80 245 q20 30 40 0 q20 30 40 0 q20 30 40 0 q20 30 40 0 q20 30 40 0 q20 30 40 0 v-25 h-240z\" fill=\"#fff3e0\"/><rect x=\"92\" y=\"228\" width=\"60\" height=\"14\" rx=\"7\" fill=\"#fff\" opacity=\".5\"/><circle cx=\"130\" cy=\"290\" r=\"9\" fill=\"#f4c542\"/><circle cx=\"200\" cy=\"300\" r=\"9\" fill=\"#5bb5a2\"/><circle cx=\"270\" cy=\"290\" r=\"9\" fill=\"#f4c542\"/><rect x=\"190\" y=\"150\" width=\"20\" height=\"75\" rx=\"5\" fill=\"#6ab0e0\"/><rect x=\"193\" y=\"152\" width=\"6\" height=\"70\" rx=\"3\" fill=\"#a8d4f2\"/><rect x=\"198\" y=\"138\" width=\"4\" height=\"14\" fill=\"#333\"/><path d=\"M200 85 q-28 35 0 55 q28 -20 0 -55z\" fill=\"#ff9a1f\"/><path d=\"M200 105 q-12 18 0 30 q12 -12 0 -30z\" fill=\"#ffe066\"/></svg>"
+    }
+  ],
+  "post": {
+    "caption": "Fiction, but you know someone who hums when they're nervous.\nWhat song would you sing a stranger at midnight?\nTalk to someone new on randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#strangers",
+      "#minidrama",
+      "#birthday",
+      "#latenight",
+      "#voicechat"
+    ],
+    "youtubeTitle": "He hummed for ten minutes straight #shorts",
+    "xText": "He hummed for ten minutes straight. Then she found out why. randomtalker.com"
+  }
+}

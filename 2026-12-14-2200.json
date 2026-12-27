@@ -1,0 +1,78 @@
+{
+  "idea": {
+    "title": "Outside the exam hall",
+    "angle": "share-exam-week",
+    "format": "share",
+    "hookOptions": [
+      "Outside the exam hall. 8:50 AM.",
+      "Ten minutes before the exam",
+      "If you revise in the corridor",
+      "The topper said she didn't study",
+      "Everyone outside the hall is a type"
+    ],
+    "summary": "Five types of people waiting outside the exam hall in the last ten minutes, ending on the viewer still scrolling; fresh vs the earlier group chat roles and 3 AM reels."
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Outside exam hall,",
+        "8:50 AM."
+      ],
+      "highlight": "8:50 AM",
+      "say": "Ten minutes before the exam, you can spot every type."
+    },
+    {
+      "type": "cards",
+      "title": "types outside the exam hall, 8:50 AM",
+      "items": [
+        {
+          "title": "The corridor professor",
+          "line": "Explains chapter 4 to a crowd. Never opened chapter 5.",
+          "on": "Professor"
+        },
+        {
+          "title": "The pen inspector",
+          "line": "Tests three pens, then borrows your fourth.",
+          "on": "Inspector"
+        },
+        {
+          "title": "The 'bas dua karo' one",
+          "line": "Prays loudly, then asks you what chapter 3 was.",
+          "on": "Praying"
+        },
+        {
+          "title": "Hall ticket hunter",
+          "line": "Has everything. Hall ticket is in the other bag.",
+          "on": "Ticket"
+        },
+        {
+          "title": "You, still scrolling",
+          "line": "The hall opened five minutes ago. Go in.",
+          "on": "you"
+        }
+      ],
+      "cta": "send this to your study group",
+      "say": "Professor teaches. Inspector tests pens. Praying one is loud. Ticket hunter panics. And you, still scrolling. Go in."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "which one were you today?",
+      "say": "Nervous after? Talk to a stranger on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Ten minutes before an exam, everyone turns into a type. Which one were you today?\n\nSend this to your study group. After the paper, if you need someone to talk to, someone's always out there. randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#examweek",
+      "#studentlife",
+      "#examstress",
+      "#studygroup",
+      "#relatable"
+    ],
+    "youtubeTitle": "Types of people outside the exam hall #shorts",
+    "xText": "Outside the exam hall, 8:50 AM: the corridor professor, the pen inspector, and you. Send to your study group. randomtalker.com"
+  }
+}

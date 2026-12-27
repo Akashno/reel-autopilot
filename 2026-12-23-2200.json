@@ -1,0 +1,81 @@
+{
+  "idea": {
+    "title": "So, what did you get in Q4?",
+    "angle": "share-exam-week",
+    "format": "share",
+    "summary": "Five people in the first ten minutes after the paper, ending on the happy viewer who hears about a back page; new vs the outside-the-hall reel, which was before the exam.",
+    "hookOptions": [
+      "\"What did you get in Q4?\"",
+      "Paper's over. The pain isn't.",
+      "\"Wait, there was a back page?\"",
+      "Never discuss the paper with them",
+      "You got 12. He got 21."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "question",
+      "question": "\"What did you get in Q4?\"",
+      "a": "Tell them",
+      "b": "Fake a phone call",
+      "say": "So, what did you get in question four?"
+    },
+    {
+      "type": "cards",
+      "title": "5 people right after the exam",
+      "items": [
+        {
+          "title": "the answer matcher",
+          "line": "you said 12, he said 21, now nobody's eating lunch",
+          "avatar": "KenjiJP",
+          "on": "matcher"
+        },
+        {
+          "title": "the 'i've failed' topper",
+          "line": "says it while holding four extra sheets",
+          "avatar": "PriyaMumbai",
+          "on": "topper"
+        },
+        {
+          "title": "the 'don't discuss' one",
+          "line": "'it's over, leave it.' brings up Q7 at dinner",
+          "avatar": "LeoRio",
+          "on": "discuss"
+        },
+        {
+          "title": "the passing marks accountant",
+          "line": "needs 33. has counted up to 31 six times",
+          "avatar": "SofiaMX",
+          "on": "accountant"
+        },
+        {
+          "title": "you, walking out happy",
+          "line": "'wait. there was a back page?'",
+          "avatar": "MayaDelhi",
+          "on": "page"
+        }
+      ],
+      "cta": "send it to your answer matcher",
+      "say": "The matcher. The topper with four extra sheets. Don't discuss guy, still discussing. The marks accountant. And you: wait, a back page?"
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "check answers or never speak of it?",
+      "say": "Need to rant? Try randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "The paper is over. The suffering has a second half.\nDo you check answers, or never speak of it? Send this to the friend who starts with \"so, Q4?\"\nDone discussing? Talk about anything else with a stranger at randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#examweek",
+      "#examseason",
+      "#studentlife",
+      "#studygroup",
+      "#collegelife"
+    ],
+    "youtubeTitle": "\"What did you get in Q4?\" 5 people after every exam #shorts",
+    "xText": "Paper's over. Someone: \"so what did you get in Q4?\" Rant about anything else at randomtalker.com"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "idea": {
+    "title": "Damp sock test",
+    "angle": "thread-bot-or-human",
+    "format": "thread",
+    "summary": "A stranger tests me with human-only questions until a damp sock convinces him, then I ask him to prove it and he admits he failed a captcha three times.",
+    "hookOptions": [
+      "he made me prove i wasn't a bot",
+      "he asked what i ate. i said cold paratha",
+      "a stranger gave me a human test",
+      "Prove you're not a bot, he said",
+      "he tested me for 10 minutes"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "he made me prove i wasn't a bot",
+      "highlight": "prove",
+      "avatar": "LeoRio",
+      "name": "Soggy Compass",
+      "say": "He made me prove I wasn't a bot.",
+      "messages": [
+        {
+          "from": "them",
+          "text": "you reply too fast. prove you're human"
+        },
+        {
+          "from": "me",
+          "text": "how"
+        },
+        {
+          "from": "them",
+          "text": "what's the last thing you ate"
+        },
+        {
+          "from": "me",
+          "text": "half a paratha. it was cold. i ate it anyway"
+        },
+        {
+          "from": "them",
+          "text": "hmm. say something no bot would say"
+        },
+        {
+          "from": "me",
+          "text": "my left sock is damp and i don't know why"
+        },
+        {
+          "from": "them",
+          "text": "ok that's human. i believe you",
+          "beat": true
+        },
+        {
+          "from": "me",
+          "text": "great. now you prove it"
+        },
+        {
+          "from": "them",
+          "text": "i failed the captcha three times to get on here"
+        }
+      ]
+    },
+    {
+      "type": "call",
+      "avatar": "LeoRio",
+      "name": "Soggy Compass",
+      "label": "Passed. Officially human.",
+      "say": "Ten minutes of tests, and a damp sock got me through."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "What would you say to prove it?",
+      "say": "Find a fellow human on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "What's the most human thing you could say to a stranger? Mine is the damp sock. Tell us yours.\n\nSomeone's always out there. Try it on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#talktostrangers",
+      "#funnychat",
+      "#botorhuman"
+    ],
+    "youtubeTitle": "he made me prove i wasn't a bot #shorts",
+    "xText": "He made me prove I wasn't a bot. The damp sock did it. randomtalker.com"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "idea": {
+    "title": "Speaker pe daal",
+    "angle": "share-desi-phone",
+    "format": "share",
+    "summary": "Five people on a family call once someone says 'speaker pe daal', ending on the viewer whose private news now has the whole house listening; new vs the mummy openers reel.",
+    "hookOptions": [
+      "Mummy: speaker pe daal. Sab sunenge.",
+      "POV: you said one private thing on speaker",
+      "Hello? Audible? Every ten seconds.",
+      "Nobody told you it was on speaker"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "pov",
+      "text": "Mummy says 'speaker pe daal'. You were mid-secret.",
+      "say": "Too late. The whole house heard that."
+    },
+    {
+      "type": "cards",
+      "title": "who is on the speaker with you",
+      "items": [
+        {
+          "title": "Dadi, shouting",
+          "line": "Phone is on the table. She shouts from the sofa anyway.",
+          "on": "Dadi"
+        },
+        {
+          "title": "Papa, 'audible?'",
+          "line": "Says 'hello? audible?' every ten seconds. You said yes twice.",
+          "on": "Papa"
+        },
+        {
+          "title": "Chacha, walking",
+          "line": "Walks to the balcony. Signal gone. 'Hello? Hello? Arre!'",
+          "on": "Chacha"
+        },
+        {
+          "title": "Mummy, background",
+          "line": "'Usse bolo khana khaye' while you are mid-sentence.",
+          "on": "Mummy"
+        },
+        {
+          "title": "You, whispering",
+          "line": "Said one private thing. Dadi is now asking who it was.",
+          "on": "You"
+        }
+      ],
+      "cta": "send this to whoever asks audible",
+      "say": "Dadi shouts, Papa asks audible, Chacha loses signal, Mummy orders. You whisper."
+    },
+    {
+      "type": "bigword",
+      "word": "Sab sun",
+      "sub": "Beta, you said it was private.",
+      "say": "Sab sun rahe hain, beta."
+    },
+    {
+      "type": "end",
+      "tagline": "No family on this speaker.",
+      "ask": "Who asks 'audible?' in your house?",
+      "say": "Want privacy? Talk to a stranger. randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Mummy said speaker pe daal and now the whole house is in your call. Send this to the friend whose Papa asks 'audible?' every ten seconds.\n\nWho asks 'audible?' in your house?\n\nWant a call with no family on the speaker? randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#desifamily",
+      "#indianfamily",
+      "#relatable",
+      "#speakerpedaal",
+      "#voicecall"
+    ],
+    "youtubeTitle": "Mummy said 'speaker pe daal'. Sab sun rahe hain. #shorts",
+    "xText": "Hello? Audible? Who asks it in your house? randomtalker.com"
+  }
+}

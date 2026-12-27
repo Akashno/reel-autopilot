@@ -1,0 +1,76 @@
+{
+  "idea": {
+    "title": "Four seconds of silence",
+    "angle": "share-caller-types",
+    "format": "share",
+    "summary": "Five caller types sorted by what they do in an awkward silence on a call, ending on the viewer who whispers hello; new vs earlier sound-behind, first-words and 2 AM caller reels.",
+    "hookOptions": [
+      "4 seconds of silence on a call",
+      "Nobody talks. Who are you?",
+      "The call goes quiet. You do what?",
+      "Awkward silence on a call. Which one are you?",
+      "Silence on a call: five people"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "bigword",
+      "word": "4 seconds",
+      "sub": "of silence. Someone has to talk.",
+      "say": "Four seconds of silence. Who are you?"
+    },
+    {
+      "type": "cards",
+      "title": "who you are in a silence on a call",
+      "items": [
+        {
+          "title": "the 'so...' starter",
+          "line": "Says 'so...' and then forgets the question"
+        },
+        {
+          "title": "the accidental hummer",
+          "line": "Hums a song and doesn't notice it's now a duet"
+        },
+        {
+          "title": "the snack break",
+          "line": "Crunching chips while saying 'no, I'm listening'"
+        },
+        {
+          "title": "the 'no, you go' passer",
+          "line": "'No, you go.' 'No, you.' Repeat."
+        },
+        {
+          "title": "you, checking",
+          "line": "Whispers 'hello?' to see if the call died"
+        }
+      ],
+      "cta": "send this to your #3",
+      "say": "Five people, one silence. Find yourself. Number five is all of us."
+    },
+    {
+      "type": "question",
+      "question": "Silence. Talk or whisper hello?",
+      "a": "I talk first",
+      "b": "I whisper hello",
+      "say": "Be honest. Which one are you?"
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "which one are you, #1 to #5?",
+      "say": "Break the silence on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Four seconds of silence on a call and everyone becomes a character. Which one are you, #1 to #5? Send this to your #3 and see if they admit it.\n\nSomeone's always out there. Break the silence on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#voicechat",
+      "#talktostrangers",
+      "#relatable",
+      "#awkward"
+    ],
+    "youtubeTitle": "4 seconds of silence on a call. Who are you? #shorts",
+    "xText": "4 seconds of silence on a call. Are you the hummer or the 'no, you go' one? randomtalker.com"
+  }
+}

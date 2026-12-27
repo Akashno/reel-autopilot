@@ -1,0 +1,79 @@
+{
+  "idea": {
+    "title": "Where are you from, five answers",
+    "angle": "share-first-call",
+    "format": "share",
+    "summary": "Five caller types sorted by how they answer the first question on a call, 'where are you from?', ending on the viewer who finds a cousin; new vs earlier first-words and silence reels.",
+    "hookOptions": [
+      "Stranger asks: where are you from?",
+      "The first question every stranger asks",
+      "Where are you from? Everyone lies a little",
+      "POV: first question is where are you from",
+      "10 seconds in, they ask your city"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Stranger asks:",
+        "“Where are you",
+        "from?”"
+      ],
+      "highlight": "Where are you",
+      "say": "Stranger asks, where are you from? Everyone answers differently."
+    },
+    {
+      "type": "cards",
+      "title": "how people answer 'where are you from'",
+      "items": [
+        {
+          "title": "the full address one",
+          "line": "Says India. Then state, city, colony, and the gate colour.",
+          "on": "address"
+        },
+        {
+          "title": "the 'guess' one",
+          "line": "Makes you try five countries. Never confirms a single one.",
+          "on": "guess"
+        },
+        {
+          "title": "the 'near Delhi' one",
+          "line": "Says near Delhi. Delhi is four hours away from them.",
+          "on": "Delhi"
+        },
+        {
+          "title": "the map explainer",
+          "line": "Names a small town, then explains it on a map you can't see.",
+          "on": "map"
+        },
+        {
+          "title": "you, hearing 'same city'",
+          "line": "Instantly asking which area. Already found a cousin.",
+          "on": "cousin"
+        }
+      ],
+      "cta": "send this to your #3",
+      "say": "The full address, the guess, near Delhi, the map explainer, and you finding a cousin."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "your answer to 'where are you from?'",
+      "say": "Say yours on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "The first question on any call is where are you from. And everyone answers it differently.\nSend this to the friend who says 'near Delhi'. Which one are you?\nSomeone's always out there. Try it on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#talktostrangers",
+      "#desihumor",
+      "#relatable",
+      "#firstcall",
+      "#voicechat"
+    ],
+    "youtubeTitle": "Where are you from? 5 ways people answer #shorts",
+    "xText": "Where are you from? Five ways strangers answer, and the one who finds a cousin. randomtalker.com"
+  }
+}

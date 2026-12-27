@@ -1,0 +1,93 @@
+{
+  "idea": {
+    "title": "The grammar police",
+    "angle": "thread-wholesome-turn",
+    "format": "thread",
+    "summary": "A stranger corrects every word of my English, then admits he used to check his daughter's homework every night and has no one to correct now.",
+    "hookOptions": [
+      "he corrected my grammar for ten minutes",
+      "a stranger fixed every sentence i said",
+      "my english got corrected by a stranger",
+      "he said 'it's my friend and I' and hung on",
+      "i said one sentence. he fixed it."
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "he corrected every sentence i said",
+      "highlight": "corrected",
+      "avatar": "AmaraLDN",
+      "name": "Tidy Walrus",
+      "say": "He corrected every sentence I said.",
+      "messages": [
+        {
+          "from": "them",
+          "text": "it's \"my friend and I\", not \"me and my friend\""
+        },
+        {
+          "from": "me",
+          "text": "ok. thanks i guess"
+        },
+        {
+          "from": "them",
+          "text": "also \"i am agree\" is not english"
+        },
+        {
+          "from": "me",
+          "text": "i didn't say that"
+        },
+        {
+          "from": "them",
+          "text": "you were about to"
+        },
+        {
+          "from": "me",
+          "text": "...i was"
+        },
+        {
+          "from": "them",
+          "text": "my daughter lives abroad now. i used to check her homework"
+        },
+        {
+          "from": "them",
+          "text": "every night. nobody to correct anymore. sorry",
+          "beat": true
+        },
+        {
+          "from": "me",
+          "text": "you can correct me tomorrow too"
+        },
+        {
+          "from": "them",
+          "text": "\"too\" needs a comma. but yes. same time?"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "question": "Who corrected you the most?",
+      "a": "My dad",
+      "b": "My teacher",
+      "say": "Everyone has one."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "who corrected you the most?",
+      "say": "Find yours on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "He fixed every sentence. Then he said why. Who corrected you the most growing up? Tell us below.\n\nSomeone's always out there. Try it on randomtalker.com",
+    "hashtags": [
+      "#randomtalker",
+      "#learnenglish",
+      "#strangers",
+      "#wholesome",
+      "#englishpractice"
+    ],
+    "youtubeTitle": "he corrected every sentence i said #shorts",
+    "xText": "He corrected every sentence I said. Then he told me why. randomtalker.com"
+  }
+}

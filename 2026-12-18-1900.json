@@ -1,0 +1,105 @@
+{
+  "idea": {
+    "title": "Three second dunk",
+    "angle": "thread-hot-take",
+    "format": "thread",
+    "summary": "A dry-biscuit fan and a chai dunker argue over the three second rule, and the dunker admits he started counting ten messages ago and it's soup now.",
+    "hookOptions": [
+      "he called dry biscuit people cowards",
+      "he dunks his biscuit for exactly three seconds",
+      "dunking biscuits in chai: yes or no?",
+      "i said i eat biscuits dry. he gasped",
+      "Dry biscuit or dunk? He was not calm"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "thread",
+      "hook": "he called dry biscuit people cowards",
+      "highlight": "cowards",
+      "avatar": "KenjiJP",
+      "name": "Crispy Lemur",
+      "say": "He called dry biscuit people cowards.",
+      "messages": [
+        {
+          "from": "me",
+          "text": "be honest. do you dunk your biscuit in chai"
+        },
+        {
+          "from": "them",
+          "text": "obviously. every single time. three seconds, no more"
+        },
+        {
+          "from": "me",
+          "text": "who made that rule"
+        },
+        {
+          "from": "them",
+          "text": "science. longer than that and it falls. i've never lost one"
+        },
+        {
+          "from": "me",
+          "text": "i've never dunked one. i just respect the biscuit"
+        },
+        {
+          "from": "them",
+          "text": "respect? you're letting it sit there dry like a coward"
+        },
+        {
+          "from": "me",
+          "text": "fine. show me the perfect three second dunk"
+        },
+        {
+          "from": "them",
+          "text": "gladly. starting now"
+        },
+        {
+          "from": "me",
+          "text": "ok so how long has it been"
+        },
+        {
+          "from": "them",
+          "beat": true,
+          "text": "i started counting at message 2. it's soup"
+        }
+      ]
+    },
+    {
+      "type": "rating",
+      "title": "Biscuit dunk times",
+      "items": [
+        {
+          "label": "3 seconds",
+          "stars": 5
+        },
+        {
+          "label": "10 seconds",
+          "stars": 2
+        },
+        {
+          "label": "Since message 2",
+          "stars": 1
+        }
+      ],
+      "say": "Rest in peace, biscuit."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "Dunk or dry? Pick one",
+      "say": "Settle yours on randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "Dunk or dry? Be honest, there is no safe answer.\n\nTell us your side below, then find a stranger to argue with on randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#chai",
+      "#biscuit",
+      "#hottake",
+      "#talktostrangers"
+    ],
+    "youtubeTitle": "He called dry biscuit people cowards #shorts",
+    "xText": "Dunk your biscuit in chai or eat it dry? One stranger had strong feelings. randomtalker.com"
+  }
+}

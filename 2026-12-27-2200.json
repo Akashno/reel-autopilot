@@ -1,0 +1,79 @@
+{
+  "idea": {
+    "title": "Lo, baat karo",
+    "angle": "share-desi-phone",
+    "format": "share",
+    "summary": "Who you get when Mummy hands you the phone without warning, ending with you doing it to a kid in 20 years; new vs speaker pe daal and mummy openers.",
+    "hookOptions": [
+      "Mummy: \"lo, baat karo\" (who is it??)",
+      "The phone is at your ear. Who is this?",
+      "You walked past Mummy. Big mistake.",
+      "\"Pehchana?\" No. Not even slightly.",
+      "Nobody asked if you wanted to talk"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "lines": [
+        "Mummy:",
+        "\"lo, baat karo\"",
+        "who is it??"
+      ],
+      "highlight": "baat karo",
+      "say": "Mummy says lo, baat karo. Who's on the line?"
+    },
+    {
+      "type": "cards",
+      "title": "who's on the phone mummy just gave you",
+      "items": [
+        {
+          "title": "the \"pehchana?\" aunty",
+          "line": "you say \"haan aunty!\" she says \"ok, tell my name\"",
+          "on": "Pehchana"
+        },
+        {
+          "title": "the \"khana khaya?\" dadi",
+          "line": "you say yes. she asks what. then asks if you ate.",
+          "on": "Dadi's"
+        },
+        {
+          "title": "the accidental video uncle",
+          "line": "all forehead and ceiling fan. says you look thin.",
+          "on": "Uncle's"
+        },
+        {
+          "title": "the cousin, also forced",
+          "line": "\"aur?\" \"bas.\" \"aur?\" \"bas.\" for four whole minutes",
+          "on": "cousin"
+        },
+        {
+          "title": "you, 20 years from now",
+          "line": "handing some poor kid the phone. \"lo, baat karo.\"",
+          "on": "you"
+        }
+      ],
+      "cta": "send to your \"aur? bas\" cousin",
+      "say": "Pehchana aunty. Dadi's khana khaya. Uncle's forehead. The cousin saying bas. And you, in twenty years."
+    },
+    {
+      "type": "end",
+      "tagline": "Someone's always out there.",
+      "ask": "who did you get handed to last?",
+      "say": "For a call you chose, try randomtalker.com."
+    }
+  ],
+  "post": {
+    "caption": "You were just walking past. Now you're explaining your whole life to someone you can't identify.\nWho did you get handed to last? Send this to the cousin who only says \"bas\".\nFor a call you actually chose: randomtalker.com. Someone's always out there.",
+    "hashtags": [
+      "#randomtalker",
+      "#desifamily",
+      "#desihumor",
+      "#indianparents",
+      "#relatable",
+      "#cousins"
+    ],
+    "youtubeTitle": "Mummy said \"lo, baat karo\" and you had no idea who it was #shorts",
+    "xText": "Mummy: \"lo, baat karo.\" Voice on the phone: \"pehchana?\" You: absolutely not. randomtalker.com"
+  }
+}
